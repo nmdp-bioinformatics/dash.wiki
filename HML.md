@@ -1,2 +1,2 @@
-# Histoimmunogentics Markup Language (HML)
+# Histoimmunogenetics Markup Language (HML)
 
