@@ -1,3 +1,4 @@
+[[images/Hackathon_SaveTheDate.png]]
 # DaSH for NGS 
 **_Data Standards Hackathon - developing a new way to exchange NGS data for HLA and KIR_**
 
