@@ -1,5 +1,4 @@
-[[images/Hackathon_SaveTheDate.png]]
-# DaSH for NGS 
+[[images/Hackathon_SaveTheDate.png]] 
 **_Data Standards Hackathon - developing a new way to exchange NGS data for HLA and KIR_**
 
 **_September 26 & 27, 2014_**
@@ -23,6 +22,7 @@ The hackathon’s success will be measured by our ability to achieve interoperab
 
 ## Toolset
 The toolset includes:
+* [HML 1.0](https://github.com/nmdp-bioinformatics/dash/wiki/HML)
 * HML 1.0, an XML implementation of the MIRING data/metadata guidelines
     * [HML Home Page](https://bioinformatics.bethematchclinical.org/HLA-Resources/HML/)
     * [0.9.3 schema and examples](https://bioinformatics.bethematchclinical.org/WorkArea/DownloadAsset.aspx?id=11162) 
