@@ -1,4 +1,4 @@
-# Histoimmunogenetics Markup Language (HML)
+## Histoimmunogenetics Markup Language (HML)
 
 _Note: This is a draft for comment only. It is still in development and not yet usable for submitting data to NMDP._
 
