@@ -23,11 +23,6 @@ The hackathon’s success will be measured by our ability to achieve interoperab
 ## Toolset
 The toolset includes:
 * [HML 1.0](https://github.com/nmdp-bioinformatics/dash/wiki/HML)
-* HML 1.0, an XML implementation of the MIRING data/metadata guidelines
-    * [HML Home Page](https://bioinformatics.bethematchclinical.org/HLA-Resources/HML/)
-    * [0.9.3 schema and examples](https://bioinformatics.bethematchclinical.org/WorkArea/DownloadAsset.aspx?id=11162) 
-Note: This is a draft for comment only. It is still in development and not yet usable for submitting data to NMDP.
-    * Documentation (PDF)
 * Public resources
     * [NCBI Genetic Test Registry](http://www.ncbi.nlm.nih.gov/gtr/)
     * [NCBI Sequence Read Archive](http://www.ncbi.nlm.nih.gov/sra)
