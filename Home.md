@@ -36,4 +36,3 @@ The toolset includes:
 * Open source APIs enabling cross-format interoperability (e.g. VCF-to-HML)
 * The IT infrastructure necessary to develop and test code quickly (hack without looking back)
 * Public databases (e.g. IMGT/HLA, 1000 Genomes)
-* TEST
