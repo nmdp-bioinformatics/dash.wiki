@@ -1,10 +1,12 @@
 ## DaSH
-1. Tool access, how to login to AWS
-1. [[Use cases]]
-1. Tools
-  1. [[MIRING]]
-  1. [HML 1.0](HML)
-  1. Pipeline tools
-  1. Public resources
-1. Data
-1. [[Github help]]
+
+* [[Home]]
+* Tool access, how to login to AWS
+* [[Use cases]]
+* Tools
+  * [[MIRING]]
+  * [HML 1.0](HML)
+  * Pipeline tools
+  * Public resources
+* Data
+* [[Github help]]
