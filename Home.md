@@ -3,7 +3,7 @@
 **_Data Standards Hackathon - developing a new way to exchange NGS data for HLA and KIR_**
 
 **_September 26 & 27, 2014_**
-Immediately following the [FDA Public Workshop: Next-Generation Sequencing Standards](http://www.fda.gov/ScienceResearch/SpecialTopics/RegulatoryScience/ucm389561.htm). The FDA workshop is focused on next-generation sequencing (NGS) technology, data formats standardization and promotion of interoperability protocols.
+The hackathon occurs immediately following the [FDA Public Workshop: Next-Generation Sequencing Standards](http://www.fda.gov/ScienceResearch/SpecialTopics/RegulatoryScience/ucm389561.htm). The FDA workshop is focused on next-generation sequencing (NGS) technology, data formats standardization and promotion of interoperability protocols.
 
 
 ***
