@@ -41,6 +41,11 @@ In its current implementation the NMDP pipeline simply reformats aligned consens
 Several methods for interpreting consensus DNA sequence are available.
 ### Cross-reference to IMGT-HLA
 ### Assign nomenclature
+Filtered, FASTA-formatted consensus sequences can be uploaded to an interpretation service provided by the NMDP:<br>
+<br>
+`curl -T <file.fastq> http://emmes-dev:8080/hla/api/rs/interp ; echo`<br>
+<br>
+Will produce combinations of possible allele assignments as a genotype list string
 ### (Transcription) Translation and de novo annotation
 cDNA sequences may be translated in silico into corresponding protein sequences. Further annotation (currently out of scope) may identify site-specific sequence conservation, nucleic- or amino-acid-level lesions likely to affect protein structure or (patho)physiological function. Many open source tools are available for this purpose.
 # Further work
