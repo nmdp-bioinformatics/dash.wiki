@@ -1,5 +1,5 @@
 ## HML Examples
-[Text](#Test)
+[Text](#test)
 
 | Example | HML 0.3 | HML 0.93 | Description |
 | ------- | ------- | -------- | ----------- |
