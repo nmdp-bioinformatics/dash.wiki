@@ -5,3 +5,5 @@ Here are some resources for learning about github:
   * [Markdown Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 * _"A collection of cool hidden and not so hidden features of Git and GitHub"_
   * [github-cheat-sheet](http://git.io/sheet)
+* Printable PDF file containing common git commands, from [training.github.com](https://training.github.com) 
+  * [git cheat sheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
