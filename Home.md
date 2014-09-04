@@ -32,7 +32,7 @@ The toolset includes:
     * etc
 * Raw NGS data (FASTQ) for multiple platforms
     * HLA data registered in SRA 
-* An assembly-based [[pipeline]] for processing short sequencing reads into industry-standard file formats (e.g., FASTA, BAM, and VCF)
+* An assembly-based pipeline for processing short sequencing reads into industry-standard file formats (e.g., FASTA, BAM, and VCF)
 * Open source APIs enabling cross-format interoperability (e.g. VCF-to-HML)
 * The IT infrastructure necessary to develop and test code quickly (hack without looking back)
 * Public databases (e.g. IMGT/HLA, 1000 Genomes)
