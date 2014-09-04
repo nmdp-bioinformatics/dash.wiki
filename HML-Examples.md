@@ -3,7 +3,7 @@
 
 | Example | HML 0.3 | HML 0.93 | Description |
 | ------- | ------- | -------- | ----------- |
-| 5.1     | [5.1_0.3](# Example 5.1 in HML 0.3) | [5.1_0.93](# Example 5.1 in HML-0.93) |             |
+| 5.1     | [5.1_0.3](#example-51-in-hml-03) | [5.1_0.93](#example-51-in-hml-093) |             |
 
 
 ### Example 5.1
