@@ -20,7 +20,7 @@ The results are:
 Using allele codes this result would be reported as A*01BC, A*01CF,
 using the following xml:
 
-```
+```xml
   <?xml version="1.0" encoding="UTF-8"?>
   <!DOCTYPE hml PUBLIC "-//NMDP//DTD HML 0.3//EN" "http://www.nmdp.org/DTD/hml-0.3.dtd">
   <hml version="0.3">
@@ -41,7 +41,7 @@ using the following xml:
 Starting in HML 0.3, this result can be reported as a genotype list,
 using the following xml:
 
-```
+```xml
   <?xml version="1.0" encoding="UTF-8"?>
   <!DOCTYPE hml PUBLIC "-//NMDP//DTD HML 0.3//EN" "http://www.nmdp.org/DTD/hml-0.3.dtd">
   <hml version="0.3">
@@ -83,7 +83,7 @@ using the following xml:
   </hml>
 ```
 #### Example 5.1 in HML 0.93
-```
+```xml
 <?xml version="1.0" ?>
 <hml project-name="ABDR" version="0.9.3">
     <reporting-center code="999"/>
