@@ -121,4 +121,4 @@ using the following xml:
     </sample>
 </hml>
 ```
-
+[[hml-docs/examples/case.05.1.txt]]
