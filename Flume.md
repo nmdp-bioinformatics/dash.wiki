@@ -5,7 +5,7 @@ Flume is designed to enable processing of targeted HLA NGS with the intent of fu
 # Abstract
 ## Inputs
 ### Raw reads
-Short sequencing reads in fastq format (Illumina platform). **Note: Other platforms, notably Pacific Biosciences-generated long reads, should be acceptable input; however, since data are pre-assembled on-instrument it is likely that the Assemble step (3.3.2 below) is unnecessary.**
+Short sequencing reads in fastq format (Illumina platform). **Note: Other platforms, notably Pacific Biosciences-generated long reads, should be acceptable input; however, since data are pre-assembled on-instrument it is likely that the Assemble step (below) is unnecessary.**
 ### (Optional) Sample-specific molecular barcodes
 Sequences required for sample-level demultiplexing.
 ### (Optional) Locus-level molecular barcodes
