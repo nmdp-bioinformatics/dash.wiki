@@ -1,4 +1,5 @@
 ## HML Examples
+[Text](# Test)
 
 | Example | HML 0.3 | HML 0.93 | Description |
 | ------- | ------- | -------- | ----------- |
@@ -121,3 +122,6 @@ using the following xml:
     </sample>
 </hml>
 ```
+# Test
+
+some text
