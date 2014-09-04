@@ -12,4 +12,4 @@
 1. Data
 1. Tool access, how to login to AWS
 1. Public resources
-1. Github help
+1. [[Github help]]
