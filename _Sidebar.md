@@ -1,5 +1,5 @@
 ## DaSH
-1. Use cases
+1. [[Use cases]]
   1. creating HML
   1. processing HML
   1. interpreting HML
