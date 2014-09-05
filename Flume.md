@@ -19,7 +19,7 @@ Reference sequence typed at various resolution for HLA and KIR genes.
 ## Outputs
 # Methods
 ## Preprocess
-Raw DNA sequencing reads are split by sample into paired-files for parallel-processing. Depending on the target capture method, reads from disjoint sources may be separately processed in parallel.
+Raw DNA sequencing reads are split by sample into paired-files (if applicable). Depending on the target capture method, reads from disjoint sources may be separately processed in parallel.
 ## Assemble
 With extra sequence context provided by many overlapping reads, alignment artifacts are reduced and sensitivity is improved for detecting certain genetic variation, especially short insertions and deletions (and complex combinations thereof) . This is an especially important feature for NGS pipelines used to detect genetic variation in highly polymorphic regions of the genome such as the MHC. Several assembly methods are available that broadly fit into two categories: prefix tree and De Bruijn graphs. For the current implementation of the pipeline NMDP is using prefix tree-based short sequence read assembly by progressive k-mer search and 3’ read extension (SSAKE).
 ## Align
