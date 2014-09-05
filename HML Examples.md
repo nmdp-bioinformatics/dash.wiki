@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 ## HML Examples
 
 | Example | HML 0.3 | HML 0.93 | Description |
