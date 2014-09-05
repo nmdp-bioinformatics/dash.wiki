@@ -17,6 +17,7 @@ Full human genomic reference sequence, properly indexed.
 ### IMGT-HLA
 Reference sequence typed at various resolution for HLA and KIR genes.
 ## Outputs
+## Environment
 # Methods
 ## Preprocess
 Raw DNA sequencing reads are split by sample into paired-files (if applicable). Depending on the target capture method, reads from disjoint sources may be separately processed in parallel.
