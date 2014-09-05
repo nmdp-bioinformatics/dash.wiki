@@ -7,7 +7,7 @@ Flume represents what we consider to be a minimally viable workflow for generati
 # Abstract
 ## Inputs
 ### Raw reads
-Short sequencing reads in fastq format (Illumina platform). **Note: Other platforms, notably Pacific Biosciences-generated long reads, should be acceptable input; however, since data are pre-assembled on-instrument it is likely that the Assemble step (below) is unnecessary.**
+iShort sequencing reads in fastq format (Illumina platform). **Note: Other platforms, notably Pacific Biosciences-generated long reads, should be acceptable input; however, since data are pre-assembled on-instrument it is likely that the Assemble step (below) is unnecessary.**
 ### (Optional) Sample-specific molecular barcodes
 Sequences required for sample-level demultiplexing.
 ### (Optional) Locus-level molecular barcodes
@@ -42,6 +42,21 @@ In its current implementation the NMDP pipeline simply reformats aligned consens
 ## Interpret
 Several methods for interpreting consensus DNA sequence are available.
 ### Cross-reference to IMGT-HLA
+#### VCF representation
+#### Allele equivalence
+Calculation of equivalent insertion and deletion regions – Short reads are often aligned with gaps in either the read or reference sequence indicating the possible occurrence of short deletions or insertions, respectively. Gaps may not be positioned uniquely with respect to a given reference or consensus assembly sequence. Rather, a range of positions—known as the equivalent [equivalent insertion and deletion region](http://bioinformatics.oxfordjournals.org/content/26/6/722.long) (EIR) —may be required. [Improper representation is common](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0062803) in public databases  leading to misinterpretation and errors of considerable consequence, especially where data are patient-derived and genetic results are applied clinically. The following table and figure together illustrate differing representations and how they may be resolved using proper implementation of EIR.<br>
+<br>
+`chr6    32584700    G    1    .    0    .    .    chr6    32584700    .    G    G    .    PASS    SNP`<br>
+`chr6    32584701    G    1    .    0    .    .    chr6    32584701    .    G    G    .    PASS    SNP`<br>
+`chr6    32584702    A    1    .    0    .    .    chr6    32584702    .    A    A    .    PASS    SNP`<br>
+`chr6    32584703    G    1    .+6CCTCCA    0    .    .    chr6    32584703    .    G    G    .    PASS    SNP`<br>
+`chr6    32584704    C    1    .    0    .    .    chr6    32584704    .    C    C    .    PASS    SNP`<br>
+`chr6    32584705    C    1    .    0    .    .    chr6    32584705    .    C    CTCCACC    .    PASS    INS`<br>
+`chr6    32584706    C    1    .    0    .    .    chr6    32584706    .    C    C    .    PASS    SNP`<br>
+`chr6    32584707    C    1    G    0    .    .    chr6    32584707    .    C    C    .    PASS    SNP`<br>
+`chr6    32584708    A    1    .    0    .    .    chr6    32584708    .    A    A    .    PASS    SNP`<br>
+<br>
+[[images/eir-calculation.png]]
 ### Assign nomenclature
 Filtered, FASTA-formatted consensus sequences can be uploaded to an interpretation service provided by the NMDP:<br>
 <br>
