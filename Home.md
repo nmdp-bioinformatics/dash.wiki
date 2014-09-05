@@ -1,5 +1,5 @@
-![Data Standards Hackathon - DaSH](https://cloud.githubusercontent.com/assets/8570385/4139058/bf45c0da-3396-11e4-9543-359c8ade6abf.png)
-<!-- [[images/Hackathon_SaveTheDate.png]] -->
+<!-- ![Data Standards Hackathon - DaSH](https://cloud.githubusercontent.com/assets/8570385/4139058/bf45c0da-3396-11e4-9543-359c8ade6abf.png) -->
+[[images/Hackathon_SaveTheDate.png]]
 **_Data Standards Hackathon - developing a new way to exchange NGS data for HLA and KIR_**
 
 **_September 26 & 27, 2014_**
