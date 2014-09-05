@@ -5,9 +5,12 @@ Flume is designed to enable processing of targeted HLA NGS with the intent of fu
 <br>
 Flume represents what we consider to be a minimally viable workflow for generating consensus DNA sequence and interpretable alleles. **It has not been validated for clinical use.**
 # Abstract
+Due to the relatively low cost of NGS, use of this technology shifts efforts from data acquisition toward processing, analysis, and interpretation. Innumerable methods are available for these purposes, but several design patterns are common. Flume is an initial attempt to integrate necessary components into an automatable NGS processing workflow, which can be applied the MHC, a region that represents significant human genetic variation with broad research and clinical application.<br>
+<br>
+The workflow includes all necessary components for its execution, including IT infrastructure and hardware (cloud); development and test environment; application programming interfaces, tools and software; reference databases and documentation for producing HML from raw sequencing reads.
 ## Inputs
 ### Raw reads
-iShort sequencing reads in fastq format (Illumina platform). **Note: Other platforms, notably Pacific Biosciences-generated long reads, should be acceptable input; however, since data are pre-assembled on-instrument it is likely that the Assemble step (below) is unnecessary.**
+Short sequencing reads in fastq format (Illumina platform). **Note: Other platforms, notably Pacific Biosciences-generated long reads, should be acceptable input; however, since data are pre-assembled on-instrument it is likely that the Assemble step (below) is unnecessary.**
 ### (Optional) Sample-specific molecular barcodes
 Sequences required for sample-level demultiplexing.
 ### (Optional) Locus-level molecular barcodes
