@@ -1,12 +1,12 @@
 ## DaSH
 
 * [[Home]]
-* Tool access, how to login to AWS
+* [[Tool access]] - how to login to AWS during the Hackathon
 * [[Use cases]]
 * Tools
   * [[MIRING]]
   * [[HML]]
   * Pipeline tools
   * [[Public resources]]
-* Data
+* [[Data]]
 * [[Github help]]
