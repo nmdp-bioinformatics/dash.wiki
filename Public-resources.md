@@ -1,5 +1,4 @@
 ## Public resources & tools
-
 ### NCBI Tools
 * [eUtiliies Quickstart Guide](http://www.ncbi.nlm.nih.gov/books/NBK25500/)
 * [Genetic Test Registry - GTR](http://www.ncbi.nlm.nih.gov/gtr/)
@@ -14,6 +13,10 @@
   * NGS Example: [Phase-defined complete sequencing of the HLA genes by next-generation sequencing](http://www.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?study=DRP000941) _Hosomich K1, Jinam TA, Mitsunaga S, Nakaoka H, Inoue I._
     * [36 experiments](http://www.ncbi.nlm.nih.gov/sra/?term=DRP000941)
     * [72 runs](ftp://ftp-trace.ncbi.nlm.nih.gov/sra/sra-instant/reads/ByStudy/sra/DRP/DRP000/DRP000941/)
+
+### Other resources
+* [IMGT/HLA](http://www.ebi.ac.uk/ipd/imgt/hla/)
+* [1000 Genomes](http://www.1000genomes.org/)
 
   
 
