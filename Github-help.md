@@ -10,3 +10,9 @@ Here are some resources for learning about github:
   * [github-cheat-sheet](http://git.io/sheet)
 * Printable PDF file containing common git commands, from [training.github.com](https://training.github.com) 
   * [git cheat sheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
+* [GUI Tools](http://git-scm.com/downloads/guis)
+  * [GitHub Mac](https://mac.github.com/)
+  * [GitHub Windows](https://mac.github.com/)
+  * [SourceTree](http://www.sourcetreeapp.com/) - A free Git and Mercurial client for Windows or Mac
+  *
+
