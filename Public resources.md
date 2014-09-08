@@ -13,6 +13,7 @@ NCBI Tools
 * [NCBI Sequence Read Archive - SRA](http://www.ncbi.nlm.nih.gov/sra)
   * [SRA Overview including Quickstart and FAQ](http://www.ncbi.nlm.nih.gov/Traces/sra/)
   * [Search results of SRA studies containing 'HLA'](http://www.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=studies&f=study&term=HLA&go=Go)
+  * SRA example: [Phase-defined complete sequencing of the HLA genes by next-generation sequencing](http://www.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?study=DRP000941)
 
 
 
