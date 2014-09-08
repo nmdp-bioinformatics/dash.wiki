@@ -1,7 +1,5 @@
 ## Public resources & tools
 
-* [Genotype List (GL) Service](https://code.google.com/p/genotype-list/)
-
 ### NCBI Tools
 * [eUtiliies Quickstart Guide](http://www.ncbi.nlm.nih.gov/books/NBK25500/)
 * [Genetic Test Registry - GTR](http://www.ncbi.nlm.nih.gov/gtr/)
