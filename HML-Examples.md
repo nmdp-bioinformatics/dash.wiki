@@ -9,6 +9,13 @@
 | A | DNA | allele code |    | [case.05.1a.v030.xml](https://github.com/nmdp-bioinformatics/dash/blob/master/hml/case.05.1a.v030.xml) |   |  |
 | A | DNA | genotype list |    | [case.05.1b.v030.xml](https://github.com/nmdp-bioinformatics/dash/blob/master/hml/case.05.1b.v030.xml) |   | [case.05.1.v093.xml](https://github.com/nmdp-bioinformatics/dash/blob/master/hml/case.05.1a.v093.xml) |
 
+| Locus | Method | Reporting<br \>Format | HML |
+| ----- | ------ | --------------------- | ------- | ------- | --------- | ----------|
+| A | DNA | allele code | [case.05.1a.v030.xml](https://github.com/nmdp-bioinformatics/dash/blob/master/hml/case.05.1a.v030.xml) |
+| A | DNA | genotype list | [case.05.1b.v030.xml](https://github.com/nmdp-bioinformatics/dash/blob/master/hml/case.05.1b.v030.xml)<br \>[case.05.1.v093.xml](https://github.com/nmdp-bioinformatics/dash/blob/master/hml/case.05.1a.v093.xml) |
+
+
+
 ### Example 5.1
 Lab 999 typed a sample for center 123 for the ABDR project. 
 The typing was performed on Jan 23, 2004. 
