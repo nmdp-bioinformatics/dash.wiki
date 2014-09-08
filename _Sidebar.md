@@ -5,7 +5,7 @@
 * [[Use cases]]
 * Tools
   * [[MIRING]]
-  * [HML 1.0](HML)
+  * [[HML]]
   * Pipeline tools
   * Public resources
 * Data
