@@ -6,8 +6,7 @@
 * Tools
   * [[MIRING]]
   * [[HML]]
-  * [[GL Service]]
   * Pipeline tools
-  * Public resources
+  * [[Public resources]]
 * Data
 * [[Github help]]
