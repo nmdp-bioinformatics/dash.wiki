@@ -4,8 +4,25 @@
 | ------- | ------- | -------- | ----------- |
 | 5.1     | [5.1_0.3](#example-51-in-hml-03) | [5.1_0.93](#example-51-in-hml-093) |             |
 
+| Gene Family | Locus | Method | Reporting<br \>Format | HML 0.2 | HML 0.3 | HML 0.3.3 | HML 0.9.3 |
+| ----------- | ----- | ------ | --------------------- | ------- | ------- | --------- | ----------|
+| HLA | A | DNA | allele code |    | [case.05.1a.v033.xml](https://github.com/nmdp-bioinformatics/dash/blob/master/hml/case.05.1a.v030.xml) |   |  |
+| HLA | A | DNA | genotype list |    | [case.05.1b.v033.xml](https://github.com/nmdp-bioinformatics/dash/blob/master/hml/case.05.1b.v030.xml) |   | [case.05.1.v093.xml](https://github.com/nmdp-bioinformatics/dash/blob/master/hml/case.05.1a.v093.xml) |
+
 [case.05.1.html](https://github.com/nmdp-bioinformatics/dash/blob/master/hml/case.05.1.html)<br />
-[case.05.1.v093.htm](https://github.com/nmdp-bioinformatics/dash/blob/master/hml/case.05.1.v093.hml)
+```html:github:nmdp-bioinformatics/dash/hml/case.05.1.html
+```
+<br \>
+
+[[include:nmdp-bioinformatics/dash/master/hml/case.05.1.html]]
+[example 1](https://github.com/nmdp-bioinformatics/dash/blob/master/hml/Hand-converted%20examples/Example1_1_DT.xml)
+
+```xml:github:hml/Hand-converted examples/Example1_1_DT.xml
+
+```
+<br \>
+```xml:github:gollum/gollum/master/test/file_view/1_file.txt```
+<br \>
 
 ### Example 5.1
 Lab 999 typed a sample for center 123 for the ABDR project. 
