@@ -5,7 +5,7 @@
 | 5.1     | [5.1_0.3](#example-51-in-hml-03) | [5.1_0.93](#example-51-in-hml-093) |             |
 
 [case.05.1.html](https://github.com/nmdp-bioinformatics/dash/blob/master/hml/case.05.1.html)<br />
-[case.05.1.v093.htm](https://github.com/nmdp-bioinformatics/dash/blob/master/hml/case.05.1.htm)
+[case.05.1.v093.htm](https://github.com/nmdp-bioinformatics/dash/blob/master/hml/case.05.1.v093.hml)
 
 ### Example 5.1
 Lab 999 typed a sample for center 123 for the ABDR project. 
