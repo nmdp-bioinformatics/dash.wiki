@@ -1,7 +1,15 @@
 ## Public resources & tools
 
 * [Genotype List (GL) Service](https://code.google.com/p/genotype-list/)
+
+NCBI Tools
+* [eUtiliies Quickstart Guide](http://www.ncbi.nlm.nih.gov/books/NBK25500/)
 * [Genetic Test Registry - GTR](http://www.ncbi.nlm.nih.gov/gtr/)
+  * [GTR submission tutorial](http://www.ncbi.nlm.nih.gov/gtr/docs/submit/)
+  * [GTR Data access and download](http://www.ncbi.nlm.nih.gov/gtr/docs/maintenance_use/) <br\>Please note: GTR currently only allows access through
+    * web interface
+    * eSearch and eSummary
+    * downloading the entire GTR 
 * [NCBI Sequence Read Archive - SRA](http://www.ncbi.nlm.nih.gov/sra)
   * [SRA Overview including Quickstart and FAQ](http://www.ncbi.nlm.nih.gov/Traces/sra/)
   * [Search results of SRA studies containing 'HLA'](http://www.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=studies&f=study&term=HLA&go=Go)
