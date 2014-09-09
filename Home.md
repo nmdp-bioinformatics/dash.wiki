@@ -20,3 +20,8 @@ Hackathon attendees should be prepared to provide feedback on:
 * additional elements required to qualify as a MIBBI.
 
 The hackathon’s success will be measured by our ability to achieve interoperability for the community and a vetted MIRING and HML 1.0. 
+
+
+***
+
+_Contact Michael Wright at mwright@nmdp.org for more information_
