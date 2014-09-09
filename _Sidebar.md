@@ -8,6 +8,7 @@
   * [[HML]]
   * [[GL Service]]
   * [[Pipeline tools]]
+  * [[Validation tools]]
   * [[Public resources]]
 * [[Data]]
 * [[Github help]]
