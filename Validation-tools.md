@@ -8,7 +8,7 @@ List of tools that can be used for validation.
 ### Examples
 * Serology Example:  [http://d1ipr-m1:8080/antigen/cxf/rest/antigen/valid/A/2](http://d1ipr-m1:8080/antigen/cxf/rest/antigen/valid/A/2)
 * DNA Example: [http://d1ipr-m1:8080/antigen/cxf/rest/antigen/valid/A*01:02](http://d1ipr-m1:8080/antigen/cxf/rest/antigen/valid/A*01:02)
-* Allele Code Example:  [http://d1ipr-m1:8080/antigen/cxf/rest/antigen/valid/A*02:XX](http://d1ipr-m1:8080/antigen/cxf/rest/antigen/valid/A*02:XX])
+* Allele Code Example:  [http://d1ipr-m1:8080/antigen/cxf/rest/antigen/valid/A*02:XX](http://d1ipr-m1:8080/antigen/cxf/rest/antigen/valid/A*02:XX)
 * Invalid Example: [http://d1ipr-m1:8080/antigen/cxf/rest/antigen/valid/A*02:BAD](http://d1ipr-m1:8080/antigen/cxf/rest/antigen/valid/A*02:BAD)
 
 ### Resources
