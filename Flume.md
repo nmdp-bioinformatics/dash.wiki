@@ -5,7 +5,7 @@ A simple workflow to generate research-grade consensus sequences from high-throu
 # Scope
 Flume is designed to enable processing of targeted HLA NGS with the intent of further open source development to allow processing of additional genomic regions such as ABO/Rh, other targeted gene systems, whole-exomes or whole-genomes with paired or unpaired data from multiple sequencing platforms (Sanger, Illumina, Pacific Biosciences, Oxford Nanopore, Ion Torrent, or combinations thereof) and diverse applications (research, donor recruitment typing, clinical diagnostics, etc). Where specific parameters, filtering criteria, software or hardware configurations appear to overfit the pipeline to targeted HLA NGS the NMDP will document and disclose as release notes.<br>
 <br>
-Flume represents what we consider to be a minimally viable workflow for generating consensus DNA sequence and interpretable alleles.
+Flume represents what we consider to be a minimally viable workflow for generating consensus DNA sequence and interpretable alleles. Further details are provided below or you can get started with a [tutorial]([https://github.com/nmdp-bioinformatics/dash/wiki/Flume_Tutorial).
 # Abstract
 Due to the relatively low cost of NGS, use of this technology shifts efforts from data acquisition toward processing, analysis, and interpretation. Innumerable methods are available for these purposes, but several design patterns are common. Flume is an initial attempt to integrate necessary components into an automatable NGS processing workflow, which can be applied the MHC, a region that represents significant human genetic variation with broad research and clinical application.<br>
 <br>
