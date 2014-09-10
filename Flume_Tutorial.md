@@ -7,7 +7,7 @@ Will create a local clone (working copy) of the GitHub repository, which contain
 Public sample data from the [sequence read archive](http://www.ncbi.nlm.nih.gov/sra) are provided here:<br>
 `/mnt/common/data/incoming/nmdp/Proposed_Hackathon_Dataset/DRP000941/`<br>
 <br>
-These are phased NGS data for 6-loci HLA published by Hosomichi et al, 2013. There are 73 files, which must be decompressed from SRA format to FASTQ before processing. SRA provides tools for this purpose. The decompressed data are also provided in fastq/
+These are phased NGS data for 6-loci HLA published by [Hosomichi](http://www.ncbi.nlm.nih.gov/pubmed/?term=Phase-defined+complete+sequencing+of+the+HLA+genes+by+next-generation+sequencing) et al, 2013. There are 73 files, which must be decompressed from SRA format to FASTQ before processing. SRA provides tools for this purpose. The decompressed data are also provided in fastq/
 # Run the pipeline
 
 # Interpret and validate the results
