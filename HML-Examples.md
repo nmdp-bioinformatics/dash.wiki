@@ -1,12 +1,23 @@
 ## HML Examples
 ### NGS examples
-| Locus | Method | Reporting<br />Format | HML | Other info | 
-| ----- | ------ | --------------------- | ------- | ------- | --------- | ----------|
-|  |  |  |  |  |  |  |  |
+| Locus | Method | Interpretation<br />Format | HML | Other info | 
+| ----- | ------ | --------------------- | ------- | ------- |
+| A<br />B | NGS | GL String  | hml_0_9_4-example1-classI-AB-ngs-sanger.hml |  |
+| DRB1 | NGS | GL String  | hml_0_9_4-example2-classII-DRB1-ngs.hml |  |
 
-### How examples from previous versions of HML can be reported in v0.93
-| Locus | Method | Reporting<br />Format | HML | Other info | 
-| ----- | ------ | --------------------- | ------- | ------- | --------- | ----------|
+### Examples of older technologies in HML 0.94 
+| Locus | Method | Interpretation<br />Format | HML | Other info | 
+| ----- | ------ | --------------------- | ------- | ------- |
+| A<br />B<br />C |  | Haploid | hml_0_9_4-example3-nointerp.xml | three samples; no primary data or interpretation  |
+| DRB1<br />DQB1<br />DPB1<br /> | SBT | Haploid<br />(allele code<br />and allele)  | hml_0_9_4-example4-sbtsanger.xml |  |
+| A<br />B<br />C<br /> | SBT | Haploid<br />(allele code<br /> and allele)  | hml_0_9_4-example5-gssp.xml |  |
+| DPA1<br />DPB1 | SSO |  Haploid <br />(allele) | hml_0_9_4-example6-sso.xml |  |
+DPA1
+
+
+### Examples from previous versions of HML converted to v0.93
+| Locus | Method | Interpretation<br />Format | HML | Other info | 
+| ----- | ------ | --------------------- | ------- | ------- ||
 | A | DNA | allele code | [case.05.1a.v030.xml](https://github.com/nmdp-bioinformatics/dash/blob/master/hml/case.05.1a.v030.xml) | Lab 999 typed a sample for center 123 for the ABDR project for NMDP ID: 444-333-2. The typing was performed on Jan 23, 2004. The results are: <br />A*0102, A*0103 <br />A*0103, A*0106  |
 | A | DNA | genotype list | [case.05.1b.v030.xml](https://github.com/nmdp-bioinformatics/dash/blob/master/hml/case.05.1b.v030.xml)<br />[case.05.1.v093.xml](https://github.com/nmdp-bioinformatics/dash/blob/master/hml/case.05.1.v093.xml) | (same as above, but reported as genotype list instead of allele code)<br \>Lab 999 typed a sample for center 123 for the ABDR project for NMDP ID: 444-333-2. The typing was performed on Jan 23, 2004. The results are:<br />A*0102, A*0103 <br />A*0103, A*0106 |
 | B | SBT | genotype list | [ex_4_1.v033.xml](https://github.com/nmdp-bioinformatics/dash/blob/master/hml/ex_4_1.v033.xml)<br /> [ex_4_1.v093.xml](https://github.com/nmdp-bioinformatics/dash/blob/master/hml/ex_4_1.v093.xml)| In this case there is an intronic or exon1 gSSP reagent that is uninformative for our local interpretation. The gssp tag with no contents is an indicator of a hemizygous product |
