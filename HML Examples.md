@@ -1,5 +1,10 @@
 ## HML Examples
+### NGS examples
+| Locus | Method | Reporting<br />Format | HML | Other info | 
+| ----- | ------ | --------------------- | ------- | ------- | --------- | ----------|
+|  |  |  |  |  |  |  |  |
 
+### How examples from previous versions of HML can be reported in v0.93
 | Locus | Method | Reporting<br />Format | HML | Other info | 
 | ----- | ------ | --------------------- | ------- | ------- | --------- | ----------|
 | A | DNA | allele code | [case.05.1a.v030.xml](https://github.com/nmdp-bioinformatics/dash/blob/master/hml/case.05.1a.v030.xml) | Lab 999 typed a sample for center 123 for the ABDR project for NMDP ID: 444-333-2. The typing was performed on Jan 23, 2004. The results are: <br />A*0102, A*0103 <br />A*0103, A*0106  |
