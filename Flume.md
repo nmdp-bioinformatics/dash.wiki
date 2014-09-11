@@ -50,21 +50,8 @@ Several methods for interpreting consensus DNA sequence are available.
 ### Cross-reference to IMGT-HLA
 #### VCF representation
 #### Allele equivalence
-Calculation of equivalent insertion and deletion regions – Short reads are often aligned with gaps in either the read or reference sequence indicating the possible occurrence of short deletions or insertions, respectively. Gaps may not be positioned uniquely with respect to a given reference or consensus assembly sequence. Rather, a range of positions—known as the equivalent [equivalent insertion and deletion region](http://bioinformatics.oxfordjournals.org/content/26/6/722.long) (EIR) —may be required. [Improper representation is common](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0062803) in public databases  leading to misinterpretation and errors of considerable consequence, especially where data are patient-derived and genetic results are applied clinically. The following table and figure together illustrate differing representations and how they may be resolved using proper implementation of EIR.<br>
-<br>
-`chr6    32584700    G    1    .    0    .    .    chr6    32584700    .    G    G    .    PASS    SNP`<br>
-`chr6    32584701    G    1    .    0    .    .    chr6    32584701    .    G    G    .    PASS    SNP`<br>
-`chr6    32584702    A    1    .    0    .    .    chr6    32584702    .    A    A    .    PASS    SNP`<br>
-`chr6    32584703    G    1    .+6CCTCCA    0    .    .    chr6    32584703    .    G    G    .    PASS    SNP`<br>
-`chr6    32584704    C    1    .    0    .    .    chr6    32584704    .    C    C    .    PASS    SNP`<br>
-`chr6    32584705    C    1    .    0    .    .    chr6    32584705    .    C    CTCCACC    .    PASS    INS`<br>
-`chr6    32584706    C    1    .    0    .    .    chr6    32584706    .    C    C    .    PASS    SNP`<br>
-`chr6    32584707    C    1    G    0    .    .    chr6    32584707    .    C    C    .    PASS    SNP`<br>
-`chr6    32584708    A    1    .    0    .    .    chr6    32584708    .    A    A    .    PASS    SNP`<br>
-<br>
-Calculating the equivalent insertion and deletion region demonstrating how the first (query) from the table above can be rotated into the second (target). For a given reference sequence (or snippet) an insertion or deletion pattern can be rotated leftward or rightward as described in the algorithm above. In this case the beginning rotation is possible because the first letter in the insertion pattern matches the reference (C:C) whereby the insertion is moved right one position and the pattern is rotated (CCTCCA --> CTCCAC). In other words the first letter of the insertion 'C' replaces the reference 'C', which is appended to the pattern. The next rotation is possible because, again, the first letter in the (rotated) insertion pattern matches the reference (C:C). The insertion is moved right one more position and the pattern is rotated (CTCCAC --> TCCACC). The next rotation is not possible because the first letter in the insertion pattern does not match the reference (T:C) so the algorithm exits normally and the equivalent region for this insertion with respect to the reference is chr6:32584703-32584705.<br>
-<br>
-[[images/eir-calculation.png]]
+Calculation of equivalent insertion and deletion regions – Short reads are often aligned with gaps in either the read or reference sequence indicating the possible occurrence of short deletions or insertions, respectively. Gaps may not be positioned uniquely with respect to a given reference or consensus assembly sequence. Rather, a range of positions—known as the equivalent [equivalent insertion and deletion region](http://bioinformatics.oxfordjournals.org/content/26/6/722.long) (EIR) —may be required. [Improper representation is common](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0062803) in public databases  leading to misinterpretation and errors of considerable consequence. Proper [[EIR_Implementation]] is critical, especially where data are patient-derived and genetic results are applied clinically.
+
 ### Assign nomenclature
 Filtered, FASTA-formatted consensus sequences can be uploaded to an interpretation service provided by the NMDP:<br>
 <br>
