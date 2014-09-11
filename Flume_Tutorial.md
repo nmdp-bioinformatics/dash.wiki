@@ -1,4 +1,4 @@
-This tutorial assumes you have an AWS account registered with the NMDP -- Jeremy needs to fill some of this in or I can link to his documentation
+This tutorial assumes you have an Amazon Web Services account registered with the NMDP. This will grant you access to a public machine image with all the data, tools, and compute infrastructure you need to proceed. If you do not have these things, go [here](https://github.com/nmdp-bioinformatics/dash/wiki/Tool-access) first.
 # Get the code
 `git clone git@puppet.nmdp-br.aws:/parallel_genomic.git`<br>
 <br>
