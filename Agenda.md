@@ -26,10 +26,3 @@
 | 3:00 pm  | **Report back from groups**<br />Each group reports on what they did during the hackathon. |
 | 4:00pm  | **Close of meeting** |
 | Evening  | **Informal discussions** |
-
-
-
-### Potential Topics
-* Creating HML
-* Consuming HML
-* Validation
