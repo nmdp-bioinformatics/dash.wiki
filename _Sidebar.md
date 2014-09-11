@@ -8,7 +8,7 @@
   * [[MIRING]]
   * [[HML]]
   * [[GL Service]]
-  * [[Flume]] a pipeline for processing NGS data
+  * [[Pipeline]]
   * [[Validation tools]]
   * [[Public resources]]
 * [[Data]]
