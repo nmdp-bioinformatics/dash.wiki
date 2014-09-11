@@ -4,7 +4,6 @@
 * [[Agenda]] (draft)
 * [[Preparing for the Hackathon]]
 * [[Tool access]]
-* [[Use cases]]
 * Tools
   * [[MIRING]]
   * [[HML]]
