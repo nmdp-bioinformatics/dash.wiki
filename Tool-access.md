@@ -13,7 +13,7 @@ _The following items will be documented very shortly_
 * requesting an account on the NMDP-provided instance
 * <strike>tools included on the AMI, and NMDP-provided instance</strike>
 
-## tools included on the AMI (and on the NMDP-provided instance)
+## Tools included on the AMI (and on the NMDP-provided instance)
 * standard Linux system tools, including wget, curl, emacs, vim
 * source control manipulation tools:  git, subversion
 * java development tools:  openjdk 1.7, maven
