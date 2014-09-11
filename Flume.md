@@ -69,4 +69,4 @@ We're very interested in maintaining, contributing to, and managing an open sour
 ## Optimize
 . Assembly methods (the most critical step)<br>
 . Interpretation and nomenclature assignment to allow genetic matching that can scale to higher resolution typing of the MHC as well as other gene families that are important for immunohistocompatibility (see below)<br>
-. Replace the predominant data model -- move away from format-specific I/O between algorithmic components toward unified, distributed stores such as [ADAM](https://github.com/bigdatagenomics/adam)
+. Predominant data model -- move away from format-specific I/O between algorithmic components and batch processing toward unified, distributed storage-compute platforms such as [ADAM](https://github.com/bigdatagenomics/adam)
