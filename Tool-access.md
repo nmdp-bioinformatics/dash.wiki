@@ -11,3 +11,4 @@ _The following items will be documented very shortly_
 * finding the data on the AMI
 * logging into the NMDP-provided instance
 * requesting an account on the NMDP-provided instance
+* tools included on the AMI, and NMDP-provided instance
