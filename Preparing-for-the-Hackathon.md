@@ -36,3 +36,5 @@ Groups with common interests will be formed. Possible topics include:
       * acknowledgements
       * error reporting
     * data storage/staging
+
+If you have any topics that you think we should add to this list please email mwright@nmdp.org and I can add it, unless you wish to edit the page immediately.
