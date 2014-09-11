@@ -22,7 +22,7 @@ Full human genomic reference sequence, properly indexed.
 ### IMGT-HLA
 Reference sequence typed at various resolution for HLA and KIR genes.
 ## Outputs
-Pipeline outputs are organized into two directories, which must be present (in addition to raw/) for the pipeline to execute.
+Pipeline outputs are organized into two directories. These are required in addition to the raw/ input directory for the pipeline to execute
 ### Intermediate
 Includes processes reads, such as debarcoding (if applicable) and consensus assembled sequences in FASTA format
 ### Final
