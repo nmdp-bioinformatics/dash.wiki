@@ -4,7 +4,7 @@ Our objective is to provide all necessary components to execute the pipeline and
 # Purpose
 A simple workflow to generate research-grade consensus sequences from high-throughput (next-generation) DNA sequencing of individual or multiplexed, clonally-amplified genes representing the MHC, including [human leukocyte antigen](http://en.wikipedia.org/wiki/Human_leukocyte_antigen) (HLA)-A, -B, -C, -DQB1, -DPB1, and -DRB1 as well as [killer-cell immunoglobulin-like receptor](http://en.wikipedia.org/wiki/Killer-cell_immunoglobulin-like_receptor) (KIR).<br>
 <br>
-All documentation and code referenced therein are intended for **NON-CLINICAL RESEARCH USE ONLY**.
+All documentation and code referenced herein are intended for **NON-CLINICAL RESEARCH USE ONLY**.
 # Scope
 The pipeline is designed to enable processing of targeted HLA NGS with the intent of further open source development to allow processing of additional genomic regions such as ABO/Rh, other targeted gene systems, whole-exomes or whole-genomes with paired or unpaired data from multiple sequencing platforms (Sanger, Illumina, Pacific Biosciences, Oxford Nanopore, Ion Torrent, or combinations thereof) and diverse applications (research, donor recruitment typing, clinical diagnostics, etc). Where specific parameters, filtering criteria, software or hardware configurations appear to overfit the pipeline to targeted HLA NGS the NMDP will document and disclose as release notes.
 # Methods
