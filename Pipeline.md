@@ -8,7 +8,7 @@ All documentation and code referenced therein are intended for **NON-CLINICAL RE
 # Scope
 The pipeline is designed to enable processing of targeted HLA NGS with the intent of further open source development to allow processing of additional genomic regions such as ABO/Rh, other targeted gene systems, whole-exomes or whole-genomes with paired or unpaired data from multiple sequencing platforms (Sanger, Illumina, Pacific Biosciences, Oxford Nanopore, Ion Torrent, or combinations thereof) and diverse applications (research, donor recruitment typing, clinical diagnostics, etc). Where specific parameters, filtering criteria, software or hardware configurations appear to overfit the pipeline to targeted HLA NGS the NMDP will document and disclose as release notes.<br>
 <br>
-The pipeline represents what we consider to be a minimally viable workflow for generating consensus DNA sequence and interpretable alleles. Further details are provided in the [methods](https://github.com/nmdp-bioinformatics/pipeline/wiki/Methods) or you can get started with a [tutorial](https://github.com/nmdp-bioinformatics/pipeline/wiki/Tutorial).
+The pipeline represents what we consider to be a minimally viable workflow for generating consensus DNA sequence and interpretable alleles. Further details are provided in the [methods](https://github.com/nmdp-bioinformatics/pipeline/wiki/Methods) or you can get started with a [tutorial](https://github.com/nmdp-bioinformatics/dash/wiki/Tutorial).
 # Methods
 ## Inputs
 ### Raw reads
