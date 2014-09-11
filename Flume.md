@@ -61,3 +61,12 @@ Will produce combinations of possible allele assignments as a genotype list stri
 ### (Transcribe) Translate and annotate de novo
 cDNA sequences may be translated in silico into corresponding protein sequences. Further annotation (currently out of scope) may identify site-specific sequence conservation, nucleic- or amino-acid-level lesions likely to affect protein structure or (patho)physiological function. Many open source tools are available for this purpose.
 # Further work
+We're very interested in maintaining, contributing to, and managing an open source solution for NGS of the MHC. Current and future efforts are aimed at further optimization and validation of the workflow.
+## Validate
+. With other gene families (including KIR and ABO/Rh)<br>
+. With data from other sequencing platforms<br>
+. With multiple target capture methods<br>
+## Optimize
+. Assembly methods (the most critical step)<br>
+. Interpretation and nomenclature assignment to allow genetic matching that can scale to higher resolution typing of the MHC as well as other gene families that are important for immunohistocompatibility (see below)<br>
+. Replace the predominant data model -- move away from format-specific I/O between algorithmic components toward unified, distributed stores such as [ADAM](https://github.com/bigdatagenomics/adam)
