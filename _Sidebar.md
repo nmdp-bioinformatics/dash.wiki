@@ -1,8 +1,8 @@
 ## DaSH
 
 * [[Home]]
-* [[What to expect at the hackathon]]
-* [[Tool access]] - how to login to AWS during the Hackathon
+* [[Agenda]] (draft)
+* [[Tool access]]
 * [[Use cases]]
 * Tools
   * [[MIRING]]
