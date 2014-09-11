@@ -4,7 +4,7 @@ The purpose of DaSH is to have **implementers** work to integrate a toolset with
 
 An AWS computing environment with tools and sample data will be available. Participants are encouraged to bring their own sample data, and workflow issues and questions. You should bring your own laptops with your own development tools and ssh and sftp clients to connect to the servers. Although there will be a short presentation explaining this environment at the beginning of the hackathon, we recommend that you prepare ahead of time by reading and understanding the [[Tool Access]] page on this wiki.
 
-While you don't need a github account to download and use the resources from DaSH, we encourage you to create an account so that you can submit issues & code, and make changes to the wiki. Documentation for how to use github and the wiki can be found on [[Github Help]].
+While you don't need a github account to download and use the resources from DaSH, we encourage you to [create an account](https://github.com/join) so that you can submit issues & code, and make changes to the wiki. Documentation for how to use github and the wiki can be found on [[Github Help]].
 
 Groups with common interests will be formed. Possible topics include:
 
