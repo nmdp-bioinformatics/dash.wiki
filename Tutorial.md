@@ -32,7 +32,7 @@ The parameters are as follows:
 -b is the minimum breadth-of-coverage filter
 ```
 You may validate that the consensus sequences were correctly filtered by uploading to the [UCSC genome browser](http://genome.ucsc.edu/cgi-bin/hgGateway?hgsid=369426855_TLonAdJRBcjX9SeT3WfVfc5lxUB8):
-
+[images/Screen_Shot_2014-09-11_at_12.32.07_PM.png]
 <br>
 Finally, use the NMDP's interpretation service to assign nomenclature on the command-line. A simple web-interface is also available (not shown):<br>
 <br>
