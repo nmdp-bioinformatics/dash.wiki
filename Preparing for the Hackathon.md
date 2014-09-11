@@ -10,19 +10,12 @@ Groups with common interests will be formed. Possible topics include:
 
 * for Developers
   * Pipeline - going from raw reads to HML
-  * How to parse/consume HML
-  * Operational issues
-    * security
-    * communications
-      * transport mechanism
-      * acknowledgements
-      * error reporting
-    * data storage/staging
-  * How to use external references from HML
+  * Parsing/consuming HML
+  * Using external references in HML
     * GL Service
     * NCBI Genetic Testing Registry (GTR)
     * Sequence Read Archive (SRA) like resources for raw reads
-  * Validation
+  * Validation tools
     * Syntactic - schema
     * Semantic
       * Does the message make sense?
@@ -36,3 +29,10 @@ Groups with common interests will be formed. Possible topics include:
   * How to represent novel polymorphisms
   * How to represent unreferenced sequences
   * Date formats - XDS vs ISO8601 (dealing with colons and dashes)
+  * Operational issues
+    * security
+    * communications
+      * transport mechanism
+      * acknowledgements
+      * error reporting
+    * data storage/staging
