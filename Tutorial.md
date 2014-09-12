@@ -16,10 +16,12 @@ Public sample data from the [sequence read archive](http://www.ncbi.nlm.nih.gov/
 ```
 Each file (73 total) contains phased NGS data for 6-locus HLA published by [Hosomichi](http://www.ncbi.nlm.nih.gov/pubmed/?term=Phase-defined+complete+sequencing+of+the+HLA+genes+by+next-generation+sequencing) et al, 2013. The files must be decompressed from SRA format to FASTQ before processing. SRA provides tools for this purpose. The decompressed data are also provided in the fastq/ directory.
 # Run the pipeline
-From within DRP000941/:<br>
+**Be Careful, please do not process all of the SRA data on the NMDP-provided AMI, use the following steps to copy data locally and run the pipeline on a single sample. Then scale up as you wish using your own Amazon account or other high-performance compute environment.**<br>
+<br>
+From within your cloned pipeline directory:<br>
 <br>
 ```
-bash /mnt/scratch/janderson/parallel_genomic/splitter.bash/splitter.bash fastq/
+bash splitter.bash /opt/data/tutorial/fastq/
 ```
 # Interpret and validate the results
 Clinical interpretation of HLA DNA sequence for transplantation is typically confined to the antigen recognition sites (ARS), which correspond to exons 2 and 3 or exon 2 of class I and class II HLA genes, respectively. The NMDP's interpretation service currently requires consensus sequences that are trimmed of sequence representing other structural elements (non-ARS exons, introns, promoters and other untranslated regions). We will use HLA-A results for a single homozygous sample DRR003809 (DKB) for illustrative purposes. The first step is to filter contigs by region, in this case exons 2 and 3 of HLA-A:<br>
