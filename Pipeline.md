@@ -55,10 +55,6 @@ Several methods for interpreting consensus DNA sequence are available.
 Calculation of equivalent insertion and deletion regions – Short reads are often aligned with gaps in either the read or reference sequence indicating the possible occurrence of short deletions or insertions, respectively. Gaps may not be positioned uniquely with respect to a given reference or consensus assembly sequence. Rather, a range of positions—known as the equivalent [equivalent insertion and deletion region](http://bioinformatics.oxfordjournals.org/content/26/6/722.long) (EIR) —may be required. [Improper representation is common](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0062803) in public databases  leading to misinterpretation and errors of considerable consequence. Proper [implementation](https://github.com/nmdp-bioinformatics/dash/wiki/EIR_Implementation) is critical, especially where data are patient-derived and genetic results are applied clinically.
 
 ### Assign nomenclature
-Filtered, FASTA-formatted consensus sequences can be uploaded to an interpretation service provided by the NMDP:<br>
-<br>
-`curl -T <file.fastq> http://emmes-dev:8080/hla/api/rs/interp ; echo`<br>
-<br>
-Will produce combinations of possible allele assignments as a genotype list string
+An [interpretation service](http://interp.b12x.org/hla/) will assign combinations of alleles as a [genotype list string](http://onlinelibrary.wiley.com/doi/10.1111/tan.12150/pdf) from filtered, FASTA-formatted consensus sequences. Go [here](https://github.com/nmdp-bioinformatics/dash/wiki/Tutorial#interpret-and-validate-the-results) to see an example.
 ### (Transcribe) Translate and annotate de novo
 cDNA sequences may be translated in silico into corresponding protein sequences. Further annotation (currently out of scope) may identify site-specific sequence conservation, nucleic- or amino-acid-level lesions likely to affect protein structure or (patho)physiological function. Many open source tools are available for this purpose.
