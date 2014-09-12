@@ -42,6 +42,11 @@ Figure 1 illustrates two overlapping contigs with identical sequences that shoul
 ### Apply consensus quality thresholds
 Sometimes contigs only partially align to the human reference with significant sequence (usually flanking) that is soft-clipped. Additionally, contigs may be assembled from reads outside of the genomic regions of interest (ROI) due to off-target capture effects or contamination. Filtering may include, but is not limited to, the following:
 #### Locus
+For some applications it is useful to limit analysis to specific genomic regions of scientific or clinical interest. For example, the full gene, all exons, or those representing the antigen recognition site. Common filter regions are provided in:
+```
+/opt/nmdp/regions/
+```
+For an example go [here](https://github.com/nmdp-bioinformatics/dash/wiki/Tutorial#interpret-and-validate-the-results).
 #### Consensus sequence length
 #### Consensus locus length
 #### Breadth-of-coverage
