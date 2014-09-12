@@ -37,7 +37,7 @@ The parameters are as follows:
 -b is the minimum breadth-of-coverage filter
 -c creates phased cDNA from exon-sequences on the same contig
 ```
-You may validate that the consensus sequences were correctly filtered by uploading to the [UCSC genome browser](http://genome.ucsc.edu/cgi-bin/hgGateway?hgsid=369426855_TLonAdJRBcjX9SeT3WfVfc5lxUB8):<br>
+You may validate that the consensus sequences were correctly filtered by uploading to the [UCSC genome browser](http://genome.ucsc.edu/cgi-bin/hgGateway?hgsid=369426855_TLonAdJRBcjX9SeT3WfVfc5lxUB8) BLAT tool:<br>
 <br>
 [[images/DKB-exon2-3.png]]<br>
 <br>
