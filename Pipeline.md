@@ -48,9 +48,13 @@ For some applications it is useful to limit analysis to specific genomic regions
 ```
 For an example go [here](https://github.com/nmdp-bioinformatics/dash/wiki/Tutorial#interpret-and-validate-the-results).
 #### Consensus sequence length
+The string length of the assembled contiguous sequence.
 #### Consensus locus length
+The length of the genomic region represented by an aligned contig. Note, the sequence length and locus length may differ where insertions and deletions are present.
 #### Breadth-of-coverage
+The relative length of an expected region of interest that is covered by one or more reads (contigs).
 #### Depth-of-coverage
+The total number of reads (contigs) that are mapped to a specific region of interest.
 ## (Genotype)
 In its current implementation the NMDP pipeline simply reformats aligned consensus sequences as VCF using mileup to aggregate all consensus sequences into a single file. At present, zygosity and phase-level is lost to facilitate gross, high-resolution benchmarking to independently verified alleles. With slight modification, individual aligned contigs can be reformatted (genotyped) separately thus preserving phase-level resolution.
 ## Interpret
