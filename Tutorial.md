@@ -9,7 +9,7 @@ This will allow you to [contribute](https://github.com/nmdp-bioinformatics/pipel
 git clone https://github.com/nmdp-bioinformatics/pipeline.git
 ```
 Will create a local clone (working copy) of the GitHub repository, which contains several shell scripts for parallel execution of pipeline components.
-# View the sample data
+# Get the sample data
 Public sample data from the [sequence read archive](http://www.ncbi.nlm.nih.gov/sra) are provided here:<br>
 ```
 /opt/data/DRP000941/
