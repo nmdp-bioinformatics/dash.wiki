@@ -4,8 +4,7 @@ If you have a GitHub account with a public key:
 ```
 git clone git@github.com:nmdp-bioinformatics/pipeline.git
 ```
-This will allow you to contribute changes according to [[Contributing.md]]<br>
-Otherwise
+This will allow you to [contribute](https://github.com/nmdp-bioinformatics/pipeline/blob/master/CONTRIBUTING.md) changes, otherwise you may clone and use the pipeline anonymously:
 ```
 git clone https://github.com/nmdp-bioinformatics/pipeline.git
 ```
