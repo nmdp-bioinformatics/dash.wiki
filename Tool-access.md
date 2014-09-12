@@ -1,3 +1,10 @@
+## Signing up for an AWS account
+
+1. Go to http://aws.amazon.com, and then click Sign Up.
+2. Follow the on-screen instructions.
+
+_Note: Part of the sign-up procedure involves receiving a phone call and entering a PIN using the phone keypad._ 
+
 ## Access to the tools during hackathon
 
 _to be completed..._
@@ -19,5 +26,4 @@ _The following items will be documented very shortly_
 * java development tools:  openjdk 1.7, maven
 * pipeline related tools:  nmdp-ngs-tools, SSAKE, bwa, samtools, gl-tools, blat, sra-toolkit
 * misc tools: groovy
-
 
