@@ -26,6 +26,7 @@ Includes processes reads, such as debarcoding (if applicable) and consensus asse
 ### Final
 Includes compressed files containing aligned consensus sequences and sub-allele-level genotype calls in BAM and VCF formats, respectively.
 ## Environment
+Of course, pipeline software is only useful if it can be executed. An environment for doing so includes many things described [here](https://github.com/nmdp-bioinformatics/dash/wiki/Tool-access).
 ## Preprocess
 Raw DNA sequencing reads are split by sample into paired-files (if applicable). Depending on the target capture method, reads from disjoint sources may be separately processed in parallel.
 ## Assemble
