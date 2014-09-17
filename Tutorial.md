@@ -16,7 +16,7 @@ Public sample data from the [sequence read archive](http://www.ncbi.nlm.nih.gov/
 ```
 Each file (73 total) contains phased NGS data for 6-locus HLA published by [Hosomichi](http://www.ncbi.nlm.nih.gov/pubmed/?term=Phase-defined+complete+sequencing+of+the+HLA+genes+by+next-generation+sequencing) et al, 2013. The files must be decompressed from SRA format to FASTQ before processing. SRA provides tools for this purpose. The decompressed data are also provided in the fastq/ directory.
 # Run the pipeline
-**Be Careful, please do not process all of the SRA data on the NMDP-provided AMI, use the following steps to copy data locally and run the pipeline on a single sample. Then scale up as you wish using your own Amazon account or other high-performance compute environment.**<br>
+**Be Careful, please do not process all of the SRA data on the NMDP-provided AMI, use the following command to process a single sample and then scale up as you wish using your own Amazon account or other high-performance compute environment.**<br>
 <br>
 From within your cloned pipeline directory:<br>
 <br>
