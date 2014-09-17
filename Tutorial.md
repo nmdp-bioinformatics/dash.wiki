@@ -21,7 +21,8 @@ Each file (73 total) contains phased NGS data for 6-locus HLA published by [Hoso
 From within your cloned pipeline directory:<br>
 <br>
 ```
-bash splitter.bash /opt/data/tutorial/fastq/
+tutorial/prep_data_dir.bash ~/workdir
+bash splitter.bash ~/workdir
 ```
 Processing the data will take several minutes, depending on your hardware instance. In the meantime, you may proceed using preprocessed results.
 # Interpret and validate the results
