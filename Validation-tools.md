@@ -14,6 +14,6 @@ List of tools that can be used for validation.
 ### Resources
 * Full documentation at [NMDP validation web service (BETA)](http://54.86.101.208/beta/)
 
-## Shematron is a rule-based validation language for XML
+## Schematron is a rule-based validation language for XML
 It is a structural schema language expressed in XML using a small number of elements and XPath.
 [http://en.wikipedia.org/wiki/Schematron](http://en.wikipedia.org/wiki/Schematron)
