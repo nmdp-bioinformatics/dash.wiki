@@ -23,6 +23,12 @@ _Note: Part of the sign-up procedure involves receiving a phone call and enterin
 
 _to be completed..._
 
+## Launch server from Amazon Machine Image (AMI)
+1. From the AWS console navigate to **Services --> EC2** and click on **Launch Instance**
+2. You should now be in the **Choose AMI** menu. Click on **Community AMIs** and search for **PLACEHOLDER** click **Select** 
+3. Select a size for the instance
+4. 
+
 ## Access to the tools during hackathon
 
 _to be completed..._
