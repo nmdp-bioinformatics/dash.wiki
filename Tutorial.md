@@ -76,14 +76,13 @@ import org.biojava.bio.seq.SequenceIterator
 File file = new File("DKB.fasta")
 BufferedReader reader = new BufferedReader(new FileReader(file))
 
-try {
-  for (SequenceIterator sequences = SeqIOTools.readFastaDNA(reader); sequences.hasNext(); ) {
-    def sequence = sequences.nextSequence()  
-    // do something with sequence
+for (SequenceIterator sequences = SeqIOTools.readFastaDNA(reader); sequences.hasNext(); ) {
+  try {
+    println "<sequence alphabet=\"DNA\">${sequences.nextSequence().seqString()}<\\sequence>"
   }
-}
-catch (BioException error) {
-  println "invalid sequence-tag: ${error}"
+  catch(BioException error) {
+    println "invalid sequence: ${error}"
+  }
 }
 ```
 For other file formats, such as VCF, the [feature parser](https://github.com/nmdp-bioinformatics/ngs/tree/master/feature) has corresponding methods to validate DNA fields.
