@@ -2,8 +2,8 @@
 ### NGS examples
 | Locus | Method | Interpretation<br />Format | HML | Other info | 
 | ----- | ------ | --------------------- | ------- | ------- |
-| A<br />B | NGS | GL String  | [0.9.4](https://github.com/nmdp-bioinformatics/hml/blob/0.9.4/spec/hml/0.9.4/hml_0_9_4-example1-classI-AB-ngs-sanger.xml) |  |
-| DRB1 | NGS | GL String  | [0.9.4](https://github.com/nmdp-bioinformatics/hml/blob/0.9.4/spec/hml/0.9.4/hml_0_9_4-example2-classII-DRB1-ngs.xml) |  |
+| A<br />B | NGS | GL String  | [0.9.5](https://github.com/nmdp-bioinformatics/hml/blob/0.9.5/spec/hml/0.9.5/hml_0_9_5-example1-classI-AB-ngs-sanger.xml) |  |
+| DRB1 | NGS | GL String  | [0.9.5](https://github.com/nmdp-bioinformatics/hml/blob/0.9.5/spec/hml/0.9.5/hml_0_9_5-example2-classII-DRB1-ngs.xml) |  |
 
 ### Examples of older technologies in HML 0.94 
 | Locus | Method | Interpretation<br />Format | HML | Other info | 
