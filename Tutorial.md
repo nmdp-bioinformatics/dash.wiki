@@ -62,6 +62,31 @@ Consistent with the known typing for cell line [DKB](http://www.sigmaaldrich.com
 With this tutorial completed you have some of the basic elements to construct an HML message. The following will demonstrate some additional tools and process that should facilitate creation of fully-compliant HML documents appropriate for submitting genetic data to the NMDP.
 ## Create a template HML from the XSD
 ## Create ```<sequence>``` tags
+The following Groovy code snippet uses BioJava's FASTA reader to validate consensus sequences.
+```Groovy
+import java.io.BufferedReader
+
+import java.io.File
+
+import org.biojava.bio.BioException;
+
+import org.biojava.bio.seq.io.SeqIOTools
+import org.biojava.bio.seq.SequenceIterator
+
+File file = new File("DKB.fasta")
+BufferedReader reader = new BufferedReader(new FileReader(file))
+
+try {
+  for (SequenceIterator sequences = SeqIOTools.readFastaDNA(reader); sequences.hasNext(); ) {
+    def sequence = sequences.nextSequence()  
+    // do something with sequence
+  }
+}
+catch (BioException error) {
+  println "invalid sequence-tag: ${error}"
+}
+```
+For other file formats, such as VCF, the [feature parser](https://github.com/nmdp-bioinformatics/ngs/tree/master/feature) has corresponding methods to validate DNA fields.
 ## Create ```<targeted-region>``` tags
 The following Groovy code snippet uses the [feature parser](https://github.com/nmdp-bioinformatics/ngs/tree/master/feature) to reformat HLA-A clinical exons into proper HML targeted-region tags.
 ```Groovy
