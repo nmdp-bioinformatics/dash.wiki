@@ -25,7 +25,7 @@ _Note: Part of the sign-up procedure involves receiving a phone call and enterin
 
 * Set the correct permissions.
 
-``chmod 600 ~/.ssh/<my-key-pair.pem>``
+``chmod 400 ~/.ssh/<my-key-pair.pem>``
 
 **Windows**
 
