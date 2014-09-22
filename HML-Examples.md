@@ -3,6 +3,7 @@
 | Locus | Method | Interpretation<br />Format | HML | Other info | 
 | ----- | ------ | --------------------- | ------- | ------- |
 | A<br />B | NGS<br />Sanger | GL String  | [0.9.5](https://github.com/nmdp-bioinformatics/hml/blob/0.9.5/spec/hml/0.9.5/hml_0_9_5-example1-classI-AB-ngs-sanger.xml) | NGS used for HLA-A<br />Sanger used for HLA-B  |
+| A<br />B | NGS<br />Sanger | GL Resource  | [0.9.5](https://github.com/nmdp-bioinformatics/hml/blob/0.9.5/spec/hml/0.9.5/hml_0_9_5-example0-gl-resource.xml) | Same as above, except format for interpretation is GL Resource instead of GL String  |
 | DRB1 | NGS | GL String  | [0.9.5](https://github.com/nmdp-bioinformatics/hml/blob/0.9.5/spec/hml/0.9.5/hml_0_9_5-example2-classII-DRB1-ngs.xml) |  |
 
 ### Examples of older technologies in HML 0.94 
