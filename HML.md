@@ -6,6 +6,6 @@ _Note: This is a draft for comment only. It is still in development and not yet 
 * [HML 0.95 schema](https://github.com/nmdp-bioinformatics/hml/blob/0.9.5/spec/hml/0.9.5/hml-0.9.5.xsd)
 * [HML 0.93 documentation (PDF)](hml-docs/HML-030914-1231-98.pdf)
 * [Examples](HML-Examples)
-[[images/HML-0.9.5.png]]
+[[images/HML_v0.9.5.png]]
 
 <!-- [[images/HML_Lucidchart_093.png]] -->
