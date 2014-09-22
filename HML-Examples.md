@@ -9,7 +9,7 @@
 ### Examples of older technologies in HML 0.95 
 | Locus | Method | Interpretation<br />Format | HML | Other info | 
 | ----- | ------ | --------------------- | ------- | ------- |
-| A<br />B<br />C |  | Haploid | [0.9.5](https://github.com/nmdp-bioinformatics/hml/blob/0.9.5/spec/hml/0.9.5/hml_0_9_5-example3-nointerp.xml) | three samples; no primary data or interpretation  |
+| A<br />B<br />C |  | Haploid | [0.9.5](https://github.com/nmdp-bioinformatics/hml/blob/0.9.5/spec/hml/0.9.5/hml_0_9_5-example3-nointerp.xml) | three samples; no primary data or interpretation<br /><br />_Note: while the schema shows that at least one typing-method is required, typing-method is an abstract type that requires a choice. In this case the choice is none. Yes, it can be confusing._  |
 | DRB1<br />DQB1<br />DPB1<br /> | SBT | Haploid<br />(allele code<br />and allele)  | [0.9.5](https://github.com/nmdp-bioinformatics/hml/blob/0.9.5/spec/hml/0.9.5/hml_0_9_5-example4-sbtsanger.xml) |  |
 | A<br />B<br />C<br /> | SBT | Haploid<br />(allele code<br /> and allele)  | [0.9.5](https://github.com/nmdp-bioinformatics/hml/blob/0.9.5/spec/hml/0.9.5/hml_0_9_5-example5-gssp.xml) |  |
 | DPA1<br />DPB1 | SSO |  Haploid <br />(allele) | [0.9.5](https://github.com/nmdp-bioinformatics/hml/blob/0.9.5/spec/hml/0.9.5/hml_0_9_5-example6-sso.xml) |  |
