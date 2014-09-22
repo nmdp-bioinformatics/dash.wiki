@@ -63,4 +63,25 @@ With this tutorial completed you have some of the basic elements to construct an
 ## Create a template HML from the XSD
 ## Create ```<sequence>``` tags
 ## Create ```<targeted-region>``` tags
+The following Groovy code snippet uses the [feature parser](https://github.com/nmdp-bioinformatics/ngs/tree/master/feature) to reformat HLA-A clinical exons into proper HML targeted-region tags.
+```Groovy
+import org.nmdp.ngs.feature.Locus
+import org.nmdp.ngs.feature.parser.FeatureParser
+
+def filename = "/opt/nmdp/regions/clinical-exons/hla-a.txt"
+
+new File(filename).each { line ->
+  def (index, coordinate) = line.split("\t")
+  def locus = FeatureParser.parseLocus(coordinate)
+  
+  println  "<targeted-region \
+             \n assembly=\"GRCh38\" \
+             \n contig=\"${locus.getContig()}\" \
+             \n start=\"${locus.getMin()}\" \
+             \n end=\"${locus.getMax()}\" \
+             \n strand=\"1\" \
+             \n id=\"file://${filename}\" \
+             \n description=\"HLA-A exon ${index}\"/>"
+}
+```
 ## Create ```<gl:glstring>``` tags
