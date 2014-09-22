@@ -59,3 +59,8 @@ HLA-A*24:02:01:01+HLA-A*24:02:01:01
 ```
 Consistent with the known typing for cell line [DKB](http://www.sigmaaldrich.com/catalog/product/sigma/88052074?lang=en&region=US).
 # Create an HML message
+With this tutorial completed you have some of the basic elements to construct an HML message. The following will demonstrate some additional tools and process that should facilitate creation of fully-compliant HML documents appropriate for submitting genetic data to the NMDP.
+## Create a template HML from the XSD
+## Create ```<sequence>``` tags
+## Create ```<targeted-region>``` tags
+## Create ```<gl:glstring>``` tags
