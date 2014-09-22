@@ -13,15 +13,24 @@ _Note: Part of the sign-up procedure involves receiving a phone call and enterin
 4. Enter a name for the new key pair in the Key pair name field of the Create Key Pair dialog box, and then click **Create**.
 5. The private key file is automatically downloaded by your browser. The base file name is the name you specified as the name of your key pair, and the file name extension is .pem. Save the private key file in a safe place. (ie. ~/.ssh/my-key-pair.pem)
 
+_Mac and Linux_
+
 * If you are on a Mac or Linux system and do not have a .ssh directory, run the command below from a terminal.
 
 ``mkdir ~/.ssh/``
 
-* If you are on a Windows system and do not have a .ssh directory, run the command below from PowerShell or CMD.
+* Now move your private key to the .ssh directory.
 
-``mkdir .ssh``
+``mv ~/Downloads/<my-key-pair.pem> ~/.ssh``
 
-_to be completed..._
+* Set the correct permissions.
+
+``chmod 600 ~/.ssh/<my-key-pair.pem>``
+
+_Windows_
+
+* If you are on a Windows system, please follow the instructions on converting your pem key to a ppk [using PuTTygen](https://github.com/nmdp-bioinformatics/dash/wiki/Tool-access#accessing-the-shared-hackathon-server)
+
 
 ## Launch Server from Amazon Machine Image (AMI)
 1. From the AWS console navigate to **Services --> EC2** and click on **Launch Instance**
@@ -54,7 +63,7 @@ _Launch Putty and Connect to Server_
 
 1. Start PuTTY (from the Start menu, click All Programs > PuTTY > PuTTY).
 2. In the Category pane, select Session and complete the following fields:
-3. In the Host Name box, enter ``<username>@dashnode.b12x.org``
+3. In the Host Name box, enter ``<username>@dashnode.b12x.org`` **Note: if you are connecting to a server you created from the public AIM, please enter the following into the Host Name box** ``<ubuntu>@<your-public-ip-address>``
 4. Under Connection type, select SSH.
 5. Ensure that Port is 22.
 6. In the Category pane, expand Connection, expand SSH, and then select Auth. Complete the following:
