@@ -54,8 +54,8 @@ The awk command limits output to the first assigned allele, resulting in:
 ```
   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
                                  Dload  Upload   Total   Spent    Left  Speed
-100 18787    0 18231  100   556   7580    231  0:00:02  0:00:02 --:--:--  7583
-A*24:02:01:01+A*24:02:01:01
+100 26011    0 25455  100   556   9232    201  0:00:02  0:00:02 --:--:--  9232
+HLA-A*24:02:01:01+HLA-A*24:02:01:01
 ```
 Consistent with the known typing for cell line [DKB](http://www.sigmaaldrich.com/catalog/product/sigma/88052074?lang=en&region=US).
 # Create an HML message
