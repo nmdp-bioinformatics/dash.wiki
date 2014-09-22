@@ -13,7 +13,7 @@ _Note: Part of the sign-up procedure involves receiving a phone call and enterin
 4. Enter a name for the new key pair in the Key pair name field of the Create Key Pair dialog box, and then click **Create**.
 5. The private key file is automatically downloaded by your browser. The base file name is the name you specified as the name of your key pair, and the file name extension is .pem. Save the private key file in a safe place. (ie. ~/.ssh/my-key-pair.pem)
 
-_Mac and Linux_
+**Mac and Linux**
 
 * If you are on a Mac or Linux system and do not have a .ssh directory, run the command below from a terminal.
 
@@ -27,7 +27,7 @@ _Mac and Linux_
 
 ``chmod 600 ~/.ssh/<my-key-pair.pem>``
 
-_Windows_
+**Windows**
 
 * If you are on a Windows system, please follow the instructions on converting your pem key to a ppk [using PuTTygen](https://github.com/nmdp-bioinformatics/dash/wiki/Tool-access#accessing-the-shared-hackathon-server)
 
