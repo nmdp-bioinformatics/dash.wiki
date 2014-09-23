@@ -108,8 +108,8 @@ new File(filename).each { line ->
              \n description=\"HLA-A exon ${index}\"/>"
 }
 ```
-## Create ```<gl:glstring>``` tags
+## Create ```<glstring>``` tags
 This is as simple as placing the interpreted allele between tags such as:
 ```
-<gl:glstring>HLA-A*24:02:01:01+HLA-A*24:02:01:01</gl:glstring>
+<glstring>HLA-A*24:02:01:01+HLA-A*24:02:01:01</glstring>
 ```
