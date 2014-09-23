@@ -13,7 +13,6 @@
 | DRB1<br />DQB1<br />DPB1<br /> | SBT | Haploid<br />(allele code<br />and allele)  | [0.9.5](https://github.com/nmdp-bioinformatics/hml/blob/0.9.5/spec/hml/0.9.5/hml_0_9_5-example4-sbtsanger.xml) |  |
 | A<br />B<br />C<br /> | SBT | Haploid<br />(allele code<br /> and allele)  | [0.9.5](https://github.com/nmdp-bioinformatics/hml/blob/0.9.5/spec/hml/0.9.5/hml_0_9_5-example5-gssp.xml) |  |
 | DPA1<br />DPB1 | SSO |  Haploid <br />(allele) | [0.9.5](https://github.com/nmdp-bioinformatics/hml/blob/0.9.5/spec/hml/0.9.5/hml_0_9_5-example6-sso.xml) |  |
-DPA1
 
 
 ### Examples from previous versions of HML converted to v0.93
