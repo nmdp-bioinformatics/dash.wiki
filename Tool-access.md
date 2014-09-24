@@ -34,7 +34,7 @@ _Note: Part of the sign-up procedure involves receiving a phone call and enterin
 
 ## Launch Server from Amazon Machine Image (AMI)
 1. From the AWS console navigate to **Services --> EC2** and click on **Launch Instance**
-2. You should now be in the **Choose AMI** menu. Click on **Community AMIs** and search for **PLACEHOLDER** click **Select** 
+2. You should now be in the **Choose AMI** menu. Click on **Community AMIs** and search for **ami-8009a3e8** click **Select** 
 3. Select a size for the instance. It's recommend that you use a t2.medium, you may select a smaller size but it may take longer to run the pipeline.
 4. 
 
@@ -83,11 +83,11 @@ _to be completed..._
 
 _The following items will be documented very shortly_  
 (Note that order may change:)
-* Using the NMDP-developed AMI
+* Using the NMDP-developed AMI (ami-8009a3e8)
 * Installing the software on your own system
 * finding the data on the AMI
-* logging into the NMDP-provided instance
-* requesting an account on the NMDP-provided instance
+* <strike>logging into the NMDP-provided instance</strike>
+* <strike>requesting an account on the NMDP-provided instance</strike>
 * <strike>tools included on the AMI, and NMDP-provided instance</strike>
 
 ## Tools included on the AMI (and on the NMDP-provided instance)
