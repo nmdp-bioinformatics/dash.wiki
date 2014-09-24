@@ -113,3 +113,76 @@ This is as simple as placing the interpreted allele between tags such as:
 ```
 <glstring>HLA-A*24:02:01:01+HLA-A*24:02:01:01</glstring>
 ```
+
+
+Alternatively, the GL String may be registered using the GlClient java class from gl-client module
+```java
+GlClient client = new JsonGlClient(...);
+try {
+  String identifier = client.registerGenotypeList("HLA-A*24:02:01:01+HLA-A*24:02:01:01");
+}
+catch (GlClientException e) {
+  // handle error
+}
+```
+
+gl-tools command line tools
+```bash
+$ gl-register-genotype-lists -h
+usage:
+gl-register-genotype-lists --namespace http://localhost:8080/gl/ [-g glstrings.txt] [-i identifiers.txt] [-t bearer-token] [-c json]
+
+arguments:
+   -h, --help  display help message [optional]
+   -s, --namespace [class java.lang.String]  namespace [required]
+   -g, --glstrings [class java.io.File]  glstring input file [optional]
+   -i, --identifiers [class java.io.File]  identifier output file [optional]
+   -t, --bearer-token [class java.lang.String]  OAuth 2.0 bearer token [optional]
+   -c, --client [class java.lang.String]  client implementation, json or xml, default json [optional]
+
+$ echo "HLA-A*24:02:01:01+HLA-A*24:02:01:01" | gl-register-genotype-lists -s https://gl.immunogenomics.org/imgt-hla/3.16.0/
+http://gl.immunogenomics.org/imgt-hla/3.16.0/genotype-list/2
+```
+
+or directly via HTTP using curl
+```bash
+$ curl --header "content-type: text/plain" \
+       --data "HLA-A*24:02:01:01+HLA-A*24:02:01:01" \
+       -X POST https://gl.immunogenomics.org/imgt-hla/3.16.0/genotype-list -v && echo
+* Adding handle: conn: 0x7ffe22003a00
+* Adding handle: send: 0
+* Adding handle: recv: 0
+* Curl_addHandleToPipeline: length: 1
+* - Conn 0 (0x7ffe22003a00) send_pipe: 1, recv_pipe: 0
+* About to connect() to gl.immunogenomics.org port 443 (#0)
+*   Trying 54.214.9.114...
+* Connected to gl.immunogenomics.org (54.214.9.114) port 443 (#0)
+* TLS 1.2 connection using TLS_ECDHE_RSA_WITH_AES_128_CBC_SHA256
+* Server certificate: gl.immunogenomics.org
+* Server certificate: GeoTrust DV SSL CA
+* Server certificate: GeoTrust Global CA
+> POST /imgt-hla/3.16.0/genotype-list HTTP/1.1
+> User-Agent: curl/7.30.0
+> Host: gl.immunogenomics.org
+> Accept: */*
+> content-type: text/plain
+> Content-Length: 35
+> 
+* upload completely sent off: 35 out of 35 bytes
+< HTTP/1.1 201 Created
+< Content-Type: text/plain
+< Date: Wed, 24 Sep 2014 19:33:35 GMT
+< Location: http://gl.immunogenomics.org/imgt-hla/3.16.0/genotype-list/2
+* Server Apache-Coyote/1.1 is not blacklisted
+< Server: Apache-Coyote/1.1
+< Content-Length: 35
+< Connection: keep-alive
+< 
+* Connection #0 to host gl.immunogenomics.org left intact
+HLA-A*24:02:01:01+HLA-A*24:02:01:01
+```
+
+Then include the returned URI identifier in the glstring element
+```xml
+<glstring uri="http://gl.immunogenomics.org/imgt-hla/3.16.0/genotype-list/2"/>
+```
