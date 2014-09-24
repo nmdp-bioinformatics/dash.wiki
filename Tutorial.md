@@ -182,7 +182,7 @@ $ curl --header "content-type: text/plain" \
 HLA-A*24:02:01:01+HLA-A*24:02:01:01
 ```
 
-Then include the returned URI identifier in the glstring element
+Then include the returned identifier URI in the glstring element
 ```xml
 <glstring uri="http://gl.immunogenomics.org/imgt-hla/3.16.0/genotype-list/2"/>
 ```
