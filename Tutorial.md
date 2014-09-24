@@ -125,15 +125,17 @@ gl-tools command line tools
 ```bash
 $ echo "HLA-A*24:02:01:01+HLA-A*24:02:01:01" |\
   gl-register-genotype-lists -s https://gl.immunogenomics.org/imgt-hla/3.16.0/
+
 http://gl.immunogenomics.org/imgt-hla/3.16.0/genotype-list/2
 ```
 
 or directly via HTTP using curl
 ```bash
-$ curl --header "content-type: text/plain"
-       --data "HLA-A*24:02:01:01+HLA-A*24:02:01:01"
-       -X POST https://gl.immunogenomics.org/imgt-hla/3.16.0/genotype-list
-       -v 2>&1 | grep Location
+$ curl --header "content-type: text/plain" \
+       --data "HLA-A*24:02:01:01+HLA-A*24:02:01:01" \
+       -X POST https://gl.immunogenomics.org/imgt-hla/3.16.0/genotype-list \
+       -v 2>&1 | grep Location \
+
 < Location: http://gl.immunogenomics.org/imgt-hla/3.16.0/genotype-list/2
 ```
 
