@@ -23,7 +23,7 @@ _Launch Putty and Connect to Server_
 
 1. Start PuTTY (from the Start menu, click All Programs > PuTTY > PuTTY).
 2. In the Category pane, select Session and complete the following fields:
-3. In the Host Name box, enter ``<username>@dash.b12x.org`` **Note: if you are connecting to a server you created from the public AIM, please enter the following into the Host Name box** ``ubuntu@<your-public-ip-address>``
+3. In the Host Name box, enter ``<username>@dash.b12x.org`` **Note: if you are connecting to an instance you created from the public AIM, please enter the following into the Host Name box** ``ubuntu@<your-public-ip-address>``
 4. Under Connection type, select SSH.
 5. Ensure that Port is 22.
 6. In the Category pane, expand Connection, expand SSH, and then select Auth. Complete the following:
