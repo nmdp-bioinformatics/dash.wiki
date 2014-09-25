@@ -9,8 +9,6 @@ _Note: Part of the sign-up procedure involves receiving a phone call and enterin
 3. Additional information on getting started with AWS can be found at http://aws.amazon.com/getting-started/
 
 
-_If you choose to create your own AWS instance using the provide public AMI, please go to the [[AWS Account Creation]] wiki page_
-
 ## Creating your AWS Key Pair
 1. Open the Amazon EC2 console.
 2. From the navigation bar, select **US East (N. Virginia)** Region for the key pair.
