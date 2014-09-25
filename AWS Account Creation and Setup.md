@@ -13,7 +13,7 @@ _Note: Part of the sign-up procedure involves receiving a phone call and enterin
 1. Open the Amazon EC2 console.
 2. From the navigation bar, select **US East (N. Virginia)** Region for the key pair.
 3. Click **Key Pairs** in the navigation pane.
-4. Enter a name for the new key pair in the Key pair name field of the Create Key Pair dialog box, and then click **Create**.
+4. Enter a name for the new key pair in the Key pair name field of the **Create Key Pair** dialog box, click **Create**.
 5. The private key file is automatically downloaded by your browser. The base file name is the name you specified as the name of your key pair, and the file name extension is .pem. Save the private key file in a safe place. (ie. ~/.ssh/my-key-pair.pem)
 
 **Mac and Linux**
@@ -22,7 +22,7 @@ _Note: Part of the sign-up procedure involves receiving a phone call and enterin
 
 ``mkdir ~/.ssh/``
 
-* Now move your private key to the .ssh directory.
+* Move your private key to the .ssh directory.
 
 ``mv ~/Downloads/<my-key-pair.pem> ~/.ssh``
 
@@ -32,7 +32,7 @@ _Note: Part of the sign-up procedure involves receiving a phone call and enterin
 
 **Windows**
 
-* If you are on a Windows system, please follow the instructions on converting your pem key to a ppk [using PuTTygen](https://github.com/nmdp-bioinformatics/dash/wiki/Shared-Hackathon-Server-Access)
+* If you are on a Windows system, please follow the instructions on converting your .pem key to a .ppk [using PuTTygen](https://github.com/nmdp-bioinformatics/dash/wiki/Shared-Hackathon-Server-Access)
 
 
 ## Launch Instance from Amazon Machine Image (AMI)
