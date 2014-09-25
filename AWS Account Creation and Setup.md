@@ -35,19 +35,19 @@ _Note: Part of the sign-up procedure involves receiving a phone call and enterin
 * If you are on a Windows system, please follow the instructions on converting your pem key to a ppk [using PuTTygen](https://github.com/nmdp-bioinformatics/dash/wiki/Shared-Hackathon-Server-Access)
 
 
-## Launch Server from Amazon Machine Image (AMI)
+## Launch Instance from Amazon Machine Image (AMI)
 1. From the AWS console navigate to **Services --> EC2** and click on **Launch Instance**
 2. You should now be in the **Choose AMI** menu. Click on **Community AMIs** and search for **ami-8009a3e8** click **Select** 
 3. Select a size for the instance. Click **Configure Instance Details** (It is recommend that you use a t2.medium, you may select a smaller size but it may take longer to run the pipeline)
-4. Make sure that **Network** is set to **EC2 Classic**. Click **Add Storage*
+4. Make sure that **Network** is set to **EC2 Classic**. Click **Add Storage**
 5. Under **Size (GiB)** ensure **30GB** are allocated to the Root drive. Click **Tag Instance**
 6. You may enter a name for your new instance in the **Value** field. Click **Configure Security Group**
 7. You can leave the default configurations. Click **Review Instance Launch**
 8. Ensure all settings are correct and click **Launch**
 9. You will be prompted to select a **Key Pair**. Select **Choose an existing key pair** and select the key pair you generated earlier from the drop down list. Check the **acknowledgement** box and click **Launch Instance**
 10. It should take about a minute to launch the new instance. You can check the status of the instance by going to **Services --> EC2 --> Instances**
-11. When the server finishes launching you may ssh to it from a terminal window on Mac or Linux by running the command below:
+11. When the instance finishes launching you may ssh to it from a terminal window on Mac or Linux by running the command below:
 
-``<ubuntu>@<your-public-ip-address>``
+``ubuntu@<your-public-ip-address>``
 
-If you are using a Windows instructions, please follow the instructions found [here](https://github.com/nmdp-bioinformatics/dash/wiki/Shared-Hackathon-Server-Access)
+If you are using a Windows system, please follow the instructions found [here](https://github.com/nmdp-bioinformatics/dash/wiki/Shared-Hackathon-Server-Access)
