@@ -57,6 +57,32 @@ Consistent with the known typing for cell line [DKB](http://www.sigmaaldrich.com
 # Create an HML message
 With this tutorial completed you have some of the basic elements to construct an HML message. The following will demonstrate some additional tools and process that should facilitate creation of fully-compliant HML documents appropriate for submitting genetic data to the NMDP.
 ## Create a template HML from the XSD
+There are a few ways you can create a new HML message.  Since HML is just XML and is based off of an XML schema, you can generate HML directly from the HML schema.  For the Hackathon, the public schema is located at http://schemas.nmdp.org/ and is currently 0.9.5 (beta).  You can point a schema-aware text editor at [this location](http://schemas.nmdp.org/spec/hml/0.9.5/hml-0.9.5.xsd) and generate HML.  Some examples of tools that do this are XMLSpy, jEdit, and most development IDEs like Eclipse.  For XMLSpy, here is the tutorial for how to generate an XML message from the HML schema: [http://manual.altova.com/xmlspy/spyenterprise/index.html?generatesamplexmlfile.htm](http://manual.altova.com/xmlspy/spyenterprise/index.html?generatesamplexmlfile.htm).
+## Use the HMLGenerator tool
+Auto-generating a message from a schema has a couple drawbacks. Many times there are conditional or 'choice' elements in a schema where either one OR the other element can be generated, but not both.  Some generators just choose the first option which may not match your data needs.  Another drawback is that optional or abstract attributes and elements may or may not be generated depending on your text editor.  To get around these limitations, there is a command-line tool included with the open-source NGS toolset built for the Hackathon.  Based on simple command-line input, a sample HML structure will be created that matches your business needs.  
+
+gl-tools command line tools
+```bash
+$ ngs-hml-generator
+
+Enter HML version [0.9.5] > 0.9.5
+
+Enter NMDP reporting center code like '567' > 678
+
+Do you have typing data that refers to a typing test list? [Y] > y
+
+Enter the 3-digit NMDP center-code to use for this sample. > 999
+
+=== Select GENE-FAMILY ===
+ (1) HLA
+ (2) KIR
+---------- 
+1
+
+...
+```
+Using this tool, you can create a reference HML message for any combination of typing methods and interpretations.
+
 ## Create ```<sequence>``` tags
 The following Groovy code snippet uses BioJava's FASTA reader to validate consensus sequences.
 ```Groovy
