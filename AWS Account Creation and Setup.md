@@ -48,6 +48,6 @@ _Note: Part of the sign-up procedure involves receiving a phone call and enterin
 10. It should take about a minute to launch the new instance. You can check the status of the instance by going to **Services --> EC2 --> Instances**
 11. When the instance finishes launching you may ssh to it from a terminal window on Mac or Linux by running the command below:
 
-``ubuntu@<your-public-ip-address>``
+``ssh -i <path-to-private-key> ubuntu@<your-public-ip-address>``
 
 If you are using a Windows system, please follow the instructions found [here](https://github.com/nmdp-bioinformatics/dash/wiki/Shared-Hackathon-Server-Access)
