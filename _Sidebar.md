@@ -4,6 +4,8 @@
 * [[Agenda]] (draft)
 * [[Preparing for the Hackathon]]
 * [[Tool access]]
+  * [[AWS Account Creation and Setup]]
+  * [[Shared Hackathon Server Access]]
 * Tools
   * [[MIRING]]
   * [[HML]]
