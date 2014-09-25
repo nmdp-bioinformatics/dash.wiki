@@ -84,7 +84,7 @@ Enter the 3-digit NMDP center-code to use for this sample. > 999
 Using this tool, you can create a reference HML message for any combination of typing methods and interpretations.
 
 ## Create ```<sequence>``` tags
-The following Groovy code snippet uses BioJava's FASTA reader to validate consensus sequences.
+The following Groovy code snippet uses BioJava's FASTA reader to validate the consensus sequence generated above and reformat it in HML.
 ```Groovy
 import java.io.BufferedReader
 
