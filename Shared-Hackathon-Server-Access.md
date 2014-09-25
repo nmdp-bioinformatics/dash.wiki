@@ -2,7 +2,7 @@
 
 **Mac and Linux**
 
-1. If you are using a Mac of Linux machine you can simply open a terminal and ssh to the box using the private key that was provided to you.
+1. If you are using a Mac or Linux machine you can simply open a terminal and ssh to the box using the private key that was provided to you.
 
 ``ssh -i <path-to-private-key> <username>@dash.b12x.org``
 
