@@ -61,7 +61,7 @@ There are a few ways you can create a new HML message.  Since HML is just XML an
 ## Use the HMLGenerator tool
 Auto-generating a message from a schema has a couple drawbacks. Many times there are conditional or 'choice' elements in a schema where either one OR the other element can be generated, but not both.  Some generators just choose the first option which may not match your data needs.  Another drawback is that optional or abstract attributes and elements may or may not be generated depending on your text editor.  To get around these limitations, there is a command-line tool included with the open-source NGS toolset built for the Hackathon.  Based on simple command-line input, a sample HML structure will be created that matches your business needs.  
 
-gl-tools command line tools
+ngs-tools command line tools
 ```bash
 $ ngs-hml-generator
 
