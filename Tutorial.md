@@ -1,10 +1,6 @@
 This tutorial assumes you have an Amazon Web Services account registered with the NMDP. This will grant you access to a public machine image with all the data, tools, and compute infrastructure you need to proceed. If you do not have these things, go [here](https://github.com/nmdp-bioinformatics/dash/wiki/Tool-access) first.
 # Get the code
-If you have a GitHub account with a public key:
-```
-git clone git@github.com:nmdp-bioinformatics/pipeline.git
-```
-This will allow you to [contribute](https://github.com/nmdp-bioinformatics/pipeline/blob/master/CONTRIBUTING.md) changes, otherwise you may clone and use the pipeline anonymously:
+If you have a GitHub account with a public key and would like to contribute your local changes, we encourage you to do so but ask that you kindly follow our [instructions](https://github.com/nmdp-bioinformatics/pipeline/blob/master/CONTRIBUTING.md), otherwise you may clone and use the pipeline anonymously:
 ```
 git clone https://github.com/nmdp-bioinformatics/pipeline.git
 ```
