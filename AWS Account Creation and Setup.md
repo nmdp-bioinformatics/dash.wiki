@@ -32,7 +32,7 @@ _Note: Part of the sign-up procedure involves receiving a phone call and enterin
 
 **Windows**
 
-* If you are on a Windows system, please follow the instructions on converting your pem key to a ppk [using PuTTygen](https://github.com/nmdp-bioinformatics/dash/wiki/Tool-access#accessing-the-shared-hackathon-server)
+* If you are on a Windows system, please follow the instructions on converting your pem key to a ppk [using PuTTygen](https://github.com/nmdp-bioinformatics/dash/wiki/Shared-Hackathon-Server-Access)
 
 
 ## Launch Server from Amazon Machine Image (AMI)
