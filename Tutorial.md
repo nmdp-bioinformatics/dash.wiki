@@ -111,7 +111,7 @@ This is as simple as placing the interpreted allele between tags such as:
 ```
 
 
-Alternatively, the GL String may be registered using the GlClient java class from gl-client module
+Alternatively (and preferably), the GL String may be registered using the GlClient java class from gl-client module
 ```java
 GlClient client = new JsonGlClient(...);
 String identifier = client.registerGenotypeList("HLA-A*24:02:01:01+HLA-A*24:02:01:01");
