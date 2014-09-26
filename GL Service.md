@@ -1,7 +1,7 @@
 ## Genotype List (GL) Service
 * Available services
   * [gl.immunogenomics.org](https://gl.immunogenomics.org)
-  * [gl.nmdp.org](https://gl.nmdp.org)
+  * gl.nmdp.org (almost ready...)
 * [GL Service project page](https://code.google.com/p/genotype-list/)
 * [GL Service documentation - wiki](https://code.google.com/p/genotype-list/w/list)
   * To set up the GL Service for the first time, visit [HackingGenotypeListService](https://code.google.com/p/genotype-list/wiki/HackingGenotypeListService).
