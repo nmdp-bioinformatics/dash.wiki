@@ -14,5 +14,5 @@ To explore issues related to the use case of producing an HML message from a ven
 1. GL String is not yet universal, operational needs are different than research needs.
 1. Systems are coupled to NMDP allele codes.
 1. Send in Genotype List and have a service respond if it valid at a biological level.  
-1.1 Only applicable for class II
+  1. Only applicable for class II
 
