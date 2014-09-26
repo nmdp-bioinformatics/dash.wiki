@@ -24,6 +24,7 @@ To explore issues related to the use case of producing an HML message from a ven
 [[Operational-Example-1-(NGS---Class-II)]]
 ## URI of a consensus sequence
 A standard would be needed for URIs of consensus sequence.   Has this standard been developed?
+
 1. How to resolve
 1. Resolving
 1. Where it came from
