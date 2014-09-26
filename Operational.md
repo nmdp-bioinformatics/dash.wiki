@@ -9,7 +9,8 @@
 * Kazu Osoegawa - Stanford Blood Center
 
 # Vision
-To explore issues related to the use case of producing an HML message from a vendor passing through an integrator and arrive at a destination where the receiver can decode the message.
+To explore issues related to the use case of producing an HML message from a vendor passing through an integrator and arrive at a destination where the receiver can decode the message.  Leverage what is learned through discussion to build services that do syntactic and semantic validation.
+
 # Problems Discussed
 1. Data ends up at a computer where network connection not allowed.
 1. Investigate the appetite for non relational databases.
