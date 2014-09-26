@@ -37,7 +37,7 @@ _Note: Part of the sign-up procedure involves receiving a phone call and enterin
 
 ## Launch Instance from Amazon Machine Image (AMI)
 1. From the AWS console navigate to **Services --> EC2** and click on **Launch Instance**
-2. You should now be in the **Choose AMI** menu. Click on **Community AMIs** and search for **ami-8009a3e8** click **Select** 
+2. You should now be in the **Choose AMI** menu. Click on **Community AMIs** and search for **ami-5c6eda34** click **Select** 
 3. Select a size for the instance. Click **Configure Instance Details** (It is recommend that you use a m3.medium, you may select a smaller size but it may take longer to run the pipeline.  Also note that anything smaller than an m3.medium will have to be launched into a VPC, which is a bit more of an advanced topic.)
 4. Make sure that **Network** is set to **EC2 Classic**. Click **Add Storage**
 5. Under **Size (GiB)** ensure **30GB** are allocated to the Root drive. Click **Tag Instance**
