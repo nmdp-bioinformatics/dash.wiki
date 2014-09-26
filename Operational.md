@@ -23,6 +23,14 @@ To explore issues related to the use case of producing an HML message from a ven
 1. How to specify test meta-data (e.g. Machine, Software Config on machine, assay brand/kit, test id, serial #)
 1. Any attribute not in the HML specification could be implemented as a property.   Is an extension (local schema) preferable to many new (and possibly inconsistent properties).
 
+# Definitions
+### Syntactic Validation
+Validation that could be done by validating the HML document against the HML schema
+
+### Semantic Validation
+Anything that can't be or isn't defined or restricted in the HML schema.   (e.g. Data types, cross field validation)
+
+
 # Examples
 [[Operational-Example-1-(NGS---Class-II)]]
 ## URI of a consensus sequence
