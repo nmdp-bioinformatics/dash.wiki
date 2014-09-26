@@ -3,6 +3,8 @@
 * Steve Ozanne - NMDP (steve.ozanne@gmail.com)
 * Matt Prestegaard - NMDP (GTalk - mpresteg@gmail.com)
 * Scott Townsend - System Link - Histotrac
+* Dan Valiga - NMDP
+* Anthony Barber - NMDP
 * Brad Baas - Illumina
 * Kazu Osoegawa - Stanford Blood Center
 
