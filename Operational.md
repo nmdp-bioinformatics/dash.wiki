@@ -17,5 +17,6 @@ To explore issues related to the use case of producing an HML message from a ven
   1. Only applicable for class II
 1. Human consumption of HLA and allelic ambiguity
 1. What is (or should be) in a test id? 
+1. Shouldn't there be the possibility to specify format for the consensus sequence?
 
 [[Operational-Example-1-(NGS---Class-II)]]
