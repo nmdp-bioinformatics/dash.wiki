@@ -1,5 +1,5 @@
 # Members
-* Mark Ebertowski - NMDP
+* Mark Ebertowski - NMDP (mark.ebertowski@gmail.com)
 * Steve Ozanne - NMDP (steve.ozanne@gmail.com)
 * Matt Prestegaard - NMDP (GTalk - mpresteg@gmail.com)
 * Scott Townsend - System Link - Histotrac
