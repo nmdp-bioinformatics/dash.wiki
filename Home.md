@@ -21,7 +21,7 @@ Hackathon attendees should be prepared to provide feedback on:
 
 The hackathon’s success will be measured by our ability to achieve interoperability for the community and a vetted MIRING and HML 1.0. 
 
-
+Get started with the pipeline tutorial [here.](https://github.com/nmdp-bioinformatics/dash/wiki/Tutorial)
 ***
 
 _Contact Michael Wright at mwright@nmdp.org for more information_
