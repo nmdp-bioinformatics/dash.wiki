@@ -20,4 +20,5 @@ To explore issues related to the use case of producing an HML message from a ven
 1. Shouldn't there be the possibility to specify format for the consensus sequence?
 1. How to specify test meta-data (e.g. Machine, Software Config on machine, assay brand/kit, test id, serial #)
 
+# Examples
 [[Operational-Example-1-(NGS---Class-II)]]
