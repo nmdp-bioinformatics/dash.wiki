@@ -23,7 +23,7 @@ To explore issues related to the use case of producing an HML message from a ven
 # Examples
 [[Operational-Example-1-(NGS---Class-II)]]
 ## URI of a consensus sequence
-How to resolve
+1. How to resolve
 1. Resolving
 1. Where it came from
 1. What the data is 
