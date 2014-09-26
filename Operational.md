@@ -1,7 +1,7 @@
 # Members
 * Mark Ebertowski - NMDP
 * Steve Ozanne - NMDP
-* Matt Prestegaard - NMDP
+* Matt Prestegaard - NMDP (GTalk - mpresteg@gmail.com)
 * Scott Townsend - System Link - Histotrac
 * Brad Baas - Illumina
 * Kazu Osoegawa - Stanford Blood Center
