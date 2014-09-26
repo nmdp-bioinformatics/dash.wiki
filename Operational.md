@@ -1,6 +1,6 @@
 # Members
 * Mark Ebertowski - NMDP
-* Steve Ozanne - NMDP
+* Steve Ozanne - NMDP (steve.ozanne@gmail.com)
 * Matt Prestegaard - NMDP (GTalk - mpresteg@gmail.com)
 * Scott Townsend - System Link - Histotrac
 * Brad Baas - Illumina
