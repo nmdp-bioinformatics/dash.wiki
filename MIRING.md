@@ -4,10 +4,10 @@
 
 ### **MIRING Element 1: MIRING Annotation**
 
-1. Each MIRING message must be identified with a (preferably universal) unique MIRING identifier (ID). For example, an ISO organization identifier (OID).
+1. Each MIRING message <b>must</b> be identified with a (preferably universal) unique MIRING identifier (ID). For example, an ISO organization identifier (OID).
 This MIRING ID links information included in the message with additional information for that specimen (e.g., specimen ID) outside of the message.
 
-2. As part of this element, Each MIRING message must include the
+2. As part of this element, Each MIRING message <b>must</b> include the
 following information:
 
  A. Contact information for the MIRING generator for access queries<br>
@@ -18,16 +18,16 @@ following information:
 ### **MIRING Element 2: Reference Context**
 
 1. The reference allele sequence database release version used for allele calling of
-each gene must be defined. e.g., IPD-KIR Database release version 2.5.0
+each gene <b>must</b> be defined. e.g., IPD-KIR Database release version 2.5.0
 
-2. Reference sequences applied in the genotyping must be explicitly defined in
+2. Reference sequences applied in the genotyping <b>must</b> be explicitly defined in
 each genotyping report.
 Identify any reference genome assembly (or a specific alternate assembly) sequence used with a specific Genome Reference Consortium (GRC) release version. Explicitly identify alternative reference (AltRef) alignments used.
 GRCh37.p13 (GRC human genome build 37 patch 13)/c6
 and/or
 Identify the reference allele sequences used with a reference allele sequence database (IMGT/HLA or IPD-KIR Database) release version and accession number. e.g., IMGT/HLA Database release version 3.17.0/HLA00001<br>
-Each reference sequence must be assigned a unique numerical identifier, ranging from 0 to n (# of reference sequences).<br>
-As applied in the MIRING message reference resources used must be categorized as being either:
+Each reference sequence <b>must</b> be assigned a unique numerical identifier, ranging from 0 to n (# of reference sequences).<br>
+As applied in the MIRING message reference resources used <b>must</b> be categorized as being either:
 
  (A) public and curated,<br>
  (B) public and uncurated,<br>
@@ -35,7 +35,7 @@ As applied in the MIRING message reference resources used must be categorized as
  (D) unreferenced (no reference is available)
 
 ### **MIRING Element 3: Full Genotype**
-The genotype is the collection of all ambiguous alleles that are derived from the consensus sequence. All ambiguous alleles and ambiguous genotypes must be explicitly defined in the genotype.<br>
+The genotype is the collection of all ambiguous alleles that are derived from the consensus sequence. All ambiguous alleles and ambiguous genotypes <b>must</b> be explicitly defined in the genotype.<br>
 The set of alleles used to generate the genotype is identified as Element 2.1.<br>
 Denote novel alleles in the genotype string by including a reference to the EMBL accession number in element 6.<br>
 <b>This is not a “best guess” for a two-allele genotype call.</b>
@@ -55,10 +55,10 @@ format.
 CAGGAGCAGAGGGGTCAGGGCGAAGTCCCAGGGCCCCAGGCGTGGCTCTCAGGGTCTCAGGCCCCGAAGGCGGTGTATGGATTGGGGAGTCCCAGCCTTGGGGATTCCCCAACTCCGCAGTTTCTTTTCTCCCTCTCCCAACCTACGTAGGGTCCTTCATCCTGGATACTCACGACGCGGACCCAGTTCTCACTCCCATTGGGTGTCGGGTTTCCAGAGAAGCCAATCAGTGTCGTCGCGGTCGCTGTTCTAAAGTCCGCACGCACCCACCGGGACTCAG ATTCTCCCCAGACGCCGAGG
 
 A format for the consensus block descriptor line:<br>
-The equivalent of a consensus descriptor line must be defined with seven elements.
+The equivalent of a consensus descriptor line <b>must</b> be defined with seven elements.
 
 A. <b>SequenceBlockID</b><br>
-Number each sequence block from 0 to n; these block IDs must
+Number each sequence block from 0 to n; these block IDs <b>must</b>
 increase in 5’ to 3’ order over all blocks
 
 B. <b>ReferenceID</b><br>
@@ -82,7 +82,7 @@ Indicate if the consensus sequence is immediately adjacent (no sequence gaps) th
 
 
 ### **MIRING Element 5: Novel Polymorphisms**
-Novel polymorphisms in consensus sequences (nucleotide polymorphisms not included in the reference allele sequence database) must be explicitly noted. Characterize novel substitutions (non-synonymous substitutions, indels, stop-codons, etc.) in novel sequences.<br>
+Novel polymorphisms in consensus sequences (nucleotide polymorphisms not included in the reference allele sequence database) <b>must</b> be explicitly noted. Characterize novel substitutions (non-synonymous substitutions, indels, stop-codons, etc.) in novel sequences.<br>
 Define novel polymorphisms to relative to the reference allele sequence (defined in the consensus sequence ID block) for each locus as consistent with Variant Call Format (VCF). Include the consensus sequence block ID defined in Element 4 in the VCF metadata. Include a EMBL accession number in the VCF metadata.
 
 FASTA formatted reference sequence (in IMGT/HLA Database) (**not included in MIRING message -- shown as example only**):<br>
@@ -100,8 +100,8 @@ VCF file denoting novel polymorphic positions relative to the reference:
 </table> 
 
 ### **MIRING Element 6: Platform Documentation**
-The specific details of the methodology and pertinent versions of the platform and instrument-dependent analysis software applied to obtain the unmapped reads and quality scores (Element 8: primary data) must be documented in a public fashion [e.g., in NCBI’s Genetic Testing Registry (GTR), or a peer-reviewed manuscript]. References to this documentation must be included in the message.<br>
-Relevant platform information to be deposited must include:
+The specific details of the methodology and pertinent versions of the platform and instrument-dependent analysis software applied to obtain the unmapped reads and quality scores (Element 8: primary data) <b>must</b> be documented in a public fashion [e.g., in NCBI’s Genetic Testing Registry (GTR), or a peer-reviewed manuscript]. References to this documentation <b>must</b> be included in the message.<br>
+Relevant platform information to be deposited <b>must</b> include:
 
        Instrument version, Instrument-dependent software version identifier(s),
        Reagent versions and lot number, Sequence read lengths,
@@ -114,16 +114,16 @@ Inclusion of primer target locations is optional.
 
 
 ### **MIRING Element 7: Read Processing Documentation**
-The specific details of the instrument-indepenent processing of the primary data (Element 8) must be made available with the primary data.<br>
+The specific details of the instrument-indepenent processing of the primary data (Element 8) <b>must</b> be made available with the primary data.<br>
 
         e.g., instrument-independent analysis software version identifier(s), analysis software parameters used, details of the cutoff values and
-        reference sequences (**this must always be Element 2.1**) used to filter the data for read quality and/or mapping quality, 
+        reference sequences (**this <b>must</b> always be Element 2.1**) used to filter the data for read quality and/or mapping quality, 
         along with the final read depth obtained and a confidence score of the zygosity for the SNPs used to infer the final genotype.
 
 <b>Requires a parallel MIBBI identifying the Minimum Information for Documenting Immunogenomic NGS Genotyping.</b>
 
 ### **MIRING Element 8: Primary Data**
-Unmapped reads with quality scores, as generated by the instrument, must be retained and should be made available as the primary NGS data, when permitted. Adapter sequences may be excluded from the primary data. These primary data are accessory data, and can accessed using the MIRING ID.<br>
-In addition to these primary data, the MIRING message generator must maintain an archive of MIRING messages generated for these primary data, and the associated read identifiers. When the primary data are publically available (as defined in Element 1.2.C), the MIRING message generator must make this information available.<br>
-When permitted, Primary data should be made available as accessory data (e.g., deposited in the NCBI’s Sequence Read Archive) but are not included in the message; references to the availability status of the primary data must be included in the message (element 1).<br>
+Unmapped reads with quality scores, as generated by the instrument, <b>must</b> be retained and should be made available as the primary NGS data, when permitted. Adapter sequences may be excluded from the primary data. These primary data are accessory data, and can accessed using the MIRING ID.<br>
+In addition to these primary data, the MIRING message generator <b>must</b> maintain an archive of MIRING messages generated for these primary data, and the associated read identifiers. When the primary data are publically available (as defined in Element 1.2.C), the MIRING message generator <b>must</b> make this information available.<br>
+When permitted, Primary data should be made available as accessory data (e.g., deposited in the NCBI’s Sequence Read Archive) but are not included in the message; references to the availability status of the primary data <b>must</b> be included in the message (element 1).<br>
 Use the formats equivalent to Sanger FASTQ format to report NGS primary data.
