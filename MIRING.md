@@ -10,12 +10,10 @@ This MIRING ID links information included in the message with additional informa
 2. As part of this element, Each MIRING message must include the
 following information:
 
-A. Contact information for the MIRING generator for access queries
-
-B. References to the location of the Platform Documentation (Element 6), C. Availability status of the primary data (public or private)
-and, when permitted,
-
-D. References to the Read Processing Documentation (Element 7), and Primary Data (Element 8) together or individually
+ A. Contact information for the MIRING generator for access queries<br>
+ B. References to the location of the Platform Documentation (Element 6),<br>
+ C. Availability status of the primary data (public or private) and, when permitted,<br>
+ D. References to the Read Processing Documentation (Element 7), and Primary Data (Element 8) together or individually
 
 ### **MIRING Element 2: Reference Context**
 
