@@ -80,10 +80,9 @@ Define novel polymorphisms to relative to the IMGT/HLA or IPD-KIR reference sequ
 FASTA formatted reference sequence (in IMGT/HLA Database):
 >HLA:HLA00001 A*01:01:01:01 1098 bp
 ATGGCCGTCATGACGCCCCGAACCATCCTCCTGCTACTCTCGGGGGCCCTGGCCCTGACC
-\
 
 VCF file denoting novel polymorphic positions relative to the reference:
-#CHROM          POS ID     REF ALT QUAL FILTER
+\#CHROM          POS ID     REF ALT QUAL FILTER
 3.17.0/HLA00001 12  000001 G   A   29   PASS
 3.17.0/HLA00001 23  000002 C   A   29   PASS 
 
