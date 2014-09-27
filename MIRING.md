@@ -117,7 +117,7 @@ Inclusion of primer target locations is optional.
 The specific details of the instrument-indepenent processing of the primary data (Element 8) <b>must</b> be made available with the primary data.<br>
 
         e.g., instrument-independent analysis software version identifier(s), analysis software parameters used, details of the cutoff values and
-        reference sequences (**this <b>must</b> always be Element 2.1**) used to filter the data for read quality and/or mapping quality, 
+        reference sequences (**this must always be Element 2.1**) used to filter the data for read quality and/or mapping quality, 
         along with the final read depth obtained and a confidence score of the zygosity for the SNPs used to infer the final genotype.
 
 <b>Requires a parallel MIBBI identifying the Minimum Information for Documenting Immunogenomic NGS Genotyping.</b>
