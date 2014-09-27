@@ -95,17 +95,13 @@ Define novel polymorphisms to relative to the reference allele sequence (defined
 FASTA formatted reference sequence (in IMGT/HLA Database):
 
 \>HLA:HLA00001 A*01:01:01:01 1098 bp
-
 ATGGCCGTCATGACGCCCCGAACCATCCTCCTGCTACTCTCGGGGGCCCTGGCCCTGACC
-
 
 VCF file denoting novel polymorphic positions relative to the reference:
 
-\##CHROM          POS ID     REF ALT QUAL FILTER
-
-3.17.0/HLA00001 12  000001 G   A   29   PASS
-
-3.17.0/HLA00001 23  000002 C   A   29   PASS
+\##CHROM          POS ID     REF ALT QUAL FILTER 
+3.17.0/HLA00001 12  000001 G   A   29   PASS 
+3.17.0/HLA00001 23  000002 C   A   29   PASS 
 
 ### **MIRING Element 6: Platform Documentation**
 The specific details of the methodology and pertinent versions of the platform and instrument-dependent analysis software applied to obtain the unmapped reads and quality scores (Element 8: primary data) must be documented in a public fashion [e.g., in NCBI’s Genetic Testing Registry (GTR), or a peer-reviewed manuscript]. References to this documentation must be included in the message.
