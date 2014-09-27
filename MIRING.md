@@ -2,17 +2,22 @@
 ![MIRING Elements](http://igdawg.org/images/MIRING_overview_09272014.png)
 [Current MIRING specifications (PDF).](http://igdawg.org/pubs/NGS-Data_MIRING_09262014.pdf)
 
-**MIRING Element 1: MIRING Annotation**
+### **MIRING Element 1: MIRING Annotation**
+
 1. Each MIRING message must be identified with a (preferably universal) unique MIRING identifier (ID). For example, an ISO organization identifier (OID).
 This MIRING ID links information included in the message with additional information for that specimen (e.g., specimen ID) outside of the message.
+
 2. As part of this element, Each MIRING message must include the
 following information:
+
 A. Contact information for the MIRING generator for access queries
+
 B. References to the location of the Platform Documentation (Element 6), C. Availability status of the primary data (public or private)
 and, when permitted,
+
 D. References to the Read Processing Documentation (Element 7), and Primary Data (Element 8) together or individually
 
-**MIRING Element 2: Reference Context**
+### **MIRING Element 2: Reference Context**
 1. The reference allele sequence database release version used for allele calling of
 each gene must be defined. e.g., IPD-KIR Database release version 2.5.0
 2. Reference sequences applied in the genotyping must be explicitly defined in
