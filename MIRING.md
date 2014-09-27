@@ -57,27 +57,27 @@ CAGGAGCAGAGGGGTCAGGGCGAAGTCCCAGGGCCCCAGGCGTGGCTCTCAGGGTCTCAGGCCCCGAAGGCGGTGTATGG
 A format for the consensus block descriptor line:<br>
 The equivalent of a consensus descriptor line must be defined with seven elements.
 
-A. SequenceBlockID<br>
+A. <b>SequenceBlockID</b><br>
 Number each sequence block from 0 to n; these block IDs must
 increase in 5’ to 3’ order over all blocks
 
-B. ReferenceID<br>
+B. <b>ReferenceID</b><br>
 This is the numerical reference sequence ID from Element 2.2; category D references identify the absence of reference sequence.
 
-C. ReferenceCoordinate<br>
+C. <b>ReferenceCoordinate</b><br>
 Identify the position in the reference sequence (indexed from 0)
 corresponding to the 1st position in the consensus block.
 
-D. PhasingGroup<br>
+D. <b>PhasingGroup</b><br>
 Identify all consensus blocks in phase using the lowest Sequence Block ID with common phase.
 
-E. Ploidy<br>
+E. <b>Ploidy</b><br>
 identify the ploidy number (1 to n) for each consensus block
 
-F. ReferenceSequenceMatch<br>
+F. <b>ReferenceSequenceMatch</b><br>
 Identify if the consensus block sequence is an exact match to the applied reference (1) or not (0); in the case of 0, a VDF file would be expected (element 5) unless the reference category of the applied reference ID is D.
 
-G. SequenceContinuity<br>
+G. <b>SequenceContinuity</b><br>
 Indicate if the consensus sequence is immediately adjacent (no sequence gaps) the preceeding consensus block in the same phasing group (1); if there is a sequence gap or there is no phase, this is 0.
 
 
@@ -101,8 +101,13 @@ VCF file denoting novel polymorphic positions relative to the reference:
 
 ### **MIRING Element 6: Platform Documentation**
 The specific details of the methodology and pertinent versions of the platform and instrument-dependent analysis software applied to obtain the unmapped reads and quality scores (Element 8: primary data) must be documented in a public fashion [e.g., in NCBI’s Genetic Testing Registry (GTR), or a peer-reviewed manuscript]. References to this documentation must be included in the message.<br>
-Relevant platform information to be deposited must include:<br>
-Instrument version, Instrument-dependent software version identifier(s), Reagent versions and lot number, Sequence read lengths, Expected amplicon/insert length, Reference sequences applied, and sequence feature/region targeted.<br>
+Relevant platform information to be deposited must include:
+
+       Instrument version, Instrument-dependent software version identifier(s),
+       Reagent versions and lot number, Sequence read lengths,
+       Expected amplicon/insert length, Reference sequences applied,
+       and sequence feature/region targeted.
+
 Inclusion of primer target locations is optional.
 
 <b>Requires a parallel MIBBI identifying the Minimum Information for Documenting Immunogenomic NGS Genotyping.</b>
@@ -110,10 +115,11 @@ Inclusion of primer target locations is optional.
 
 ### **MIRING Element 7: Read Processing Documentation**
 The specific details of the instrument-indepenent processing of the primary data (Element 8) must be made available with the primary data.<br>
- e.g., instrument-independent analysis software version identifier(s), analysis software parameters used,<br> 
- details of the cutoff values and reference sequences (this must always be Element 2.1) used to filter the data<br>
- for read quality and/or mapping quality, along with the final read depth obtained and a confidence score of the<br>
- zygosity for the SNPs used to infer the final genotype.<br>
+
+        e.g., instrument-independent analysis software version identifier(s),
+        analysis software parameters used, details of the cutoff values and
+        reference sequences (<b>this must always be Element 2.1</b>) used to filter the data for read quality and/or mapping quality, 
+        along with the final read depth obtained and a confidence score of the zygosity for the SNPs used to infer the final genotype.
 
 <b>Requires a parallel MIBBI identifying the Minimum Information for Documenting Immunogenomic NGS Genotyping.</b>
 
