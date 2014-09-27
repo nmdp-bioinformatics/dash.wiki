@@ -4,8 +4,8 @@
 
 **_September 26 & 27, 2014_**
 The hackathon occurs immediately following the [FDA Public Workshop: Next-Generation Sequencing Standards](http://www.fda.gov/ScienceResearch/SpecialTopics/RegulatoryScience/ucm389561.htm). The FDA workshop is focused on next-generation sequencing (NGS) technology, data formats standardization and promotion of interoperability protocols.
-
-
+***
+## Please give us feedback on the meeting: [#DaSH4NGS Survey](https://www.surveymonkey.com/s/MZ83DPK)
 ***
 
 ## Goal
