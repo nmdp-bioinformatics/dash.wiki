@@ -25,21 +25,21 @@ Consensus Sequences: Consensus sequences must be formatted to identify any chrom
 
 Use the FASTA format to report consensus sequences. See Example 2, below. See Note 2, below for additional discussion. 
 
-The each consensus sequence must attached to the following pieces of metadata
+**The each consensus sequence must attached to the following pieces of metadata**
 
-1.
+  **1. Block ID. **
 
-2.
+  **2. Reference Category**
 
-3.
+  **3. Reference Coordinate. **
 
-4.
+  **4. Phase Block ID**
 
-5.
+  **5. Ploidy.**
 
-6.
+  **6. Sequence Match to Reference. Binary where 0 = not matching and 1 = matching.**
 
-7.
+  **7. Adjancent. Binary where 0 = not adjacent and 1 = adjacent.**
 
 
 Each consensus sequence must be associated with a sample identifier.
@@ -51,12 +51,12 @@ When novel sequences indicate non-synonymous substitutions or represent nonsense
 
 Use the Variant Call Format (VCF) to identify novel polymorphisms relative to the reference allele sequence for a given locus. The pertinent VCF version (e.g., VCFv4.1) must be included as part of the VCF meta-data. Each novel polymorphism must be associated with a sample identifier.
 
-Category 6:
-Unreferenced Sequences: Regions of the consensus sequence for which no reference allele sequence is available for any of the possible alleles in a given genotype must be explicitly noted in the genotyping report. 
+_Category 6:_
+_Unreferenced Sequences: Regions of the consensus sequence for which no reference allele sequence is available for any of the possible alleles in a given genotype must be explicitly noted in the genotyping report. _
 
-For example, a genotyping result is based on a consensus sequence for exons 2-5, but for one of the alleles in the genotype, no reference sequence is available for exon 5. 
+_For example, a genotyping result is based on a consensus sequence for exons 2-5, but for one of the alleles in the genotype, no reference sequence is available for exon 5. _
 
-These notations can take the form of a direct reference to entire sequences or ranges of positions in sequences in the FASTA formatted consensus sequences. 
+_These notations can take the form of a direct reference to entire sequences or ranges of positions in sequences in the FASTA formatted consensus sequences. _
 
 Category 7: 
 Sequence Regions Targeted: The specific regions targeted in order to generate the genotyping result must be identified in the genotyping report.
