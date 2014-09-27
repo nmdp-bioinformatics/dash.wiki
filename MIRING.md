@@ -67,7 +67,7 @@ Identify all consensus blocks in phase using the lowest Sequence Block ID with c
 E.    Ploidy
 identify the ploidy number (1 to n) for each consensus block
 F.     Reference Sequence Match
-Identify if the consensus block sequence is an exact match to the applied reference (1) or not (0); in the case of 0, a VDF file would be expected (element 5) unless the reference category of the applied reference ID is D.
+Identify if the consensus block sequence is an exact match to the applied reference (1) or not (0); in the case of 0, a VCF file would be expected (element 5) unless the reference category of the applied reference ID is D.
 Sequence Continuity
 Indicate if the consensus sequence is immediately adjacent (no sequence gaps) the preceeding consensus block in the same phasing group (1); if there is a sequence gap or there is no phase, this is 0. 
 
