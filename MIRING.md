@@ -31,10 +31,13 @@ Identify the reference allele sequences used with a reference allele sequence da
 Each reference sequence must be assigned a unique numerical identifier, ranging from 0 to n (# of reference sequences).
 As applied in the MIRING message reference resources used must be categorized as being either:
 
-*(A) public and curated,
-*(B) public and uncurated,
-*(C) other (i.e., private) or
-*(D) unreferenced (no reference is available)
+(A) public and curated,
+
+(B) public and uncurated,
+
+(C) other (i.e., private) or
+
+(D) unreferenced (no reference is available)
 
 
 ### **MIRING Element 3: Full Genotype**
