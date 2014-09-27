@@ -92,10 +92,10 @@ Indicate if the consensus sequence is immediately adjacent (no sequence gaps) th
 Novel polymorphisms in consensus sequences (nucleotide polymorphisms not included in the reference allele sequence database) must be explicitly noted. Characterize novel substitutions (non-synonymous substitutions, indels, stop-codons, etc.) in novel sequences.
 Define novel polymorphisms to relative to the reference allele sequence (defined in the consensus sequence ID block) for each locus as consistent with Variant Call Format (VCF). Include the consensus sequence block ID defined in Element 4 in the VCF metadata. Include a EMBL accession number in the VCF metadata.
 
-FASTA formatted reference sequence (in IMGT/HLA Database) (not included in MIRING message -- shown as example only):
+FASTA formatted reference sequence (in IMGT/HLA Database) (**not included in MIRING message -- shown as example only**):
 
-\>HLA:HLA00001 A*01:01:01:01 1098 bp
-ATGGCCGTCATGACGCCCCGAACCATCCTCCTGCTACTCTCGGGGGCCCTGGCCCTGACC
+_\>HLA:HLA00001 A*01:01:01:01 1098 bp_
+_ATGGCCGTCATGACGCCCCGAACCATCCTCCTGCTACTCTCGGGGGCCCTGGCCCTGACC_
 
 VCF file denoting novel polymorphic positions relative to the reference:
 
