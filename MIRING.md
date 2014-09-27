@@ -83,7 +83,9 @@ ATGGCCGTCATGACGCCCCGAACCATCCTCCTGCTACTCTCGGGGGCCCTGGCCCTGACC
 
 VCF file denoting novel polymorphic positions relative to the reference:
 \#CHROM          POS ID     REF ALT QUAL FILTER
+
 3.17.0/HLA00001 12  000001 G   A   29   PASS
+
 3.17.0/HLA00001 23  000002 C   A   29   PASS 
 
 
