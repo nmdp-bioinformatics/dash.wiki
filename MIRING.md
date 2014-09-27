@@ -94,16 +94,18 @@ Define novel polymorphisms to relative to the reference allele sequence (defined
 
 FASTA formatted reference sequence (in IMGT/HLA Database) (**not included in MIRING message -- shown as example only**):
 
-_\>HLA:HLA00001 A*01:01:01:01 1098 bp_
-_ATGGCCGTCATGACGCCCCGAACCATCCTCCTGCTACTCTCGGGGGCCCTGGCCCTGACC_
+<i>\>HLA:HLA00001 A*01:01:01:01 1098 bp
+ATGGCCGTCATG<b>A</b>CGCCCCGAACC<b>A</b>TCCTCCTGCTACTCTCGGGGGCCCTGGCCCTGACC</i>
 
 VCF file denoting novel polymorphic positions relative to the reference:
-
-\##CHROM          POS ID     REF ALT QUAL FILTER 
-
-3.17.0/HLA00001 12  000001 G   A   29   PASS 
-
-3.17.0/HLA00001 23  000002 C   A   29   PASS 
+<table>
+<tr>
+<td>##CHROM<td>POS<td>ID<td>REF<td>ALT<td>QUAL<td>FILTER</tr> 
+<tr>
+<td>3.17.0/HLA00001<td>12<td>000001<td>G<td>A<td>29<td>PASS</tr> 
+<tr>
+<td>3.17.0/HLA00001<td>23<td>000002<td>C<td>A<td>29<td>PASS</tr>
+</table> 
 
 ### **MIRING Element 6: Platform Documentation**
 The specific details of the methodology and pertinent versions of the platform and instrument-dependent analysis software applied to obtain the unmapped reads and quality scores (Element 8: primary data) must be documented in a public fashion [e.g., in NCBI’s Genetic Testing Registry (GTR), or a peer-reviewed manuscript]. References to this documentation must be included in the message.
