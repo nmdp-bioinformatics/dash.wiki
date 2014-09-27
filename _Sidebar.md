@@ -6,6 +6,7 @@
 * [[Tool access]]
   * [[AWS Account Creation and Setup]]
   * [[Shared Hackathon Server Access]]
+  * [[Tutorial]]
 * Tools
   * [[MIRING]]
   * [[HML]]
