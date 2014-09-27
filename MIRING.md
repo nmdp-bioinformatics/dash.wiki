@@ -25,15 +25,22 @@ Consensus Sequences: Consensus sequences must be formatted to identify any chrom
 
 Use the FASTA format to report consensus sequences. See Example 2, below. See Note 2, below for additional discussion. 
 
-; The each consensus sequence must attached to the following pieces of metadata
+The each consensus sequence must attached to the following pieces of metadata
+
 1.
+
 2.
+
 3.
+
 4.
+
 5.
+
 6.
+
 7.
-**
+
 
 Each consensus sequence must be associated with a sample identifier.
 
