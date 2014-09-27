@@ -11,7 +11,7 @@ _to be completed..._
 
 _The following items will be documented very shortly_  
 (Note that order may change:)
-* Using the NMDP-developed AMI (ami-8009a3e8)
+* Using the NMDP-developed AMI (ami-72d4631a)
 * Installing the software on your own system
 * finding the data on the AMI
 * <strike>logging into the NMDP-provided instance</strike>
