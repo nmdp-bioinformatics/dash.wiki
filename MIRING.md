@@ -1,5 +1,5 @@
 ## Minimum Information for Reporting Immunogenomic NGS Genotyping (MIRING)
-![MIRING Elements](http://igdawg.org/images/MIRING_overview_09272014.png)
+![MIRING Elements](http://igdawg.org/images/MIRING_overview_09272013.png)
 MIRING Element 1: MIRING Annotation
 Each MIRING message should be identified with a (preferably universal) unique MIRING identifier (ID).
 
