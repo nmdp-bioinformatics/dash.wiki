@@ -1,8 +1,8 @@
 This tutorial assumes you have an Amazon Web Services account registered with the NMDP. This will grant you access to a public machine image with all the data, tools, and compute infrastructure you need to proceed. If you do not have these things, go [here](https://github.com/nmdp-bioinformatics/dash/wiki/Tool-access) first.
 # Get the code
 If you have a GitHub account with a public key and would like to contribute your local changes, we encourage you to do so but ask that you kindly follow our [instructions](https://github.com/nmdp-bioinformatics/pipeline/blob/master/CONTRIBUTING.md), otherwise you may clone and use the pipeline anonymously:
-```
-git clone https://github.com/nmdp-bioinformatics/pipeline.git
+```bash
+$ git clone https://github.com/nmdp-bioinformatics/pipeline.git
 ```
 Will create a local clone (working copy) of the GitHub repository, which contains several shell scripts for parallel execution of pipeline components.
 # Get the sample data
@@ -16,26 +16,31 @@ Each file (73 total) contains phased NGS data for 6-locus HLA published by [Hoso
 <br>
 From within your cloned pipeline directory:<br>
 <br>
-```
-./tutorial/prep_data_dir.bash ~/workdir
-./splitter.bash ~/workdir
+```bash
+$ ./tutorial/prep_data_dir.bash ~/workdir
+$ ./splitter.bash ~/workdir
 ```
 Processing the data will take several minutes, depending on your hardware instance and available resources. In the meantime, you may proceed using preprocessed results.
 # Interpret and validate the results
 Clinical interpretation of HLA DNA sequence for transplantation is typically confined to the antigen recognition sites (ARS), which correspond to exons 2 and 3 or exon 2 of class I and class II HLA genes, respectively. The NMDP's interpretation service currently requires consensus sequences that are trimmed of other structural elements (non-ARS exons, introns, promoters and other untranslated regions). We will use HLA-A results for a single homozygous sample DRR003809 (DKB) for illustrative purposes. The first step is to filter contigs by region, in this case exons 2 and 3 of HLA-A:<br>
 <br>
-```
-groovy -classpath /home/ckennedy/lib/bzip2.jar:/home/ckennedy/lib/biojava.jar:/home/ckennedy/lib/htsjdk-1.118.jar:/opt/nmdp-ngs/lib/* caleb-testing/pipeline/splice-bam.groovy -i /opt/data/DRP000941/results/DRR003809_1.fastq.contigs.bwa.sorted.bam -x hla-a.txt -g HLA-A -m -c -b 0.5 > DKB.fasta
+```bash
+$ ngs-filter-consensus \
+  -i /opt/data/DRP000941/results/DRR003809_1.fastq.contigs.bwa.sorted.bam \
+  -x hla-a.txt \
+  -g HLA-A \
+  -m -c -b 0.5 > DKB.fasta
 ```
 The parameters are as follows:
 ```
--classpath includes required Java dependencies
--i is the input aligned, consensus sequences
--x is the filter regions, in this case exons 2 and 3 of HLA-A
--g is a passthrough parameter that is used for FASTA headers
--m enforces strict merging of consensus contigs
--b is the minimum breadth-of-coverage filter
--c creates phased cDNA from exon-sequences on the same contig
+   -i, --input-bam-file [class java.io.File]  input BAM file [required]
+   -x, --input-genomic-range-file [class java.io.File]  input file of genomic ranges, space-delimited exon chrom:start-end [required]
+   -o, --output-file [class java.io.File]  output FASTA file, default stdout [optional]
+   -g, --gene [class java.lang.String]  gene name, written to the FASTA headers [required]
+   -c, --cdna  output cDNA from the same contig (phased consensus sequence) in FASTA format [optional]
+   -r, --remove-gaps  remove alignment gaps in the filtered consensus sequence [optional]
+   -b, --minimum-breadth-of-coverage [class java.lang.Double]  filter contigs less than minimum, default 0.5 [optional]
+   -p, --expected-ploidy [class java.lang.Integer]  filter contigs more than expected ploidy, default 2 [optional]
 ```
 You may validate that the consensus sequences were correctly filtered by uploading to the [UCSC genome browser](http://genome.ucsc.edu/cgi-bin/hgGateway?hgsid=369426855_TLonAdJRBcjX9SeT3WfVfc5lxUB8) BLAT tool:<br>
 <br>
