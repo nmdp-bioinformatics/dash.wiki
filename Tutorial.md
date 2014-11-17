@@ -48,8 +48,9 @@ You may validate that the consensus sequences were correctly filtered by uploadi
 <br>
 Finally, use the NMDP's interpretation service to assign nomenclature on the command-line. A simple web-interface is also available (not shown):<br>
 <br>
-```
-curl -T DKB.fasta http://interp.b12x.org/hla/api/rs/interp | awk '{split($0,a,"|"); print a[1]}'
+```bash
+$ curl -T DKB.fasta http://interp.b12x.org/hla/api/rs/interp \
+  | awk '{split($0,a,"|"); print a[1]}'
 ```
 The awk command limits output to the first assigned allele, resulting in:
 ```
