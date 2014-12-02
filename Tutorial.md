@@ -1,4 +1,4 @@
-This tutorial assumes you have an Amazon Web Services account registered with the NMDP. This will grant you access to a public machine image with all the data, tools, and compute infrastructure you need to proceed. If you do not have these things, go [here](https://github.com/nmdp-bioinformatics/dash/wiki/Tool-access) first.
+This tutorial assumes you have an Amazon Web Services account or administrative privileges necessary to install software within your local environment. The NMDP's public machine image will provide all the data, tools, and compute infrastructure you need to proceed. For more information go [here](https://github.com/nmdp-bioinformatics/dash/wiki/Tool-access) first.
 # Get the code
 If you have a GitHub account with a public key and would like to contribute your local changes, we encourage you to do so but ask that you kindly follow our [instructions](https://github.com/nmdp-bioinformatics/pipeline/blob/master/CONTRIBUTING.md), otherwise you may clone and use the pipeline anonymously:
 ```bash
@@ -6,21 +6,25 @@ $ git clone https://github.com/nmdp-bioinformatics/pipeline.git
 ```
 Will create a local clone (working copy) of the GitHub repository, which contains several shell scripts for parallel execution of pipeline components.
 # Get the sample data
-Public sample data from the [sequence read archive](http://www.ncbi.nlm.nih.gov/sra) are provided here:<br>
+Public sample data are provided within the pipeline parent directory here:<br>
 ```
-/opt/data/DRP000941/
+tutorial/raw/
 ```
-Each file (73 total) contains phased NGS data for 6-locus HLA published by [Hosomichi](http://www.ncbi.nlm.nih.gov/pubmed/?term=Phase-defined+complete+sequencing+of+the+HLA+genes+by+next-generation+sequencing) et al, 2013. The files must be decompressed from SRA format to FASTQ before processing. SRA provides tools for this purpose. The decompressed data are also provided in the fastq/ directory.
+Each compressed file (10 total) contains simulated NGS data from a single IMGT-HLA reference (homozygous). The files must be decompressed before processing, for example:
+```bash
+gunzip tutorial/raw/*
+```
 # Run the pipeline
-**Be Careful, please do not process all of the SRA data on the NMDP-provided instance, use the following command to process a single sample and then scale up as you wish using your own Amazon account or other high-performance compute environment.**<br>
-<br>
 From within your cloned pipeline directory:<br>
 <br>
 ```bash
-$ ./tutorial/prep_data_dir.bash ~/workdir
 $ ./splitter.bash ~/workdir
 ```
-Processing the data will take several minutes, depending on your hardware instance and available resources. In the meantime, you may proceed using preprocessed results.
+Processing should only take a couple minutes depending on your hardware instance and available resources. You should have several files populating in the following directory:
+```bash
+tutorial/final
+```
+If not the pipeline didn't execute properly. The most likely failure results from providing an improper path to  (or not installing them at all). Here's [how](https://github.com/nmdp-bioinformatics/dash/wiki/Install-NGS-tools).
 # Interpret and validate the results
 Clinical interpretation of HLA DNA sequence for transplantation is typically confined to the antigen recognition sites (ARS), which correspond to exons 2 and 3 or exon 2 of class I and class II HLA genes, respectively. The NMDP's interpretation service currently requires consensus sequences that are trimmed of other structural elements (non-ARS exons, introns, promoters and other untranslated regions). We will use HLA-A results for a single homozygous sample DRR003809 (DKB) for illustrative purposes. The first step is to filter contigs by region, in this case exons 2 and 3 of HLA-A:<br>
 <br>
