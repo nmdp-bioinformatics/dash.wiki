@@ -6,7 +6,7 @@ $ git clone https://github.com/nmdp-bioinformatics/pipeline.git
 ```
 Will create a local clone (working copy) of the GitHub repository, which contains several shell scripts for parallel execution of pipeline components.
 # Get the sample data
-Public sample data are provided within the pipeline parent directory here:<br>
+Public sample data are provided within the pipeline parent directory:
 ```
 tutorial/raw/
 ```
