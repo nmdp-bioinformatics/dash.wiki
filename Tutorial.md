@@ -15,12 +15,11 @@ Each compressed file (10 total) contains simulated NGS data from a single IMGT-H
 gunzip tutorial/raw/*
 ```
 # Run the pipeline
-From within your cloned pipeline directory:<br>
-<br>
+From within your cloned pipeline directory:
 ```bash
-$ ./splitter.bash ~/workdir
+$ ./splitter.bash tutorial
 ```
-Processing should only take a couple minutes depending on your hardware instance and available resources. You should have several files populating in the following directory:
+Processing should only take a couple minutes depending on your hardware instance and available resources. Upon successful execution there will be several results files in the following directory:
 ```bash
 tutorial/final
 ```
