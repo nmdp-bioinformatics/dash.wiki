@@ -32,9 +32,11 @@ More information about filtering and interpreting consensus sequences is [here](
 ./interpret.bash tutorial/verify/expected.txt tutorial/verify/observed.txt
 ```
 # Validate the results
+NMDP has developed a simple tool that compares an expected results file with its observed counterpart (generated from the step above) to identify nomenclature-level matches for each sample at defined resolution (-r option).
 ```bash
 ngs-validate-interpretation -e tutorial/verify/expected.txt -b tutorial/verify/observed.txt -r 2
 ```
+After running the validation tool you should observe the following result where 'PASS' indicates that the corresponding expected allele matched the observed allele for each sample. In this case there are two identical alleles per sample (homozygous).
 ```bash
 PASS	./tutorial/final/HLA00664_RX.fq.contigs.bwa.sorted.bam	HLA-DRB1*01:01:01
 PASS	./tutorial/final/HLA00664_RX.fq.contigs.bwa.sorted.bam	HLA-DRB1*01:01:01
