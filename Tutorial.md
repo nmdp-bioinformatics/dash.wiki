@@ -32,6 +32,21 @@ More information about filtering and interpreting consensus sequences is [here](
 ./interpret.bash tutorial/verify/expected.txt tutorial/verify/observed.txt
 ```
 # Validate the results
+```bash
+ngs-validate-interpretation -e tutorial/verify/expected.txt -b tutorial/verify/observed.txt -r 2
+```
+```bash
+PASS	./tutorial/final/HLA00664_RX.fq.contigs.bwa.sorted.bam	HLA-DRB1*01:01:01
+PASS	./tutorial/final/HLA00664_RX.fq.contigs.bwa.sorted.bam	HLA-DRB1*01:01:01
+PASS	./tutorial/final/HLA00401_RX.fq.contigs.bwa.sorted.bam	HLA-C*01:02:01
+PASS	./tutorial/final/HLA00401_RX.fq.contigs.bwa.sorted.bam	HLA-C*01:02:01
+PASS	./tutorial/final/HLA00132_RX.fq.contigs.bwa.sorted.bam	HLA-B*07:02:01
+PASS	./tutorial/final/HLA00132_RX.fq.contigs.bwa.sorted.bam	HLA-B*07:02:01
+PASS	./tutorial/final/HLA00622_RX.fq.contigs.bwa.sorted.bam	HLA-DQB1*02:01:01
+PASS	./tutorial/final/HLA00622_RX.fq.contigs.bwa.sorted.bam	HLA-DQB1*02:01:01
+PASS	./tutorial/final/HLA00001_RX.fq.contigs.bwa.sorted.bam	HLA-A*01:01:01:01
+PASS	./tutorial/final/HLA00001_RX.fq.contigs.bwa.sorted.bam	HLA-A*01:01:01:01
+```
 # Create an HML message
 With this tutorial completed you have some of the basic elements to construct an HML message. The following will demonstrate some additional tools and process that should facilitate creation of fully-compliant HML documents appropriate for submitting genetic data to the NMDP.
 ## Create a template HML from the XSD
