@@ -10,7 +10,7 @@ Public sample data are provided within the pipeline parent directory here:<br>
 ```
 tutorial/raw/
 ```
-Each compressed file (10 total) contains simulated NGS data from a single IMGT-HLA reference (homozygous). The files must be decompressed before processing, for example:
+Each compressed file (10 total) contains simulated NGS data from a single IMGT-HLA reference. There are two files per homozygous sample (paired reads). The files must be decompressed before processing, for example:
 ```bash
 gunzip tutorial/raw/*
 ```
@@ -23,7 +23,7 @@ Processing should only take a couple minutes depending on your hardware instance
 ```bash
 tutorial/final
 ```
-If not the pipeline didn't execute properly. The most likely failure results from providing an improper path to  (or not installing them at all). Here's [how](https://github.com/nmdp-bioinformatics/dash/wiki/Install-NGS-tools).
+If not the pipeline didn't execute properly. The most likely failure results from providing an improper path to NGS tools (or not installing them at all). Here's [how](https://github.com/nmdp-bioinformatics/dash/wiki/Install-NGS-tools).
 # Interpret and validate the results
 Clinical interpretation of HLA DNA sequence for transplantation is typically confined to the antigen recognition sites (ARS), which correspond to exons 2 and 3 or exon 2 of class I and class II HLA genes, respectively. The NMDP's interpretation service currently requires consensus sequences that are trimmed of other structural elements (non-ARS exons, introns, promoters and other untranslated regions). We will use HLA-A results for a single homozygous sample DRR003809 (DKB) for illustrative purposes. The first step is to filter contigs by region, in this case exons 2 and 3 of HLA-A:<br>
 <br>
