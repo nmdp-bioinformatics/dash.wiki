@@ -23,7 +23,7 @@ Processing should only take a couple minutes depending on your hardware instance
 ```bash
 tutorial/final
 ```
-If not the pipeline didn't execute properly. The most likely failure results from providing an improper path to NGS tools (or not installing them at all). Here's [how](https://github.com/nmdp-bioinformatics/dash/wiki/Install-NGS-tools).
+If not the pipeline didn't execute properly. The most likely failure results from providing an improper path to NGS tools (or not installing them at all). Here's [how](https://github.com/nmdp-bioinformatics/ngs/).
 # Filter and interpret the consensus sequences
 Clinical interpretation of HLA DNA sequence for transplantation is typically confined to the antigen recognition sites (ARS), which correspond to exons 2 and 3 or exon 2 of class I and class II HLA genes, respectively. The NMDP's interpretation service currently requires consensus sequences that are trimmed of other structural elements (non-ARS exons, introns, promoters and other untranslated regions).<br>
 <br>
