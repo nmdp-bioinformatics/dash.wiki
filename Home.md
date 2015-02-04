@@ -2,7 +2,7 @@
 (https://cloud.githubusercontent.com/assets/8570385/4139058/bf45c0da-3396-11e4-9543-359c8ade6abf.png) -->
 [[images/Hackathon_SaveTheDate.png]]
 
-[DaSH2015 Header]([banner2015](https://cloud.githubusercontent.com/assets/8670055/6050341/51b5d764-ac84-11e4-965c-d09c825ef265.png))
+
 ## Goal
 Our goal is to produce a service that will interpret novel alleles automatically and utilize HML 1.0 to manage novel variations. 
 
