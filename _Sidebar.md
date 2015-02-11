@@ -1,8 +1,8 @@
 ## DaSH
 
 * [[Home]]
-* [[2015 Agenda]] (draft)
-* [[Bethesda Agenda]]
+* [[2015 Agenda]] (La Jolla draft)
+* [[Bethesda Agenda]] (Sept 2014)
 * [[Preparing for the Hackathon]]
 * [[Tool access]]
   * [[AWS Account Creation and Setup]]
