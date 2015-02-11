@@ -13,7 +13,7 @@
 
 | Time    | Description |
 | ------- | ----------- |
-| 8:30am  | **Breakfast in Marriott La Jolla, 4240 La Jolla Village Drive**<br />A chance for introductions for those unable to attend the Wednesday evening dinner |
+| 8:00am  | **Breakfast in Marriott La Jolla, 4240 La Jolla Village Drive**<br />A chance for introductions for those unable to attend the Wednesday evening dinner. There will be two sittings, and we will let you know which time you should attend. |
 | 9:30am | **Meet in lobby of Marriott La Jolla, 4240 La Jolla Village Drive**<br />To shuttle to the meeting venue, Illumina |
 | 10:00am  | **Receive name badges and Wi-Fi access at Illumina, 5200 Illumina Way, San Diego** |
 | 10:15am | **Break into working groups** <br> Separate tables for similar coding projects, or discussions |
