@@ -5,7 +5,7 @@
 
 | Time    | Description |
 | ------- | ----------- |
-| 6:30pm  | **Meet in lobby of Marriott La Jolla, 4240 La Jolla Village Drive **<br />Congregate in the hotel before walking to dinner. |
+| 6:30pm  | **Meet in lobby of Marriott La Jolla, 4240 La Jolla Village Drive**<br />Congregate in the hotel before walking to dinner. |
 | 7:00pm | **Dinner at San Diego Seasons 52, 4505 La Jolla Village Drive C1**<br />Dinner and dialogue about topics for discussion and hacking during the following days. Sponsored by Roche. |
 | Evening  | **Return to hotel.** |
 
