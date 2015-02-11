@@ -1,5 +1,4 @@
-## Agenda (Draft)
-
+## Agenda 
 ***
 
 ### Friday, 26 September 2014
