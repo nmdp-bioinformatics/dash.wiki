@@ -12,6 +12,7 @@
   * [[MIRING]]
   * [[HML]]
   * [HL7 OID Registration](https://www.hl7.org/oid/)
+  * [[Gene Feature Enumeration]]
   * [[GL Service]]
   * [[Pipeline]]
   * [[Validation tools]]
