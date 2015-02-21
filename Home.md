@@ -14,7 +14,7 @@ HLA is one of the most medically relevant gene systems in humans. While rare var
 Adapt, enhance, modify, (hack) our pipeline to process IHIWS samples into 
 (i)	consensus sequences and HLA nomenclature 
 (ii)	HML 1.0
-(iii)	Enumerated Gene Features (http://igdawg.org/enumeration.html) 
+(iii)	Enumerated Gene Features (http://biorxiv.org/content/early/2015/02/15/015222) 
 (iv)	Variant, variant effects, and functional/clinical annotation
 Validate the HML, possibly using either or both of these options.
 (i)	Check/hack existing validation code produced by NMDP.
