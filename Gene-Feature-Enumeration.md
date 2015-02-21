@@ -11,3 +11,11 @@ We expanded and refined the elements of the original GFE proposal as summarized 
 * Similarly treat deleted features as legitimate sequence variants and enumerate them as full sequences.
 * Treat duplications of sequence features (e.g., two intron 1(i1) and exon 2 (e2) sequences) in a single gene as nucleotide variants of the second duplicated feature; see [GFE_update_02202015.pdf](http://igdawg.org/pubs/GFE_update_02202015.pdf). If i2 and e2 are duplicated (e.g., 5'UTR~e1~i1~e2~i1~e2~3'UTR), treat the second i1~e2 as part of the sequence of the first e2. This maintains the field structure for each gene.
 * Change the delimiter from colons (:) to semi-colons (;) to further distinguish GFE notation from allele names.
+
+### Considerations for a GFE Service
+We also discussed ways to implement an effective GFE service, and apparent obstacles to an effective serivce.
+* It is not clear how the respective 5' 3' ends of the 5' and 3' UTRs are defined in the IMGT/HLA Database. The basis of such definitions needs to be clarified for the purpose of defining a full length UTR sequence.
+* In order to distinguish short feature sequences that distinguish legitimate length variants from partial sequences, the service will need to inspect short sequences for indels via comparison to a reference sequence.
+* To persist enumerations (and therefore GFE notations) between IMGT/HLA Database release updates, all numbered full-length and partial GFEs should first be re-evaluated against the new database annotations; new, extended or deleted sequences in that database release are evaluated after all extant enumerations have been evaluated, and new (higher number) full-length and partial enumerations assigned.
+* It would be effective to hash each feature sequence, and then enumerate each unique hashed sequence. 
+* Each hashed sequence feature, and its associated enumeration, should be maintained in the GFE service, even if it appears to have been superseded by a change in the reference database. 
