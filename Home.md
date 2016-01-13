@@ -1,6 +1,24 @@
 <!-- ![Data Standards Hackathon - DaSH]
  -->
 
+### Goal for 2016
+Using consensus data as specified in MIRING and implemented in HML 1.0, focusing on investigating and developing the best ways of enumerating, analyzing, matching and extracting features.
+
+### What
+Implementers will spend two days working on the above goal. 
+As the name 'hackathon' implies, the meeting is geared to 'implementers,' and less so to 'talkers' and 'directors.'  
+
+### When
+Starting with an informal evening get together on Thursday 11th, work will start at 8:00 am on Friday 12th. We will finish about 4:00pm on Saturday 13th February 2016. 
+
+### Where
+The W hotel, at the Foshay, Minneapolis, MN
+
+_Contact Michael Wright at mwright@nmdp.org for more information_
+
+
+
+# Previous DaSH held in 2015
 
 ![DaSH 2015](https://cloud.githubusercontent.com/assets/8670055/6050341/51b5d764-ac84-11e4-965c-d09c825ef265.png)
 ### Goal
@@ -25,24 +43,8 @@ Validate the HML, possibly using either or both of these options.
 Implementers will spend two days working on new ways to report and exchange HLA and KIR NGS data. We will concentrate on sorting out how to deal with novel polymorphisms. 
 As the name 'hackathon' implies, the meeting is geared to 'implementers,' and less so to 'talkers' and 'directors.'  
 
-### When
-The hackathon will start with an opening dinner at 7:00pm on Wednesday, February 18th closing at 6:00pm on Friday, February 20, 2015. 
 
-### Where
-Illumina Headquarters, 
-5200 Illumina Way, 
-San Diego, CA 92122
-
-
-_Contact Michael Wright at mwright@nmdp.org for more information_
-
-  
-  
-  
-  
-
-
-# Previous DaSH for NGS held in 2014
+# First DaSH for NGS held in 2014
 [[images/Hackathon_SaveTheDate.png]]
 **_Data Standards Hackathon - developing a new way to exchange NGS data for HLA and KIR_**
 ***
