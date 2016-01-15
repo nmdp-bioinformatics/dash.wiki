@@ -1,6 +1,7 @@
 <!-- ![Data Standards Hackathon - DaSH]
  -->
 
+![DaSH 2015](https://cloud.githubusercontent.com/assets/2005536/12358725/4c5bb810-bb74-11e5-9306-ee17994d6c2c.png)
 ### Goal for 2016
 Using consensus data as specified in MIRING and implemented in HML 1.0, focusing on investigating and developing the best ways of enumerating, analyzing, matching and extracting features.
 
