@@ -18,6 +18,7 @@ The W hotel, at the Foshay, Minneapolis, MN
 
 ### Background Information
 [Notes on MIRING, HML  and GFE](https://github.com/nmdp-bioinformatics/dash/files/126860/DaSH.2016.reference.material.pdf )
+
 [Gene Feature Enumeration for HLA polymorphism paper by SJ Mack](https://github.com/nmdp-bioinformatics/dash/files/126859/GFE.approach.to.HLA.polymorphism.SJM.pdf)
 
 _Contact Michael Wright at mwright@nmdp.org for more information_
