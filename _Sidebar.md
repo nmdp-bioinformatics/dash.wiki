@@ -2,7 +2,7 @@
 
 * [[Home]]
 * [[2016 Agenda]] Minneapolis
-* [[2015 Agenda]] (La Jolla draft)
+* [[2015 Agenda]] (La Jolla)
 * [[Bethesda Agenda]] (Sept 2014)
 * [[Preparing for the Hackathon]]
 * [[Tool access]]
