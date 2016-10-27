@@ -32,14 +32,14 @@ For some introductory information, see the Proposed Standard for Trial Use 3 (ST
 3. **Global Haplotype Analysis**. Curation/Creation/Population services. Quality metrics. Global HF analysis. AFND/Publication. Licensing and data access.
 
 ##Other topics:
-- HML adoption
+- **HML adoption**
   - Dissemination of the tools to the typing community.
   - A publically available pipeline for the analysis of NGS data, which can be used as reference for the validation of new alleles or other typing software.
   - A tool that allows the generation of HML from current NGS SW vendor reports.
   - Long read data: PacBio, Oxford Nanopore.
   - Revisit KIR presence/absence and CNV reporting.
   - Long term support of services & interaction with societies: EFI/APHIA/ASHI.
-- Non-coding variation such as the HLA-C miRNA
+- **Non-coding variation** such as the HLA-C miRNA
   - Mining and reporting known functional variants from outside codons.
   - Automated annotation of non-coding features.
 # When: 
