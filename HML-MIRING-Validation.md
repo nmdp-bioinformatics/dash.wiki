@@ -3,7 +3,7 @@ MIRING/HML Validation
 
 # http://miring.b12x.org/
 
-- MIRING is a set of guiding principles
+- [MIRING](https://github.com/nmdp-bioinformatics/dash/wiki/MIRING) is a set of guiding principles
 
 - HML 1.0 is a technical specification that allows information conforming to MIRING principles to be exchanged
   - But HML doesn’t have to be MIRING compliant
