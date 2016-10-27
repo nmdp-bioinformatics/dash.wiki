@@ -23,7 +23,7 @@ MIRING/HML Validation
 - We have developed a MIRING/HML validation service. A web interface is found here:
   - [miring.b12x.org](http://miring.b12x.org/)
 
-- The MIRING HML Validator is available REST service, available to the public, hosted at 
+- The MIRING HML Validator is available as a REST service, available to the public, hosted at 
   - http://miring.b12x.org/validator/ValidateMiring/
 
 - You can use this service programmatically using a POST request, with a single form parameter, "xml", containing the HML text.
