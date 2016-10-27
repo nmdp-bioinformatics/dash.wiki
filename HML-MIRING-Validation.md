@@ -5,7 +5,7 @@ MIRING/HML Validation
 
 - [MIRING](https://github.com/nmdp-bioinformatics/dash/wiki/MIRING) is a set of guiding principles
 
-- HML 1.0 is a technical specification that allows information conforming to MIRING principles to be exchanged
+- [HML 1.0](https://bioinformatics.bethematchclinical.org/hla-resources/hml/)is a technical specification that allows information conforming to MIRING principles to be exchanged
   - But HML doesn’t have to be MIRING compliant
   - You can perfectly valid HML, yet doesn’t contain much information.
   - Here's an example of a perfectly valid HML 1.0.1 document, yet doesn't contain any useful information. It will pass XML Schema validation for HML, but is not MIRING compliant.
