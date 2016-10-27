@@ -12,27 +12,29 @@ MIRING/HML Validation
 ```XML
     <?xml version="1.0" ?>
     <hml xmlns="http://schemas.nmdp.org/spec/hml/1.0.1"
-        version="1.0.1" >
-        <sample id="1">
-            <typing gene-family="HLA" date="2016-07-01">
-                <typing-method/>
-            </typing>
-        </sample>
+    version="1.0.1" >
+    <sample id="1">
+        <typing gene-family="HLA" date="2016-07-01">
+            <typing-method/>
+        </typing>
+    </sample>
     </hml>
 ```
-- We have developed a MIRING/HML validation service. It is found here:
+- We have developed a MIRING/HML validation service. A web interface is found here:
   - [miring.b12x.org](http://miring.b12x.org/)
 
-- The MIRING HML Validator is a REST service, available to the public, hosted at 
--- http://miring.b12x.org/validator/ValidateMiring/
+- The MIRING HML Validator is available REST service, available to the public, hosted at 
+  - http://miring.b12x.org/validator/ValidateMiring/
 
-  -- You can use this service programmatically using a POST request, with a single form parameter, "xml", containing the HML text.
+- You can use this service programmatically using a POST request, with a single form parameter, "xml", containing the HML text.
 
-  --Try this example using cURL:
-  ---```bash
-$ curl -X POST --data-urlencode 'xml[]=<hml>...</hml>' http://miring.b12x.org/validator/ValidateMiring/
-```
-Validator source is on GITHUB
+  - Try this example using cURL:<br/ >
+      ```
+      $ curl -X POST --data-urlencode 'xml[]=<hml>...</hml>' http://miring.b12x.org/validator/ValidateMiring/
+      ```
+
+- Validator source is on github
+  - [https://github.com/nmdp-bioinformatics/MiringValidator](https://github.com/nmdp-bioinformatics/MiringValidator)
 
 - More information including how to read a validation result and a description of current validation rules can be found here:
-  -- [miring.b12x.org/MoreInfo.html](http://miring.b12x.org/MoreInfo.html)
+  - [miring.b12x.org/MoreInfo.html](http://miring.b12x.org/MoreInfo.html)
