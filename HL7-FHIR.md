@@ -32,7 +32,7 @@ There's a lot of information around FHIR, and if you aren't already familiar wit
     - [May 2016 HL7_WGM_& FHIR_Connectathon - Bob Milius](https://github.com/nmdp-bioinformatics/dash/blob/master/fhir/20160616_HL7_WGM_FHIR_Connectathon.pdf)
 
 - You can also look at the wiki found at 
-  - http://wiki.hl7.org/index.php?title=FHIR
+  - http://wiki.hl7.org/index.php?title=FHIR <br />
     There's a "Help/Getting Started" section there that may be useful.
 
 - Finally, there are a number of blogs out there talking about FHIR. One that I've found useful is this:
