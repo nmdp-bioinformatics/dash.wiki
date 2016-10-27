@@ -10,7 +10,7 @@ Gottfried Fischer is hosting the fourth event in Austria.
 #What:
 ##3 primary focus areas
 
-1. Feature Service Ecosystem: building up the tools for getting data in/out of this service in preparation for the 17th IHIW
+1. **Feature Service Ecosystem**: building up the tools for getting data in/out of this service in preparation for the 17th IHIW
 <img src="https://cloud.githubusercontent.com/assets/8570385/19779508/07e3a882-9c47-11e6-9e7c-b90f0050a2fd.png" align="right" \> 
   - REST storage and unique ID generation for locus/term/rank/sequence
   - Annotation Service: convert consensus to locus/term/rank/sequence
@@ -22,14 +22,14 @@ Gottfried Fischer is hosting the fourth event in Austria.
   - Support beyond classical HLA to non-classical HLA and KIR genomics
   - Upload to (and download from) SRA
 
-2. HL7 FHIR® (Fast Healthcare Interoperability Resources). We will be exploring the use of HL7 FHIR® to exchange HLA typing dating with the EMRs and other healthcare systems. To prepare for this, the following will be provided ahead of the meeting
+2. **HL7 FHIR® (Fast Healthcare Interoperability Resources)**. We will be exploring the use of HL7 FHIR® to exchange HLA typing dating with the EMRs and other healthcare systems. To prepare for this, the following will be provided ahead of the meeting
   - FHIR® resource/profile documentation and introductory material
   - Examples of how NGS based genotyping data may be represented in FHIR®
   - Link to a FHIR® compliant server which we will use to exchange data
   - Webinar presenting an introduction to FHIR® and exchanging HLA genotyping data.
 For some introductory information, see the Proposed Standard for Trial Use 3 (STU3) at http://hl7.org/fhir/2016Sep and the wiki documentation at http://wiki.hl7.org/index.php?title=FHIR
 
-3. Global Haplotype Analysis. Curation/Creation/Population services. Quality metrics. Global HF analysis. AFND/Publication. Licensing and data access.
+3. **Global Haplotype Analysis**. Curation/Creation/Population services. Quality metrics. Global HF analysis. AFND/Publication. Licensing and data access.
 
 ##Other topics:
 - HML adoption
