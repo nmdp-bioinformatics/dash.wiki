@@ -38,3 +38,6 @@ MIRING/HML Validation
 
 - More information including how to read a validation result and a description of current validation rules can be found here:
   - [miring.b12x.org/MoreInfo.html](http://miring.b12x.org/MoreInfo.html)
+
+- a PDF of a presentation describing the MIRING validator can be found here:
+  - [miring_hml_validator.pdf](miring_hml_validator.pdf)
