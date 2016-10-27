@@ -8,6 +8,11 @@ HL7 FHIR
   - Base URL for REST (POST, GET, etc)
     - [http://fhirtest.b12x.org/baseDstu3](http://fhirtest.b12x.org/baseDstu3)
 
+## Example data
+- This is a set of xml files representing resource instances that the following scenario.
+  - _A buccal smear collected on a swab (**Specimen**) is collected from a potential donor (**Patient**) and is sent to a HLA typing lab (**Organization**) and requests that HLA typing for HLA-A, HLA-B, and HLA-DBR1 (**DiagnosticRequest**). The lab does DNA sequencing for each locus (**Sequence**) and assigns allele names (**Observation**) and generates genotypes for each locus (**Observation**). These are aggregated into a single report (**DiagnosticReport**) and sent back to the requestor._
+
+
 ## Background material
 There's a lot of information around FHIR, and if you aren't already familiar with HL7, it can be a bit intimidating to find your way around.
 
