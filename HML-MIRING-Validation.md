@@ -3,7 +3,7 @@ MIRING/HML Validation
 
 # http://miring.b12x.org/
 
-- [MIRING](https://github.com/nmdp-bioinformatics/dash/wiki/MIRING) is a set of guiding principles
+- [MIRING](https://github.com/nmdp-bioinformatics/dash/wiki/MIRING) is a set of guiding principles that describe the Minimum Information for Reporting Immunogenomic NGS Genotyping
 
 - [HML 1.0](https://bioinformatics.bethematchclinical.org/hla-resources/hml/) is a technical specification that allows information conforming to MIRING principles to be exchanged
   - But HML doesn’t have to be MIRING compliant
