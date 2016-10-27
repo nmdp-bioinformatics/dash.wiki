@@ -22,6 +22,12 @@ There's a lot of information around FHIR, and if you aren't already familiar wit
   - [FHIR for Architects](https://github.com/nmdp-bioinformatics/dash/blob/master/fhir/2016-09%20Tutorials/FHIR%20for%20Architects.pptx)
   - [FHIR for Developers](FHIR for Developers-baltimore.pptx)
 
+- Here is a meeting reporting by Bob Milius and Joel Schneider after attending a FHIR Connectathon in May 2016.
+  - recorded video & audio
+  - PDF files
+    - [May 2016 HL7_WGM_& FHIR_Connectathon - Bob Milius](https://github.com/nmdp-bioinformatics/dash/blob/master/fhir/20160616_HL7_WGM_FHIR_Connectathon.pdf)
+
+
 - The most recent version of the FHIR specification (currently being balloted) can be found here:
   - http://hl7.org/fhir/2016Sep/ 
 
@@ -31,10 +37,6 @@ There's a lot of information around FHIR, and if you aren't already familiar wit
   - An overview of the FHIR activities of the HL7 Clinical Genomics workgroup can be found here:
     - [fhirgenomics.org](http://fhirgenomics.org)
 
-- Here is a meeting reporting by Bob Milius and Joel Schneider after attend a FHIR Connectathon in May 2016.
-  - recorded video & audio
-  - PDF files
-    - [May 2016 HL7_WGM_& FHIR_Connectathon - Bob Milius](https://github.com/nmdp-bioinformatics/dash/blob/master/fhir/20160616_HL7_WGM_FHIR_Connectathon.pdf)
 
 - You can also look at the wiki found at 
   - http://wiki.hl7.org/index.php?title=FHIR <br />
