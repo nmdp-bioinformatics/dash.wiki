@@ -37,9 +37,10 @@ There's a lot of information around FHIR, and if you aren't already familiar wit
   - An overview of the FHIR activities of the HL7 Clinical Genomics workgroup can be found here:
     - [fhirgenomics.org](http://fhirgenomics.org)
 
-- ClinFhir
-  - wonderful tool with a GUI to create resource instances and profiles
+- ClinFHIR
   - [http://clinfhir.com/](http://clinfhir.com/)
+  - wonderful tool with a GUI to create resource instances and profiles
+  - [brief description on how to use ClinFHIR](https://fhirblog.com/2016/04/24/clinfhir-resource-builder-version-2/#more-158205)
   - [blog about ClinFHIR](https://fhirblog.com/category/clinfhir/) by the developer, David Hay
 
 
