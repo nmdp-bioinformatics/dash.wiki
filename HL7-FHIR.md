@@ -40,6 +40,7 @@ There's a lot of information around FHIR, and if you aren't already familiar wit
 - ClinFhir
   - wonderful tool with a GUI to create resource instances and profiles
   - [http://clinfhir.com/](http://clinfhir.com/)
+  - [blog about ClinFHIR](https://fhirblog.com/category/clinfhir/) by the developer, David Hay
 
 
 - You can also look at the wiki found at 
