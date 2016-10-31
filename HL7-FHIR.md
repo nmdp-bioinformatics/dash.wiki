@@ -22,7 +22,7 @@ There's a lot of information around FHIR, and if you aren't already familiar wit
   - [FHIR for Architects](https://github.com/nmdp-bioinformatics/dash/blob/master/fhir/2016-09%20Tutorials/FHIR%20for%20Architects.pptx)
   - [FHIR for Developers](FHIR for Developers-baltimore.pptx)
 
-- Here is a meeting reporting by Bob Milius after attending a FHIR Connectathon in May 2016.
+- Here is a meeting report by Bob Milius after attending a FHIR Connectathon in May 2016. A brief description of FHIR is presented, and what Bob learned from attending the Connectathon, including a strategy for developing HLA genotyping report.
   - [recorded presentation](https://youtu.be/dMZ4naB0muQ)
   - PDF files
     - [May 2016 HL7_WGM_& FHIR_Connectathon - Bob Milius](https://github.com/nmdp-bioinformatics/dash/blob/master/fhir/20160616_HL7_WGM_FHIR_Connectathon.pdf)
@@ -32,10 +32,14 @@ There's a lot of information around FHIR, and if you aren't already familiar wit
   - http://hl7.org/fhir/2016Sep/ 
 
 - HL7 Clinical Genomics Workgroup
-  - The HL7 Clinical Genomics Work Group is developing a Genomics Implementation Guidance document, which describes how to use FHIR resources and profiles for reporting genetics results. In that, there's a section on HLA genotyping with a few examples. It's just a draft, but it should give you an idea of an approach I've been exploring.
+  - The HL7 Clinical Genomics Work Group is developing a Genomics Implementation Guidance document, which describes how to use FHIR resources and profiles for reporting genetics results. In that, there's a section on HLA genotyping with a few examples. It's just a draft, but it should give you an idea of an approach we have been exploring.
     - [http://hl7.org/fhir/2016Sep/genomics.html#hla](http://hl7.org/fhir/2016Sep/genomics.html#hla)
   - An overview of the FHIR activities of the HL7 Clinical Genomics workgroup can be found here:
     - [fhirgenomics.org](http://fhirgenomics.org)
+
+- ClinFhir
+  - wonderful tool with a GUI to create resource instances and profiles
+  - [http://clinfhir.com/](http://clinfhir.com/)
 
 
 - You can also look at the wiki found at 
