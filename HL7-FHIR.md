@@ -9,13 +9,22 @@ HL7 FHIR
     - [http://fhirtest.b12x.org/baseDstu3](http://fhirtest.b12x.org/baseDstu3)
     
 ## Example data
-- This is a set of xml files representing resource instances that the following scenario.
-  - [Patient](https://github.com/nmdp-bioinformatics/dash/tree/master/fhir/fhir_hla_examples/00_Patient)<br />
+- This is a set of xml files and snippets of python3 code to POST resource instances to a FHIR server.
+  - [00_Patient](https://github.com/nmdp-bioinformatics/dash/tree/master/fhir/fhir_hla_examples/00_Patient)<br />
     contains a simple example of an instance of a Patient resource. Also included are short examples of python3 code that sends the resource instance to http://fhirtest.b12x.org/baseDstu3/Patient.
     POSTing this to a FHIR server will return the URI endpoint of the resource 
     instance. For example, the URI that is returned might look like<br \>
     http://fhirtest.b12x.org/baseDstu3/Patient/27/_history/1<br\>
     Keep track of the URI if you want to reuse the same Patient with another resource instance.
+
+  - [01_Specimen](https://github.com/nmdp-bioinformatics/dash/tree/master/fhir/fhir_hla_examples/01_Specimen)<br />
+    example of an instance of Specimen resource, that represents a buccal swab
+    from the Patient described above.
+
+  - [02_SimpleTransactionBundle](https://github.com/nmdp-bioinformatics/dash/tree/master/fhir/fhir_hla_examples/02_SimpleTransactionBundle) <br />
+    A single transaction bundle that creates a Patient, a Specimen from that
+    patient, a Sequence from that Specimen, and an Observation about a single
+    HLA-A allele
 
   - todo: _A buccal smear collected on a swab (**Specimen**) is collected from a potential donor (**Patient**) and is sent to a HLA typing lab (**Organization**) and requests that HLA typing for HLA-A, HLA-B, and HLA-DBR1 (**DiagnosticRequest**). The lab does DNA sequencing for each locus (**Sequence**) and assigns allele names (**Observation**) and generates genotypes for each locus (**Observation**). These are aggregated into a single report (**DiagnosticReport**) and sent back to the requestor._
 
