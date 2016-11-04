@@ -7,10 +7,17 @@ HL7 FHIR
     - [http://fhirtest.b12x.org/](http://fhirtest.b12x.org/)
   - Base URL for REST (POST, GET, etc)
     - [http://fhirtest.b12x.org/baseDstu3](http://fhirtest.b12x.org/baseDstu3)
-
+    
 ## Example data
 - This is a set of xml files representing resource instances that the following scenario.
-  - _A buccal smear collected on a swab (**Specimen**) is collected from a potential donor (**Patient**) and is sent to a HLA typing lab (**Organization**) and requests that HLA typing for HLA-A, HLA-B, and HLA-DBR1 (**DiagnosticRequest**). The lab does DNA sequencing for each locus (**Sequence**) and assigns allele names (**Observation**) and generates genotypes for each locus (**Observation**). These are aggregated into a single report (**DiagnosticReport**) and sent back to the requestor._
+  - [Patient](https://github.com/nmdp-bioinformatics/dash/tree/master/fhir/fhir_hla_examples/00_Patient)<br />
+    contains a simple example of an instance of a Patient resource. Also included are short examples of python3 code that sends the resource instance to http://fhirtest.b12x.org/baseDstu3/Patient.
+    POSTing this to a FHIR server will return the URI endpoint of the resource 
+    instance. For example, the URI that is returned might look like<br \>
+    http://fhirtest.b12x.org/baseDstu3/Patient/27/_history/1<br\>
+    Keep track of the URI if you want to reuse the same Patient with another resource instance.
+
+  - todo: _A buccal smear collected on a swab (**Specimen**) is collected from a potential donor (**Patient**) and is sent to a HLA typing lab (**Organization**) and requests that HLA typing for HLA-A, HLA-B, and HLA-DBR1 (**DiagnosticRequest**). The lab does DNA sequencing for each locus (**Sequence**) and assigns allele names (**Observation**) and generates genotypes for each locus (**Observation**). These are aggregated into a single report (**DiagnosticReport**) and sent back to the requestor._
 
 
 ## Background material
