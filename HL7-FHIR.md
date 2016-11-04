@@ -28,6 +28,11 @@ HL7 FHIR
 
   - todo: _A buccal smear collected on a swab (**Specimen**) is collected from a potential donor (**Patient**) and is sent to a HLA typing lab (**Organization**) and requests that HLA typing for HLA-A, HLA-B, and HLA-DBR1 (**DiagnosticRequest**). The lab does DNA sequencing for each locus (**Sequence**) and assigns allele names (**Observation**) and generates genotypes for each locus (**Observation**). These are aggregated into a single report (**DiagnosticReport**) and sent back to the requestor._
 
+## A possible FHIR strategy for reporting HLA genotyping
+  - a DiagnosticReport contains a collection of Observations, each referring to a separate locus
+![Diagnostic Report 1](https://cloud.githubusercontent.com/assets/8570385/20002280/7285d342-a280-11e6-975e-1de410e4bdd6.png)
+  - One locus expanded to show how genotypes, alleles, and sequence are related for a particular locus
+![DiagnosticRequest 2](https://cloud.githubusercontent.com/assets/8570385/20002290/7d340250-a280-11e6-8a38-e9fb07068808.png)
 
 ## Background material
 There's a lot of information around FHIR, and if you aren't already familiar with HL7, it can be a bit intimidating to find your way around.
