@@ -44,6 +44,8 @@ There's a lot of information around FHIR, and if you aren't already familiar wit
     - [http://fhirtest.b12x.org/baseDstu3](http://fhirtest.b12x.org/baseDstu3)
     
 ## Example data
+![hml informs fhir](https://cloud.githubusercontent.com/assets/8570385/20030230/f146a87e-a360-11e6-8f00-3ee0e00a992e.png)
+
 - This is a set of xml files and snippets of python3 code to POST resource instances to a FHIR server.
   - [00_Patient](https://github.com/nmdp-bioinformatics/dash/tree/master/fhir/fhir_hla_examples/00_Patient)<br />
     contains a simple example of an instance of a Patient resource. Also included are short examples of python3 code that sends the resource instance to http://fhirtest.b12x.org/baseDstu3/Patient.
@@ -57,9 +59,11 @@ There's a lot of information around FHIR, and if you aren't already familiar wit
     from the Patient described above.
 
   - [02_SimpleTransactionBundle](https://github.com/nmdp-bioinformatics/dash/tree/master/fhir/fhir_hla_examples/02_SimpleTransactionBundle) <br />
+    ![simple transaction](https://cloud.githubusercontent.com/assets/8570385/20030238/f8e11024-a360-11e6-95f8-c9b08cce2c17.png)<br />
     A single transaction bundle that creates a Patient, a Specimen from that
     patient, a Sequence from that Specimen, and an Observation about a single
-    HLA-A allele. Here are example resources that were created with this Transaction:
+    HLA-A allele. 
+Here are example resources that were created with this Transaction:
 
     - [http://fhirtest.b12x.org/baseDstu3/Patient/53/_history/1](http://fhirtest.b12x.org/baseDstu3/Patient/53/_history/1)
     - [http://fhirtest.b12x.org/baseDstu3/Specimen/54/_history/1](http://fhirtest.b12x.org/baseDstu3/Specimen/54/_history/1)
