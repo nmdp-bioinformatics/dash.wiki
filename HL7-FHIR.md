@@ -24,7 +24,7 @@ HL7 FHIR
   - [02_SimpleTransactionBundle](https://github.com/nmdp-bioinformatics/dash/tree/master/fhir/fhir_hla_examples/02_SimpleTransactionBundle) <br />
     A single transaction bundle that creates a Patient, a Specimen from that
     patient, a Sequence from that Specimen, and an Observation about a single
-    HLA-A allele
+    HLA-A allele. Here are example resources that were created with this Transaction:
 
     - [http://fhirtest.b12x.org/baseDstu3/Patient/53/_history/1](http://fhirtest.b12x.org/baseDstu3/Patient/53/_history/1)
     - [http://fhirtest.b12x.org/baseDstu3/Specimen/54/_history/1](http://fhirtest.b12x.org/baseDstu3/Specimen/54/_history/1)
