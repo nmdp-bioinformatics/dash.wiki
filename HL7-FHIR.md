@@ -1,5 +1,40 @@
 HL7 FHIR
 ========
+## Background material
+There's a lot of information around FHIR, and if you aren't already familiar with HL7, it can be a bit intimidating to find your way around.
+
+- First, here are links to powerpoint presentations that were given in recent HL7 FHIR webinars/tutorials, aimed at three different audiences. These may be shared through the [Creative Commons](https://creativecommons.org/) license.
+  - [FHIR for Executives Part 1](https://github.com/nmdp-bioinformatics/dash/blob/master/fhir/2016-06%20Webinars/FHIR%20for%20Executives1.pptx)
+  - [FHIR for Executives Part 2](https://github.com/nmdp-bioinformatics/dash/blob/master/fhir/2016-06%20Webinars/FHIR%20for%20Executives2.pptx)
+  - [FHIR for Architects](https://github.com/nmdp-bioinformatics/dash/blob/master/fhir/2016-09%20Tutorials/FHIR%20for%20Architects.pptx)
+  - [FHIR for Developers](FHIR for Developers-baltimore.pptx)
+
+- Here is a meeting report by Bob Milius after attending a FHIR Connectathon in May 2016. A brief description of FHIR is presented, and what Bob learned from attending the Connectathon, including a strategy for developing HLA genotyping report.
+  - [recorded presentation](https://youtu.be/dMZ4naB0muQ)
+  - PDF files
+    - [May 2016 HL7_WGM_& FHIR_Connectathon - Bob Milius](https://github.com/nmdp-bioinformatics/dash/blob/master/fhir/20160616_HL7_WGM_FHIR_Connectathon.pdf)
+
+
+- The most recent version of the FHIR specification (currently being balloted) can be found here:
+  - http://hl7.org/fhir/2016Sep/ 
+
+- HL7 Clinical Genomics Workgroup
+  - The HL7 Clinical Genomics Work Group is developing a Genomics Implementation Guidance document, which describes how to use FHIR resources and profiles for reporting genetics results. In that, there's a section on HLA genotyping with a few examples. It's just a draft, but it should give you an idea of an approach we have been exploring.
+    - [http://hl7.org/fhir/2016Sep/genomics.html#hla](http://hl7.org/fhir/2016Sep/genomics.html#hla)
+  - An overview of the FHIR activities of the HL7 Clinical Genomics workgroup can be found here:
+    - [fhirgenomics.org](http://fhirgenomics.org)
+
+- ClinFHIR - a wonderful web tool with a GUI to create resource instances and profiles
+  - [http://clinfhir.com/](http://clinfhir.com/)
+  - [brief description on how to use ClinFHIR](https://fhirblog.com/2016/04/24/clinfhir-resource-builder-version-2/#more-158205)
+  - [blog about ClinFHIR](https://fhirblog.com/category/clinfhir/) by the developer, David Hay
+
+- You can also look at the wiki found at 
+  - http://wiki.hl7.org/index.php?title=FHIR <br />
+    There's a "Help/Getting Started" section there that may be useful.
+
+- Finally, there are a number of blogs out there talking about FHIR. One that I've found useful is this:
+  - https://fhirblog.com/getting-started/
 
 ## NMDP hosted FHIR Server
 - A FHIR test server operated by NMDP®/Be The Match® Bioinformatics Research. This server is entirely built using [HAPI-FHIR](https://github.com/jamesagnew/hapi-fhir), a 100% open-source Java implementation of the FHIR specification.
@@ -39,39 +74,4 @@ HL7 FHIR
   - One locus expanded to show how genotypes, alleles, and sequence are related for a particular locus
 ![DiagnosticRequest 2](https://cloud.githubusercontent.com/assets/8570385/20002290/7d340250-a280-11e6-8a38-e9fb07068808.png)
 
-## Background material
-There's a lot of information around FHIR, and if you aren't already familiar with HL7, it can be a bit intimidating to find your way around.
-
-- First, here are links to powerpoint presentations that were given in recent HL7 FHIR webinars/tutorials, aimed at three different audiences. These may be shared through the [Creative Commons](https://creativecommons.org/) license.
-  - [FHIR for Executives Part 1](https://github.com/nmdp-bioinformatics/dash/blob/master/fhir/2016-06%20Webinars/FHIR%20for%20Executives1.pptx)
-  - [FHIR for Executives Part 2](https://github.com/nmdp-bioinformatics/dash/blob/master/fhir/2016-06%20Webinars/FHIR%20for%20Executives2.pptx)
-  - [FHIR for Architects](https://github.com/nmdp-bioinformatics/dash/blob/master/fhir/2016-09%20Tutorials/FHIR%20for%20Architects.pptx)
-  - [FHIR for Developers](FHIR for Developers-baltimore.pptx)
-
-- Here is a meeting report by Bob Milius after attending a FHIR Connectathon in May 2016. A brief description of FHIR is presented, and what Bob learned from attending the Connectathon, including a strategy for developing HLA genotyping report.
-  - [recorded presentation](https://youtu.be/dMZ4naB0muQ)
-  - PDF files
-    - [May 2016 HL7_WGM_& FHIR_Connectathon - Bob Milius](https://github.com/nmdp-bioinformatics/dash/blob/master/fhir/20160616_HL7_WGM_FHIR_Connectathon.pdf)
-
-
-- The most recent version of the FHIR specification (currently being balloted) can be found here:
-  - http://hl7.org/fhir/2016Sep/ 
-
-- HL7 Clinical Genomics Workgroup
-  - The HL7 Clinical Genomics Work Group is developing a Genomics Implementation Guidance document, which describes how to use FHIR resources and profiles for reporting genetics results. In that, there's a section on HLA genotyping with a few examples. It's just a draft, but it should give you an idea of an approach we have been exploring.
-    - [http://hl7.org/fhir/2016Sep/genomics.html#hla](http://hl7.org/fhir/2016Sep/genomics.html#hla)
-  - An overview of the FHIR activities of the HL7 Clinical Genomics workgroup can be found here:
-    - [fhirgenomics.org](http://fhirgenomics.org)
-
-- ClinFHIR - a wonderful web tool with a GUI to create resource instances and profiles
-  - [http://clinfhir.com/](http://clinfhir.com/)
-  - [brief description on how to use ClinFHIR](https://fhirblog.com/2016/04/24/clinfhir-resource-builder-version-2/#more-158205)
-  - [blog about ClinFHIR](https://fhirblog.com/category/clinfhir/) by the developer, David Hay
-
-- You can also look at the wiki found at 
-  - http://wiki.hl7.org/index.php?title=FHIR <br />
-    There's a "Help/Getting Started" section there that may be useful.
-
-- Finally, there are a number of blogs out there talking about FHIR. One that I've found useful is this:
-  - https://fhirblog.com/getting-started/
 
