@@ -44,7 +44,7 @@ There's a lot of information around FHIR, and if you aren't already familiar wit
     - [http://fhirtest.b12x.org/baseDstu3](http://fhirtest.b12x.org/baseDstu3)
     
 ## Example data
-![hml informs fhir](https://cloud.githubusercontent.com/assets/8570385/20030230/f146a87e-a360-11e6-8f00-3ee0e00a992e.png)
+![HML informing FHIR](https://cloud.githubusercontent.com/assets/8570385/20030363/d51e16d4-a363-11e6-93e9-50f9eae59d7d.png)
 
 - This is a set of xml files and snippets of python3 code to POST resource instances to a FHIR server.
   - [00_Patient](https://github.com/nmdp-bioinformatics/dash/tree/master/fhir/fhir_hla_examples/00_Patient)<br />
@@ -59,16 +59,16 @@ There's a lot of information around FHIR, and if you aren't already familiar wit
     from the Patient described above.
 
   - [02_SimpleTransactionBundle](https://github.com/nmdp-bioinformatics/dash/tree/master/fhir/fhir_hla_examples/02_SimpleTransactionBundle) <br />
-    ![simple transaction](https://cloud.githubusercontent.com/assets/8570385/20030238/f8e11024-a360-11e6-95f8-c9b08cce2c17.png)<br />
+    ![simple transaction](https://cloud.githubusercontent.com/assets/8570385/20030353/b38dc140-a363-11e6-8876-fdf84fe10598.png)    <p />
     A single transaction bundle that creates a Patient, a Specimen from that
     patient, a Sequence from that Specimen, and an Observation about a single
     HLA-A allele. 
 Here are example resources that were created with this Transaction:
 
-    - [http://fhirtest.b12x.org/baseDstu3/Patient/53/_history/1](http://fhirtest.b12x.org/baseDstu3/Patient/53/_history/1)
-    - [http://fhirtest.b12x.org/baseDstu3/Specimen/54/_history/1](http://fhirtest.b12x.org/baseDstu3/Specimen/54/_history/1)
-    - [http://fhirtest.b12x.org/baseDstu3/Sequence/55/_history/1](http://fhirtest.b12x.org/baseDstu3/Sequence/54/_history/1)
-    - [http://fhirtest.b12x.org/baseDstu3/Observation/56/_history/1](http://fhirtest.b12x.org/baseDstu3/Specimen/56/_history/1)
+      - [http://fhirtest.b12x.org/baseDstu3/Patient/53/_history/1](http://fhirtest.b12x.org/baseDstu3/Patient/53/_history/1)
+      - [http://fhirtest.b12x.org/baseDstu3/Specimen/54/_history/1](http://fhirtest.b12x.org/baseDstu3/Specimen/54/_history/1)
+      - [http://fhirtest.b12x.org/baseDstu3/Sequence/55/_history/1](http://fhirtest.b12x.org/baseDstu3/Sequence/54/_history/1)
+      - [http://fhirtest.b12x.org/baseDstu3/Observation/56/_history/1](http://fhirtest.b12x.org/baseDstu3/Specimen/56/_history/1)
 
   - todo: _A buccal smear collected on a swab (**Specimen**) is collected from a potential donor (**Patient**) and is sent to a HLA typing lab (**Organization**) and requests that HLA typing for HLA-A, HLA-B, and HLA-DBR1 (**DiagnosticRequest**). The lab does DNA sequencing for each locus (**Sequence**) and assigns allele names (**Observation**) and generates genotypes for each locus (**Observation**). These are aggregated into a single report (**DiagnosticReport**) and sent back to the requestor._
 
