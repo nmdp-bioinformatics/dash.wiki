@@ -67,8 +67,8 @@ Here are example resources that were created with this Transaction:
 
       - [http://fhirtest.b12x.org/baseDstu3/Patient/53/_history/1](http://fhirtest.b12x.org/baseDstu3/Patient/53/_history/1)
       - [http://fhirtest.b12x.org/baseDstu3/Specimen/54/_history/1](http://fhirtest.b12x.org/baseDstu3/Specimen/54/_history/1)
-      - [http://fhirtest.b12x.org/baseDstu3/Sequence/55/_history/1](http://fhirtest.b12x.org/baseDstu3/Sequence/54/_history/1)
-      - [http://fhirtest.b12x.org/baseDstu3/Observation/56/_history/1](http://fhirtest.b12x.org/baseDstu3/Specimen/56/_history/1)
+      - [http://fhirtest.b12x.org/baseDstu3/Sequence/55/_history/1](http://fhirtest.b12x.org/baseDstu3/Sequence/55/_history/1)
+      - [http://fhirtest.b12x.org/baseDstu3/Observation/56/_history/1](http://fhirtest.b12x.org/baseDstu3/Observation/56/_history/1)
 
   - todo: _A buccal smear collected on a swab (**Specimen**) is collected from a potential donor (**Patient**) and is sent to a HLA typing lab (**Organization**) and requests that HLA typing for HLA-A, HLA-B, and HLA-DBR1 (**DiagnosticRequest**). The lab does DNA sequencing for each locus (**Sequence**) and assigns allele names (**Observation**) and generates genotypes for each locus (**Observation**). These are aggregated into a single report (**DiagnosticReport**) and sent back to the requestor._
  
