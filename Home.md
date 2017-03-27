@@ -34,7 +34,7 @@ Improve documentation; make sure that the documentation is sufficient to inform 
 6. HL7 FHIR
 Develop use cases:
 • Vendor perspective (create partially filled FHIR template)
-*identify what vendor software can pre-fill
+* identify what vendor software can pre-fill
 * e.g. sequence info, allele-assignments, sample identification, methodology
 • Lab perspective
 * fill in the rest of the data not available to vendor software
