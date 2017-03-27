@@ -49,13 +49,17 @@ o POST to FHIR server
 Create client that will search, GET and link resources from FHIR server. Create a client that will access HLA terminology server.
 
 7. Integrate Chipper algorithm for predicting proteasome cleavage sites
-• Add to peptide prediction pipeline(s) https://github.com/massie/chipper
+* Add to peptide prediction pipeline(s) https://github.com/massie/chipper
 
 ## Educational Session
 Since the HL7-FHIR topic involves a good deal of background we are proposing an educational session in a small breakout room (holds 7) with presentations by Bob Milius and Andrew Brown
-• Intro to FHIR (Bob)
-• ClinFHIR (general client to build FHIR resources and profiles) (Bob)
-• Client to build FHIR resources from HML (Andrew)
+* Intro to FHIR (Bob)
+* ClinFHIR (general client to build FHIR resources and profiles) (Bob)
+* Client to build FHIR resources from HML (Andrew)
+
+
+***
+***
 ***
 
 <img src="https://cloud.githubusercontent.com/assets/8570385/19779491/f8e4c816-9c46-11e6-9e16-a5eea6da15a6.png" alt="DaSH EU 2016" />
