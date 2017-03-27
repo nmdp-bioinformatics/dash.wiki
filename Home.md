@@ -1,6 +1,6 @@
 <!-- ![Data Standards Hackathon - DaSH]
  -->
-
+<img src="https://cloud.githubusercontent.com/assets/8644904/24367035/c3233d14-12e0-11e7-8251-6fcf81a64e56.png" alt="DaSH 5 CHORI 2017" />
 <img src="https://cloud.githubusercontent.com/assets/8570385/19779491/f8e4c816-9c46-11e6-9e16-a5eea6da15a6.png" alt="DaSH EU 2016" />
 
 #History:
