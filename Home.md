@@ -34,18 +34,18 @@ Improve documentation; make sure that the documentation is sufficient to inform 
 6. HL7 FHIR
 Develop use cases:
 • Vendor perspective (create partially filled FHIR template)
-o identify what vendor software can pre-fill
-o e.g. sequence info, allele-assignments, sample identification, methodology
+*identify what vendor software can pre-fill
+* e.g. sequence info, allele-assignments, sample identification, methodology
 • Lab perspective
-o fill in the rest of the data not available to vendor software
+* fill in the rest of the data not available to vendor software
 • Transplant Center perspective
-o patient demographics, from EMR
+* patient demographics, from EMR
 • Registry perspective
-o receive, process and verify bundle Identify required resources for use case
+* receive, process and verify bundle Identify required resources for use case
 Map data to resources
 • From HML
-o build bundle
-o POST to FHIR server
+* build bundle
+* POST to FHIR server
 Create client that will search, GET and link resources from FHIR server. Create a client that will access HLA terminology server.
 
 7. Integrate Chipper algorithm for predicting proteasome cleavage sites
