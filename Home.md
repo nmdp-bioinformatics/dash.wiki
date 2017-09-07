@@ -15,6 +15,7 @@ All attendees need to be registered for the IHIWS, but no further registration i
 Further details:  Please contact Martin Maiers, mmaiers@nmdp.org
 ## Links
 http://gfe.b12x.org
+
 http://gl.b12x.org
 
 
