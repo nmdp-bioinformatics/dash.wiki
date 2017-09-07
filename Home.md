@@ -18,6 +18,7 @@ http://gfe.b12x.org
 
 http://gl.nmdp.org
 
+http://fhirtest.b12x.org
 
 ## History:
 Six Data Standards Hackathons (DaSH events) have been held since Fall 2014. These events are designed for groups of interested people to come together and produce open source software (hack) or decisions that will facilitate the analysis and interchange of HLA and KIR data. 
