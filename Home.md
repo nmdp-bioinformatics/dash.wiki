@@ -13,6 +13,9 @@ You are invited to participate in a data standards hackathon which will take pla
 
 All attendees need to be registered for the IHIWS, but no further registration is required. 
 Further details:  Please contact Martin Maiers, mmaiers@nmdp.org
+## Links
+http://gfe.b12x.org
+http://gl.b12x.org
 
 
 ## History:
