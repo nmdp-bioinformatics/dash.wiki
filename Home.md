@@ -18,7 +18,7 @@ Further details:  Please contact Martin Maiers, mmaiers@nmdp.org
 ## History:
 Six Data Standards Hackathons (DaSH events) have been held since Fall 2014. These events are designed for groups of interested people to come together and produce open source software (hack) or decisions that will facilitate the analysis and interchange of HLA and KIR data. 
 
-#Previous output:
+# Previous output:
 1.	Minimum information for reporting next generation sequence genotyping (MIRING): Guidelines for reporting HLA and KIR genotyping via next generation sequencing 
 Human Immmunology, doi:10.1016/j.humimm.2015.09.011 
 2.	Histoimmunogenetics Markup Language 1.0: Reporting Next Generation Sequencing-based HLA and KIR Genotyping, 
