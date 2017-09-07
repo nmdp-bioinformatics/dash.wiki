@@ -1,7 +1,7 @@
 <!-- ![Data Standards Hackathon - DaSH]
  -->
+![](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/dashihiws.png)
 
-<img src alt="DaSH IHIWS">
 
 # DaSH IHIWS
 You are invited to participate in a data standards hackathon which will take place during the 17th workshop in the “Fred Farr Forum” room.  Thursday, Friday and Saturday Sept 7th-9th 9am-9pm
