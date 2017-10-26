@@ -1,7 +1,7 @@
 <!-- ![Data Standards Hackathon - DaSH]
  -->
 # DaSH7 Utrecht
-o focus activity at this event we have produced a list of topics, and will form teams around some of them, depending on what people want to work on. Each team should produce code collaboratively and have a functional demo at the end of the event.
+To focus activity at this event we have produced a list of topics, and will form teams around some of them, depending on what people want to work on. Each team should produce code collaboratively and have a functional demo at the end of the event.
 1. Modeling peptide processing and presentation pathways (NetChop/Chipper, NetMHC), NeoAntigen Prediction, Whole Genome Sequence Analysis
 2. HL7-FHIR (HML==> FHIR bundles), FHIR Clinical Genomics, Sync for Genes
 3. IHIWS follow up (GFE, ACT, KIR, Whole Gene HLA and KIR Analysis)
