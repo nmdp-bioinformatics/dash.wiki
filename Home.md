@@ -1,6 +1,6 @@
 <!-- ![Data Standards Hackathon - DaSH]
  -->
-![](dash/dash7.png)
+![](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/dash7.png)
 # DaSH7 Utrecht
 To focus activity at this event we have produced a list of topics, and will form teams around some of them, depending on what people want to work on. Each team should produce code collaboratively and have a functional demo at the end of the event.
 1. Modeling peptide processing and presentation pathways (NetChop/Chipper, NetMHC), NeoAntigen Prediction, Whole Genome Sequence Analysis
