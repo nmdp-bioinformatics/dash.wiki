@@ -9,7 +9,7 @@ To focus activity at this event we have produced a list of topics, and will form
 4. Analysis of Primate MHC data using 17th IHIWS Informatics tools
 5. Haplotype Frequency Curation
 
-Progress Report:  [DaSH 2017 Progress Report](https://github.com/nmdp-bioinformatics/dash/wiki/Updates---DaSH-2017)
+Progress Report:  [DaSH 2017 Progress Report](https://github.com/nmdp-bioinformatics/dash/wiki/DaSH-2017-Progress-Report)
 
 As usual, there will be an informal meal the evening before the meeting. We will eat at De Zwarte Vosch (http://www.dezwartevosch.nl/) on Sunday 12th November.
 The meeting will take place at ‘In de Ruimte’ (http://www.inderuimte.org/), on Oudegracht 230, Utrecht. As usual, it will be two days of working, Monday 13th and Tuesday 14th, with lunch and dinner provided. The meeting closes at 4pm on Tuesday, with a dinner for those people staying on.
