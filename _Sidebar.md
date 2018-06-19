@@ -9,7 +9,7 @@
 * [[DASH4]] (Vienna)
 * [[DASH3]] (Minneapolis) 2016
 * [[DASH2]] (La Jolla) 2015
-* [[Bethesda Agenda]] (Sept 2014) DaSH 1
+* [[DASH1]] (Bethesda) 2014
 * [[Preparing for the Hackathon]]
 * [[Tool access]]
   * [[AWS Account Creation and Setup]]
