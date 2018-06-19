@@ -124,7 +124,7 @@ o	the sequence submitter and their “de-novo” identifiers for sequences they 
 ***
 
 
-![DASH5](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/dash5.png)
+![DASH5](https://cloud.githubusercontent.com/assets/8644904/24367035/c3233d14-12e0-11e7-8251-6fcf81a64e56.png)
 ## DaSH5: Berkeley, CHORI
 In order to focus the activity at this event we have developed a list of “scrum-team” topics with tangible goals. We will form teams around some of these topics. The team should plan to produce code collaboratively and have a functional demo at the end of the event.
 
