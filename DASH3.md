@@ -1,3 +1,29 @@
+
+![Dash 2016](https://cloud.githubusercontent.com/assets/2005536/12358725/4c5bb810-bb74-11e5-9306-ee17994d6c2c.png)
+
+### Goal for 2016
+Using consensus data as specified in MIRING and implemented in HML 1.0, focusing on investigating and developing the best ways of enumerating, analyzing, matching and extracting features.
+
+### What
+Implementers will spend two days working on the above goal. 
+As the name 'hackathon' implies, the meeting is geared to 'implementers,' and less so to 'talkers' and 'directors.'  
+
+### When
+Starting with an informal evening get together on Thursday 11th, work will start at 8:00 am on Friday 12th. We will finish about 4:00pm on Saturday 13th February 2016. 
+
+### Where
+The W hotel, at the Foshay, Minneapolis, MN
+
+### Background Information
+[Notes on MIRING, HML  and GFE](https://github.com/nmdp-bioinformatics/dash/files/126860/DaSH.2016.reference.material.pdf )
+
+[Gene Feature Enumeration for HLA polymorphism paper by SJ Mack](https://github.com/nmdp-bioinformatics/dash/files/126859/GFE.approach.to.HLA.polymorphism.SJM.pdf)
+
+_Contact Michael Wright at mwright@nmdp.org for more information_
+
+
+
+***
 ## Agenda 
 ***
 
