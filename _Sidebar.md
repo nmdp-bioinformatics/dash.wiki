@@ -2,7 +2,7 @@
 
 * [[Home]]
 * [[FHIR DASH]] (Minneapolis)
-* DASH IHIWS (Stanford)
+* [[DASH IHIWS]] (Stanford)
 * [[DASH7]] (Utrecht)
 * [[DASH6]] (Vienna)
 * [[DASH5]] (Berkeley)
