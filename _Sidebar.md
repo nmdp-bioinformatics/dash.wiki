@@ -1,7 +1,7 @@
 ## DaSH
 
 * [[Home]]
-* [[FHIR DASH]] (Minneapolis)
+* [[DASH FHIR]] (Minneapolis)
 * [[DASH7]] (Utrecht)
 * [[DASH IHIWS]] (Stanford)
 * [[DASH6]] (Heidelberg)
