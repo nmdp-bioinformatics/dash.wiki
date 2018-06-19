@@ -1,7 +1,7 @@
 ## DaSH
 
 * [[Home]]
-* [[FHIR DaSH Agenda]] (Minneapolis)
+* [[FHIR DaSH]] (Minneapolis)
 * [[2017 Agenda]] (Berkeley)
 * [[2016 Agenda]] (Minneapolis)
 * [[2015 Agenda]] (La Jolla)
