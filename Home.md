@@ -1,6 +1,6 @@
 <!-- ![HL7-FHIR Data Standards Hackathon - DaSH]
  -->
-![](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/fhirdash.png)
+![FHIR DASH](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/fhirdash.png)
 
 ## FHIR Symposium Wednesday 25th July 2018
 We are holding a 1-day educational symposium with topics like:
@@ -31,7 +31,7 @@ Please contact Martin Maiers for more information: mmaiers@nmdp.org
 
 <!-- ![Data Standards Hackathon - DaSH]
  -->
-![](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/dash7.png)
+![DASH7](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/dash7.png)
 # DaSH7 Utrecht
 To focus activity at this event we have produced a list of topics, and will form teams around some of them, depending on what people want to work on. Each team should produce code collaboratively and have a functional demo at the end of the event.
 1. Modeling peptide processing and presentation pathways (NetChop/Chipper, NetMHC), NeoAntigen Prediction, Whole Genome Sequence Analysis
@@ -50,7 +50,7 @@ Please contact Michael Wright for more information: mwright@nmdp.org
 ***
 
 
-![](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/dashihiws.png)
+![DASH IHIWS](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/dashihiws.png)
 
 
 # DaSH IHIWS
