@@ -8,7 +8,7 @@
 * [[DASH5]] (Berkeley)
 * [[DASH4]] (Vienna)
 * [[DASH3]] (Minneapolis) 2016
-* [[2015 Agenda]] (La Jolla) DaSH 2
+* [[DASH2]] (La Jolla) 2015
 * [[Bethesda Agenda]] (Sept 2014) DaSH 1
 * [[Preparing for the Hackathon]]
 * [[Tool access]]
