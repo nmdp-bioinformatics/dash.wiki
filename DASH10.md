@@ -1,6 +1,6 @@
 <!-- ![Data Standards Hackathon - DaSH]
  -->
-![DASH9](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/dash10 logo.png)
+![DASH10](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/dash10.png)
 # DaSH10 Glasgow
 
 A two-day hackathon will be held in Glasgow, Scotland, the Friday and Saturday just before EFI 2020. The meeting will run all day on Friday 24th and Saturday 25th of April, 2020. This will allow people to attend the opening ceremony of the 34th European Immunogenetics and Histocompatibility Conference annual meeting at 5:30pm, or any other meetings planned on Sunday.
