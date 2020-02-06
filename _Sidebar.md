@@ -1,6 +1,7 @@
 ## DaSH
 
 * [[Home]]
+* [[DASH Validation]] (Minneapolis)
 * [[DASH10]] (Glasgow)
 * [[DASH9]] (Denver)
 * [[DASH8]] (Baltimore)
