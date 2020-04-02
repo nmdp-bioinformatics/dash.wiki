@@ -1,8 +1,8 @@
 ## DaSH
 
 * [[Home]]
-* [[DASH Validation]] (Minneapolis)
 * [[DASH10]] (Virtual)
+* [[DASH Validation]] (Minneapolis)
 * [[DASH9]] (Denver)
 * [[DASH8]] (Baltimore)
 * [[DASH FHIR]] (Minneapolis)
