@@ -2,7 +2,7 @@
 
 * [[Home]]
 * [[DASH Validation]] (Minneapolis)
-* [[DASH10]] (Glasgow)
+* [[DASH10]] (Virtual)
 * [[DASH9]] (Denver)
 * [[DASH8]] (Baltimore)
 * [[DASH FHIR]] (Minneapolis)
