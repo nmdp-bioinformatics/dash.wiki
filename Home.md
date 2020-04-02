@@ -3,8 +3,9 @@
 <!-- ![Data Standards Hackathon - DaSH]
  -->
 ![DASH10](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/vh.png)
-(https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/vhdate.png)
-# DaSH10 VIRTUAL
+![VIRTUAL](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/vhdate.png)
+
+# DaSH10 VIRTUAL - Data Standards for HLA 
 
 A two-day hackathon will be held in cyberspace. The event will start at 0700 US Pacific Time Thursday 24th and go for 48 hours ending at 0700 US Pacific time on Saturday 25th of April, 2020. This will allow people to attend from various parts of the globe and join as they are able.
 
