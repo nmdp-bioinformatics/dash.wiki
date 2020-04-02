@@ -2,8 +2,7 @@
  -->
 <!-- ![Data Standards Hackathon - DaSH]
  -->
-![DASH10](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/vh.png)
-![VIRTUAL](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/vhdate.png)
+![DASH10](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/vh2.png)
 
 # DaSH10 VIRTUAL - Data Standards for HLA 
 
@@ -14,7 +13,7 @@ People will hack on data standards to transfer HLA and KIR data, and create code
 This hackathon will focus on three topics:
 * The development of a database of HLA and COVID-19 data to support global efforts in this area [HLACOVID19.org](http://hlacovid19.org)
 * The development of database tools for the [18th IHIW] (http://www.ihiw18.org)
-* The development of tools for validating and process HLA genotyping results in [HML 1.0.1] (http://schemas.nmdp.org) format
+* The development of tools for validating and processing HLA genotyping results in [HML 1.0.1] (http://schemas.nmdp.org) format
 
 There have been nine previous DaSH events across America and Europe.
 
