@@ -19,3 +19,6 @@ There have been nine previous DaSH events across America and Europe.
 
 Further details:
 Please contact Michael Wright, mwright@nmdp.org or Martin Maiers mmaiers@nmdp.org.
+
+## looking for the DaSH10 Wiki?
+Thats here: [https://github.com/nmdp-bioinformatics/DASH10/wiki](https://github.com/nmdp-bioinformatics/DASH10/wiki)
