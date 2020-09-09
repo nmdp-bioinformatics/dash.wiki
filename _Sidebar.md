@@ -1,6 +1,7 @@
 ## DaSH
 
 * [[Home]]
+* [[DASSH3]] (Virtual)
 * [[DASH10]] (Virtual)
 * [[DASH Validation]] (Minneapolis)
 * [[DASH9]] (Denver)
