@@ -4,7 +4,7 @@
 ![DASH11](https://github.com/nmdp-bioinformatics/dash/blob/master/DaSH11%20banner.png)
 
 
-# DaSH11 VIRTUAL - Data Standards Symposium and Hackathon for HLA 
+# DaSH11 VIRTUAL - Data Standards Hackathon for HLA 
 
 ## Data Standards Hackathon: April 1-2, 2021
 
