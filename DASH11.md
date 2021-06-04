@@ -14,4 +14,4 @@ These hackathons will focus on three topics:
 
 Fuller descriptions and more specific goals will follow. Both events will be free to attend.
 For further details: Please contact Martin Maiers mmaiers@nmdp.org.
-If you plan to participate please email Michael Wright.
+If you plan to participate please email Michael Wright mwright@nmdp.org.
