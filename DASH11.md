@@ -1,7 +1,7 @@
 
 <!-- ![Data Standards Hackathon - DaSH11]
  -->
-![DaSH11](https://github.com/nmdp-bioinformatics/dash/blob/master/DASH11 banner.png)
+![DaSH11](https://github.com/nmdp-bioinformatics/dash/blob/master/DaSH11%20banner.png)
 
 
 # Virtual Hackathon
