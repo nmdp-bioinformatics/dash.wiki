@@ -1,29 +1,21 @@
 
 <!-- ![Data Standards Hackathon - DaSH]
  -->
-![DASH11](https://github.com/nmdp-bioinformatics/dash/blob/master/DaSH11%20banner.png)
+![DaSSH4](https://github.com/nmdp-bioinformatics/dash/blob/master/banner%20dassh4.png)
 
 
-# DaSH11 VIRTUAL - Data Standards Hackathon for HLA 
 
-## Data Standards Hackathon: April 1-2, 2021
+# Virtual Data Standards Symposium & Hackathon 2021
 
-We are also holding a hackathon that will be focused on analysis of **genomic HLA and KIR** sequences.
-* The hackathon will take place online, using GitHub, teleconferencing and slack.
-* These are all-day events running from 9am to 5pm US Central Time
+## 5 & 6 August 2021
 
-
-## Registration and agenda
-
-### Agenda:
-The focus of this hackathon will be analysis of genomic HLA and KIR sequences. We have recently redesigned the Gene Feature Enumeration DataBase (GFEDB) to store annotations for any allele.  The graph representation allows this variation to be queried in a way that is fast and flexible.  Note: data from typing platforms that generate ambiguous consensus blocks, for example exon targeted short read sequencing, may not be suitable for this hackathon.
-
-Three main activities (something for everyone):
-* development of annotation tools (service-feature, act-service, gfe-db, seq-ann, py-gfe, py-ard, imgt_biosqldb, act-client, gfe-service)
-* development of query and analysis tools 
-* data loading 
-    * bring-your-own data
-    * submit data from public sources (genbank, SRA, IHIW, 1000 genomes, genome-in-a-bottle, etc.)
+Following three previous DaSSHes, both in-person and virtual, we announce the date for another virtual symposium and hackathon. The general overview of topics and demonstrations is centered around the CIBMTR Data Transformation Initiative and the HL7 FHIR standard, and includes
+* Pathways to submit data to CIBMTR:
+> - Direct FHIR API
+> - CIBMTR Reporting App in Epic AppOrchard o HML Gateway
+* Translators for HLA reporting: o HML2FHIR
+> - TARR2FHIR
+> - User experiences
 
 Not a programmer? Help review results, review/update documentation, give feedback.
 
