@@ -1,5 +1,5 @@
 # DASH12
-
+![DaSH12](https://github.com/nmdp-bioinformatics/dash/blob/master/DaSH12%20banner.png)
 ## Save the date: Sept 2-3, 2021
 
 
