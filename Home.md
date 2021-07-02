@@ -18,3 +18,6 @@ If you plan to attend, please contact Michael Wright, mwright@nmdp.org for more 
 ![day1](https://github.com/nmdp-bioinformatics/dash/blob/master/day1.png)
 ![day2.1](https://github.com/nmdp-bioinformatics/dash/blob/master/day2.1.png)
 ![day2.2](https://github.com/nmdp-bioinformatics/dash/blob/master/day2.2.png)
+
+# Previous talks
+If you want to see talks from previous DaSSHes please go [here](https://bethematch.org/dassh/).
