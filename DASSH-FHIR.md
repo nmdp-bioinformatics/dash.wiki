@@ -1,6 +1,6 @@
 <!-- ![HL7-FHIR Data Standards Hackathon - DaSH]
  -->
-![FHIR DASH](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/fhirdash.png)
+![FHIR DASSH](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/fhirdash.png)
 
 ## FHIR Symposium Wednesday 25th July 2018
 We are holding a 1-day educational symposium with topics like:
