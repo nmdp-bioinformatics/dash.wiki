@@ -9,7 +9,7 @@
 * [[DASH Validation]] (Minneapolis)
 * [[DASH9]] (Denver)
 * [[DASH8]] (Baltimore)
-* [[DASH FHIR]] (Minneapolis)
+* [[DASSH FHIR]] (Minneapolis)
 * [[DASH7]] (Utrecht)
 * [[DASH IHIWS]] (Stanford)
 * [[DASH6]] (Heidelberg)
