@@ -7,6 +7,7 @@
 * [[DASSH3]] (Virtual)
 * [[DASH10]] (Virtual)
 * [[DASH Validation]] (Minneapolis)
+* [[DaSSH 2]] (Minneapolis)
 * [[DASH9]] (Denver)
 * [[DASH8]] (Baltimore)
 * [[DASSH FHIR]] (Minneapolis)
