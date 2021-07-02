@@ -16,3 +16,6 @@ The goal was to vet the Clinical Genomics implementation guide, specifically for
 Both events will take place in the NMDP offices in Minneapolis.
 
 Please contact Martin Maiers for more information: mmaiers@nmdp.org
+
+## Report
+We held a meeting concerning FHIR HL7 and had 44 people attend, 26 from NMDP/CIBMTR and 18 from external organizations. Of these about 30 people stayed on to attend the two-day hackathon. Most people thought the Symposium was good or very good across a range of measures. Everyone thought the right people were at the Symposium, and that the individual talks were of the right length, three people wanted a longer Symposium. The suggestions to improve the Symposium include getting more vendors and developers to attend. Everyone wanted another Symposium. LabCorp sponsored one of the meals.
