@@ -1,11 +1,11 @@
 <img src="https://cloud.githubusercontent.com/assets/8570385/19779491/f8e4c816-9c46-11e6-9e16-a5eea6da15a6.png" alt="DaSH EU 2016" />
 
-#History:
+# History:
 Three DaSH events have been held, in Bethesda, La Jolla and Minneapolis.<br />
 Gottfried Fischer is hosting the fourth event in Austria.
 
-#What:
-##3 primary focus areas
+# What:
+## 3 primary focus areas
 
 1. **Feature Service Ecosystem**: building up the tools for getting data in/out of this service in preparation for the 17th IHIW
 <img src="https://cloud.githubusercontent.com/assets/8570385/19779508/07e3a882-9c47-11e6-9e7c-b90f0050a2fd.png" align="right" \> 
@@ -28,7 +28,7 @@ For some introductory information, see the Proposed Standard for Trial Use 3 (ST
 
 3. **Global Haplotype Analysis**. Curation/Creation/Population services. Quality metrics. Global HF analysis. AFND/Publication. Licensing and data access.
 
-##Other topics:
+## Other topics:
 - **HML adoption**
   - Dissemination of the tools to the typing community.
   - A publically available pipeline for the analysis of NGS data, which can be used as reference for the validation of new alleles or other typing software.
