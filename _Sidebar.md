@@ -1,21 +1,21 @@
 ## DaSH
 
 * [[Home]]
-* [[DASH12]] (Virtual)
-* [[DASSH4]] (Virtual)
-* [[DASH11]] (Virtual)
-* [[DASSH3]] (Virtual)
-* [[DASH10]] (Virtual)
-* [[DASH Validation]] (Minneapolis)
-* [[DaSSH 2]] (Minneapolis)
-* [[DASH9]] (Denver)
-* [[DASH8]] (Baltimore)
-* [[DASSH FHIR]] (Minneapolis)
-* [[DASH7]] (Utrecht)
-* [[DASH IHIWS]] (Stanford)
-* [[DASH6]] (Heidelberg)
-* [[DASH5]] (Berkeley)
-* [[DASH4]] (Vienna)
+* [[DASH12]] (Virtual) 2021
+* [[DASSH4]] (Virtual) 2021
+* [[DASH11]] (Virtual) 2021
+* [[DASSH3]] (Virtual) 2020
+* [[DASH10]] (Virtual) 2020
+* [[DASH Validation]] (Minneapolis) 2020
+* [[DaSSH 2]] (Minneapolis) 2019
+* [[DASH9]] (Denver) 2019
+* [[DASH8]] (Baltimore) 2018
+* [[DASSH FHIR]] (Minneapolis) 2018
+* [[DASH7]] (Utrecht) 2017
+* [[DASH IHIWS]] (Stanford) 2017
+* [[DASH6]] (Heidelberg) 2017
+* [[DASH5]] (Berkeley) 2017
+* [[DASH4]] (Vienna) 2016
 * [[DASH3]] (Minneapolis) 2016
 * [[DASH2]] (La Jolla) 2015
 * [[DASH1]] (Bethesda) 2014
