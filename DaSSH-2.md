@@ -15,7 +15,7 @@ Registration is free.
 Please contact Michael Wright, mwright@nmdp.org for more details.
 
 # Agenda
-![day1](https://github.com/nmdp-bioinformatics/dash/blob/master/symposiumagenda.png)
+![day1](https://github.com/nmdp-bioinformatics/dash/blob/master/symposiumagenda.jpg)
 
 
 # Accessing talks
