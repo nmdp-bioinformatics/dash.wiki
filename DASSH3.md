@@ -21,8 +21,7 @@ for guided discussions, as well as the opportunity for collaborative coding.
 
 [DASSH3 Agenda](https://github.com/nmdp-bioinformatics/dash/blob/master/Symposium%20%26%20Hackathon%20Registration%20details.pdf)
 
-Further details:
-Please contact Michael Wright, mwright@nmdp.org or Martin Maiers mmaiers@nmdp.org.
+For videos and slides from the presentations please go to [this web page](https://bethematch.org/dassh/)
 
 # Report
 We held a two-day online symposium and had 52 people attend (from 59 registrants), 24 from external organizations. Concomitantly we held a three-day online hackathon, which had 25 attendees (from 33 registrants), 12 of them external. 
