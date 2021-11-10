@@ -1,10 +1,10 @@
 
 <!-- ![Data Standards Hackathon - DaSH]
  -->
-![DaSSH4](https://github.com/nmdp-bioinformatics/dash/blob/master/banner%20dassh4.png)
+![DaSSH4](https://github.com/nmdp-bioinformatics/dash/blob/master/DaSH12savethedate.png)
 
 
-# Virtual Data Standards Symposium & Hackathon 2021
+# Virtual Data Standards Symposium & Hackathon 2022
 
 ## 5 & 6 August 2021
 
