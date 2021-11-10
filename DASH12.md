@@ -1,7 +1,23 @@
-# DASH12
-![DaSH12](https://github.com/nmdp-bioinformatics/dash/blob/master/DaSH12%20banner.png)
-## Save the date: Sept 2-3, 2021
 
+<!-- ![Data Standards Hackathon - DaSH]
+ -->
+![DaSSH12](https://github.com/nmdp-bioinformatics/dash/blob/master/dash12savethedate.png)
+
+
+# Virtual Data Standards Symposium & Hackathon 2022
+
+## 17 & 18 February 2022
+
+Following several previous in person DaSHes, including two virtual DaSHes, we announce the date for the next virtual hackathon.
+
+# What:
+The primary purpose of this hackathon is to get ready for the 18th International HLA & Immunogenetics Workshop. However, people are free to hack on any data standards to help transfer HLA and KIR data, and to create code to transfer, transform, annotate and report this data.
+
+# When: 
+The meeting runs from 8:00 am to 5:00 pm central US time on both Thursday 17th, and Friday 18th February 2022, about 3 months before the workshop. 
+
+#Where: 
+Online, wherever you have a computer and access to the internet. We will be using Gathertown to run the meeting.
+Fuller descriptions and more specific goals will follow, this event is free to attend.
 
 For further details: Please contact Martin Maiers mmaiers@nmdp.org.
-If you plan to participate please email Michael Wright mwright@nmdp.og
