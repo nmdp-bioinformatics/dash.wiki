@@ -4,7 +4,7 @@
 ![DaSSH12](https://github.com/nmdp-bioinformatics/dash/blob/master/dash12savethedate.png)
 
 
-# Virtual Data Standards Symposium & Hackathon 2022
+# Virtual Data Standards Hackathon 2022
 
 ## 17 & 18 February 2022
 
