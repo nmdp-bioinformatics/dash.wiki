@@ -1,7 +1,7 @@
 ## DaSH
 
 * [[Home]]
-* [[DASH12]] (Virtual) 2021
+* [[DASH12]] (Virtual) 2022
 * [[DASSH4]] (Virtual) 2021
 * [[DASH11]] (Virtual) 2021
 * [[DASSH3]] (Virtual) 2020
