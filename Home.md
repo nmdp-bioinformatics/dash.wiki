@@ -1,6 +1,17 @@
 
+
 <!-- ![Data Standards Hackathon - DaSH]
  -->
+
+![DASH VRS](https://github.com/nmdp-bioinformatics/dash/blob/master/vrs.png)
+
+A data standards hackathon to implement a VRS representation of HLA for incorporation into clingen.  
+
+[[DASH VRS]] (Virtual) 2022
+
+
+***
+
 ![DaSSH12](https://github.com/nmdp-bioinformatics/dash/blob/master/dash12savethedate.png)
 
 
