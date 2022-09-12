@@ -7,7 +7,9 @@
 
 A data standards hackathon to implement a VRS representation of HLA for incorporation into clingen.  
 
-[[DASH VRS]] (Virtual) 2022
+[[DASH VRS]] (Virtual) 2022 
+
+Sept 12, 2022 1100-1400 US Central
 
 
 ***
