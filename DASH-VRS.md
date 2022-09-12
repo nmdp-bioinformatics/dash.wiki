@@ -1,4 +1,6 @@
 
+![DASH VRS](https://github.com/nmdp-bioinformatics/dash/blob/master/vrs.png)
+
 VRS provides a lot of what earlier standards (HGVS, VCF) do not.  Chief among these is the ability to make a single (non parsimonious) representation of a genetic variation that is canonical.  Its a graph representation that lends itself to computation (better that previous standards).  The result of the hackathon was a demonstration that I would like to expand on and write up.  They have something similar to feature-service that we wouldn’t have to maintain ourselves, etc.
 
 ## Background
