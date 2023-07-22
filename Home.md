@@ -5,7 +5,7 @@
 
 # DaSH 13
 ![DaSH13 sm banner](https://github.com/nmdp-bioinformatics/dash/assets/8670055/4d844d8c-e6ec-4887-972f-1e6196f186f8)
-The main topic of work will be improving the [Gene Feature Enumeration](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4674356/) Service, and its general applicability. GFE is an anchor/foundation for building bridges to other clinical variation standards. The [Global Alliance for Genomics Health](https://www.ga4gh.org/) has started an Immunogenomics working group, which is focusing on GFE for linking HLA variation to other loci. The focus is using [VRS](https://vrs.ga4gh.org/en/stable/) as a universal language for genomics/clinical genomics. We also hope to look at the PanGenome and KIR in these contexts.
+The main topic of work will be improving the [Gene Feature Enumeration](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4674356/) Service, and its general applicability. GFE is an anchor/foundation for building bridges to other clinical variation standards. The [Global Alliance for Genomics and Health](https://www.ga4gh.org/) has started an Immunogenomics working group, which is focusing on GFE for linking HLA variation to other loci. The focus is using [VRS](https://vrs.ga4gh.org/en/stable/) as a universal language for genomics/clinical genomics. We also hope to look at the PanGenome and KIR in these contexts.
 
 From 8:00 am on Wednesday 13th, finishing about 12:30pm on Friday 15th September 2023. We are encouraging participation by providing all meals during the hackathon, and two buses from Minneapolis Airport to Rochester on Tuesday 12th September, and for the return journey after the hackathon finishes.
 
