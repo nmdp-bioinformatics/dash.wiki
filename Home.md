@@ -6,20 +6,19 @@
 
 ## What:
 
-The main topic of work will be improving the Immunopeptidomics specifically HLA-peptide-omics. 
+The main topic of work will be developing improvements fo immuno-peptidomics, with a specific focus on HLA peptidomics.
 
 ## When:
 
-From 8:00 am on Tuesday September 17th, finishing about 12:30pm on Thursday 19th September 2024. 
+Staring at 8:00 am on Tuesday September 17th, 2024 and ending at 12:30pm on Thursday September 19th, 2024.
 
 ## Where:
 
-The location will be on the campus Oklahoma State University.
-
+The location will be on the University of Oklahoma Health Sciences Center campus in Oklahoma City, Oklahoma, USA.
 
 ## How:
 
-contact Mike Wright <mwright@nmdp.org> to register
+Contact Mike Wright <mwright@nmdp.org> to register
 
 ***
 
