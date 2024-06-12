@@ -1,4 +1,4 @@
-# DaSH 14
+# Immunopeptidome Hackathon (DaSH 14)
 ![DaSH14 sm banner](https://github.com/nmdp-bioinformatics/dash/assets/8644904/a2bdbc39-85b5-4b27-b6b8-54693d5e663f)
 
 ## What:
