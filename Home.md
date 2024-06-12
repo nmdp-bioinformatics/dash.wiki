@@ -1,12 +1,19 @@
 <!-- ![Data Standards Hackathon - DaSH]
  -->
 
-# DaSH 14
+# DaSH 14 
 ![DaSH14 sm banner](https://github.com/nmdp-bioinformatics/dash/blob/master/DaSH14.png)
 
 ## What:
 
-The main topic of work will be developing improvements fo immuno-peptidomics, with a specific focus on HLA peptidomics.
+This Immunopeptidomics Hackathon will be organized by the NMDP and [Willie Hildebrand](https://basicsciences.ouhsc.edu/mi/Faculty-and-Staff/Primary-Faculty/william-hildebrand) and his group. 
+The main topics of this hackathon are to create standards and code to store and transfer the following. 
+•	Peptide ligands (Immunoepedtidomics)
+o	HLA Class I and II and non-classical HLA-E, F, G
+o	HUPO-HIPP: standards organization [hupo.org](https://hupo.org/)
+•	Non-peptide Ligands (Metabolic Ligands, Lipid Ligands)
+o	CD1 (non-classical)
+o	MR1, Riboflavin (non-classical)
 
 ## When:
 
