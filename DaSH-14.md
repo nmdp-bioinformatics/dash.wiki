@@ -7,11 +7,11 @@ This Immunopeptidomics Hackathon will be organized by the NMDP and [Willie Hilde
 The main topics of this hackathon are to create standards and code to store and transfer the following. 
 
 * Peptide ligands (Immunoepedtidomics)
-** HLA Class I and II and non-classical HLA-E, F, G
-** HUPO-HIPP: standards organization [hupo.org](https://hupo.org/)
+    * HLA Class I and II and non-classical HLA-E, F, G
+    * HUPO-HIPP: standards organization [hupo.org](https://hupo.org/)
 * Non-peptide Ligands (Metabolic Ligands, Lipid Ligands)
-** CD1 (non-classical)
-** MR1, Riboflavin (non-classical)
+    * CD1 (non-classical)
+    * MR1, Riboflavin (non-classical)
 
 ## When:
 
