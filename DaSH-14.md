@@ -3,15 +3,18 @@
 
 ## What:
 
-This Immunopeptidomics Hackathon will be organized by the NMDP and [Willie Hildebrand](https://basicsciences.ouhsc.edu/mi/Faculty-and-Staff/Primary-Faculty/william-hildebrand) and his group. 
+Thirteen DaSH events have been held since September 2014, the most recent in Rochester, MN, in September 2023. This Immunopeptidomics Hackathon will be organized by the NMDP and [Willie Hildebrand](https://basicsciences.ouhsc.edu/mi/Faculty-and-Staff/Primary-Faculty/william-hildebrand) and his group. 
 The main topics of this hackathon are to create standards and code to store and transfer the following. 
 
-* Peptide ligands (Immunoepedtidomics)
-    * HLA Class I and II and non-classical HLA-E, F, G
+* Peptide ligands (Immunopeptidomics)
+    * HLA Class I and II peptide ligands
+    * HLA ligand/epitope predictions
+    * Interpretation of mass spectrometry immunopeptidomics data
     * HUPO-HIPP: standards organization [hupo.org](https://hupo.org/)
 * Non-peptide Ligands (Metabolic Ligands, Lipid Ligands)
     * CD1 (non-classical)
     * MR1, Riboflavin (non-classical)
+    * Solving molecular structures with mass spectrometry data
 
 ## When:
 
