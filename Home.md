@@ -1,37 +1,41 @@
 <!-- ![Data Standards Hackathon - DaSH]
  -->
 
-# DaSH 14 
-![DaSH14 sm banner](https://github.com/nmdp-bioinformatics/dash/blob/master/DaSH14.png)
+# DaSH 15
+![DaSH15 sm banner](https://github.com/nmdp-bioinformatics/dash/blob/master/Dash15.png)
 
 ## What:
 
-Thirteen DaSH events have been held since September 2014, the most recent in Rochester, MN, in September 2023. This Immunopeptidomics Hackathon will be organized by the NMDP and [Willie Hildebrand](https://basicsciences.ouhsc.edu/mi/Faculty-and-Staff/Primary-Faculty/william-hildebrand) and his group. 
-The main topics of this hackathon are to create standards and code to store and transfer the following. 
+Fourteen DaSH events have been held since September 2014, the most recent in Oklahoma City, OK, in September 2024. 
 
-* Peptide ligands (Immunopeptidomics)
-    * HLA Class I and II peptide ligands
-    * HLA ligand/epitope predictions
-    * Interpretation of mass spectrometry immunopeptidomics data
-    * HUPO-HIPP: standards organization [hupo.org](https://hupo.org/)
-* Non-peptide Ligands (Metabolic Ligands, Lipid Ligands)
-    * CD1 (non-classical)
-    * MR1, Riboflavin (non-classical)
-    * Solving molecular structures with mass spectrometry data
+A two day hackathon will be held in Utrecht, Netherlands, from Thursday 10th to Friday 11th October 2024. This is the first DaSH in Europe since 2017. This DaSH is the second in 2024, following the American one in September, and is intended to make it easier for European colleagues to attend. 
+
+This event is being organized by Eric Spierings, Ben Matern and the NMDP team (Martin Maiers and Michael Wright).
+
+This event happens immediately after the Society for Immune Polymorphism’s symposium in [Sassenheim on the Evolution and Characterization of the Immune System](https://www.bprc.nl/en/sipconference), and because some will attend both, transport will be arranged between the two sites.
+
+The main topics of this hackathon are as follows.
+* To further develop an HLA Antibody (HAML) format
+* Try to formalize epitope nomenclature
+* Create a structure to curate and refer to haplotype frequencies.
+
+This focus does not preclude people coming and working on their own topic in a room of like-minded people. Due to the interactive and collaborative nature of this event there will not be an online option.
+
+## How:
+If you wish to attend please send an email to Michael Wright.
+For further details:
+Please contact Michael Wright, or Martin Maiers.
 
 
 ## When:
 
-Staring at 8:00 am on Tuesday September 17th, 2024 and ending at 12:30pm on Thursday September 19th, 2024.
+Staring at 8:00 am on Thursday October 10th, 2024 and ending at 5pm on Friday October 11th, 2024
 
 ## Where:
 
-The location will be on the University of Oklahoma Health Sciences Center campus in Oklahoma City, Oklahoma, USA.
+The location will be the [Aristo meeting center](https://aristo.nl/vergaderlocatie-utrecht-cs/) in central Utrecht.  This is located inside hoog Catherijne shopping center near the main train station.
 
 ## How:
 
 Contact Mike Wright <mwright@nmdp.org> to register
-
-***
-
 
