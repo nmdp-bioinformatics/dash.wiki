@@ -16,6 +16,7 @@ The main topics of this hackathon are to create standards and code to store and 
     * MR1, Riboflavin (non-classical)
     * Solving molecular structures with mass spectrometry data
 
+
 ## When:
 
 Staring at 8:00 am on Tuesday September 17th, 2024 and ending at 12:30pm on Thursday September 19th, 2024.
@@ -27,3 +28,7 @@ The location will be on the University of Oklahoma Health Sciences Center campus
 ## How:
 
 Contact Mike Wright <mwright@nmdp.org> to register
+
+***
+
+
