@@ -1,43 +1,34 @@
 <!-- ![Data Standards Hackathon - DaSH]
  -->
 
-# DaSH 16
-![DaSH16 sm banner](https://github.com/nmdp-bioinformatics/dash/blob/master/DaSH16.png)
+# DaSH 17
+![DaSH17 sm banner](https://github.com/nmdp-bioinformatics/dash/blob/master/DASH17.png)
 
 ## What:
 
-Fifteen DaSH events have been held since September 2014, the most recent in Utrecht, NL October 2024. 
+Sixteem DaSH events have been held since September 2014, the most recent in Stanford, CA in January 2025. 
 
-A two-and-a-half-day hackathon will be held at the Stanford Blood Center, Palo Alto, CA, 22nd to 24th January 2025. This event is being co-organized with Kazutoyo Osoegawa and NMDP. 
-The main topic of this hackathon is to discuss the database for the [19th International HLA & Immunogenetics Workshop](https://ihiw19.org/) (taking place in 2026). The IHIW will deal with [Diversity and Integration](https://ihiw19.org/components-projects/). They are still accepting new project proposals.
+A two-day hackathon will be held at the [Prague Congress Centre](https://www.praguecc.cz/en/homepage) CZ, 22nd to 24th January 2025. This event is being co-organized EFI.
 
+A two day hackathon will be held in Prague, 12th and 13th May 2025. This event
+is being co-organized with Gottfried Fischer, Antonij (Tony) Slavčev and NMDP.
+The topics of this hackathon are to
+* support for 19th IHIW projects, e.g. LILR nomenclature
+* patient antibody data standards
+* haplotype frequency data standards
 
-The main topics of this hackathon are as follows.
-* HAML – HLA Antibody Markup Language
-* Preparation for WHO specificities coming April 2025
-* 19th IHIW Projects that require database/informatics support
-  * LILR/LRC needs to short and long-term plans for nomenclature 
+### When:
+The meeting starts at 9:00 am on Monday 12th, finishing about 5: pm on
+Tuesday 13th May 2025. 
 
-
-This focus does not preclude people coming and working on their own topic in a room of like-minded people. Due to the interactive and collaborative nature of this event there will not be an online option.
+Wednesday 14th has been left free, as that is when EFI committee meetings will be held. For people who are free on that day it will be
+possible to continue working on outstanding issues informally.
 
 ## How:
-
-
 If you wish to attend, please send an email to Michael Wright.
 
 Further details:
 Please contact Michael Wright, [mwright@nmdp.org](mailto:mwright@nmdp.org) or Martin Maiers [mmaiers@nmdp.org](mailto:mmaiers@nmdp.org).
-## When:
 
-The meeting starts at 9:00 am on Wednesday 22nd, finishing about 12:30 pm on Friday 24th January 2025.
-
-## Where:
-
-Stanford Blood Center
-
-
-## How:
-
-Contact Mike Wright <mwright@nmdp.org> to register
+This focus does not preclude people coming and working on their own topic in a room of like-minded people. Due to the interactive and collaborative nature of this event there will not be an online option.
 
