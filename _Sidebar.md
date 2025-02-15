@@ -1,6 +1,8 @@
 ## DaSH
 
 * [[Home]]
+* [[DaSH 17]] (Prague) 2024
+* [[DaSH 16]] (Stanford) 2024
 * [[DaSH 15]] (Utrecht) 2024
 * [[DaSH 14]] (Oklahoma City) 2024
 * [[DaSH 13]] (Rochester) 2023
