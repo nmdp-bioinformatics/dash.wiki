@@ -24,12 +24,12 @@ Wednesday 14th has been left free to avoid overlap with EFI committee meetings.
 ## Where:
 
 [Prague Congress Centre](https://www.praguecc.cz/en/homepage), Prague, Czech Republic, Earth.
-[Room Club ](https://www.praguecc.cz/en/detail-premises/Club_A/m)
-
+[Room Club A](https://www.praguecc.cz/en/detail-premises/Club_A/m)
+ 
 ## How:
 If you wish to attend, please send an email to Michael Wright.
 
 Further details:
 Please contact Michael Wright, [mwright@nmdp.org](mailto:mwright@nmdp.org) or Martin Maiers [mmaiers@nmdp.org](mailto:mmaiers@nmdp.org).
-
+A
 This focus does not preclude people coming and working on their own topic in a room of like-minded people. Due to the interactive and collaborative nature of this event there will not be an online option.
