@@ -1,6 +1,7 @@
 ## DaSH
 
 * [[Home]]
+* [[DaSH 19]] (Edinburgh) 2026
 * [[DaSH 18]] (Leiden) 2025
 * [[DaSH 17]] (Prague) 2025
 * [[DaSH 16]] (Stanford) 2025
