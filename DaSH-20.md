@@ -4,7 +4,7 @@
 # DaSH 20
 ![DaSH20 sm banner](https://github.com/nmdp-bioinformatics/dash/blob/master/DaSH20.png)
 
-DaSH 20, 2-5 November 2026, just after the 3rd annual SIP symposium. The
+DaSH 20, 5-6 November 2026, just after the 3rd annual SIP symposium. The
 DaSH event is hosted by Elsevier, and will take place in Amsterdam.
 
 
