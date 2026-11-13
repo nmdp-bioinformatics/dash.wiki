@@ -2,7 +2,7 @@
  -->
 
 # DaSH 18
-![DaSH18 sm banner](https://github.com/nmdp-bioinformatics/dash/blob/master/DaSH18.png)
+![DaSH18 sm banner](https://github.com/nmdp-bioinformatics/dash/blob/master/images/DaSH18.png)
 
 ## What:
 

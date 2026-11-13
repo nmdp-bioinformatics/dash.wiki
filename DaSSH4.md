@@ -1,7 +1,7 @@
 
 <!-- ![Data Standards Hackathon - DaSH]
  -->
-![DaSSH4](https://github.com/nmdp-bioinformatics/dash/blob/master/banner%20dassh4.png)
+![DaSSH4](https://github.com/nmdp-bioinformatics/dash/blob/master/images/banner%20dassh4.png)
 
 
 # Virtual Data Standards Symposium & Hackathon 2021
@@ -15,6 +15,6 @@ Registration is free.
 If you plan to attend, please contact Michael Wright, mwright@nmdp.org for more details.
 
 ## Agenda
-![day1](https://github.com/nmdp-bioinformatics/dash/blob/master/day1.png)
-![day2.1](https://github.com/nmdp-bioinformatics/dash/blob/master/day2.1.png)
-![day2.2](https://github.com/nmdp-bioinformatics/dash/blob/master/day2.2.png)
+![day1](https://github.com/nmdp-bioinformatics/dash/blob/master/images/day1.png)
+![day2.1](https://github.com/nmdp-bioinformatics/dash/blob/master/images/day2.1.png)
+![day2.2](https://github.com/nmdp-bioinformatics/dash/blob/master/images/day2.2.png)

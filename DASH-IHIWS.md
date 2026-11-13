@@ -1,4 +1,4 @@
-![DASH IHIWS](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/dashihiws.png)
+![DASH IHIWS](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/images/dashihiws.png)
 
 
 # DaSH IHIWS

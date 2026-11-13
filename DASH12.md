@@ -1,7 +1,7 @@
 
 <!-- ![Data Standards Hackathon - DaSH]
  -->
-![DaSSH12](https://github.com/nmdp-bioinformatics/dash/blob/master/dash12savethedate.png)
+![DaSSH12](https://github.com/nmdp-bioinformatics/dash/blob/master/images/dash12savethedate.png)
 
 
 # Virtual Data Standards Hackathon 2022

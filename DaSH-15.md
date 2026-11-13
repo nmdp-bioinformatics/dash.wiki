@@ -1,5 +1,5 @@
 # DaSH 15
-![DaSH15 sm banner](https://github.com/nmdp-bioinformatics/dash/blob/master/Dash15.png)
+![DaSH15 sm banner](https://github.com/nmdp-bioinformatics/dash/blob/master/images/Dash15.png)
 
 ## What:
 

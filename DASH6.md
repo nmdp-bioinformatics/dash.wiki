@@ -1,4 +1,4 @@
-![DASH6](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/dash6.png)
+![DASH6](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/images/dash6.png)
 ## Data Standards Hackathon
 ## DaSH 6: Heidelberg, pre-EFI
 In order to focus the activity at this event we have developed a list of “scrum-team” topics with tangible goals. We will form teams around some of these topics. The team should plan to produce code collaboratively and have a functional demo at the end of the event.

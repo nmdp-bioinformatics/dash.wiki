@@ -1,6 +1,6 @@
 <!-- ![Data Standards Hackathon - DaSH]
  -->
-![DASH10](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/vh2.png)
+![DASH10](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/images/vh2.png)
 
 # DaSH10 VIRTUAL - Data Standards for HLA 
 

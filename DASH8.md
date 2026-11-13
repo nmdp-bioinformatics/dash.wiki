@@ -1,6 +1,6 @@
 <!-- ![Data Standards Hackathon - DaSH]
  -->
-![DASH8](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/DaSH8.png)
+![DASH8](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/images/DaSH8.png)
 # DaSH8 Baltimore
 
 ## What:

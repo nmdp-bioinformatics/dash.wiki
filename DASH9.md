@@ -1,6 +1,6 @@
 <!-- ![Data Standards Hackathon - DaSH]
  -->
-![DASH9](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/DASH9.png)
+![DASH9](https://raw.githubusercontent.com/nmdp-bioinformatics/dash/master/images/DASH9.png)
 # DaSH9 Denver
 
 A two-day hackathon will be held on the campus at the University of Colorado, the last Thursday and Friday in May 2019. People will hack on data standards to transfer HLA and KIR data, and create code to transfer, transform, annotate and report this data. As it is a hackathon, everyone is welcome to come and work on their own topic in a room of like-minded people. There have been eight previous DaSH events across America and Europe.

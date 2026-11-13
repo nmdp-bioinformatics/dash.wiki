@@ -1,6 +1,6 @@
 <!-- ![Data Standards Hackathon - DaSH]
  -->
-![DASSH3](https://github.com/nmdp-bioinformatics/dash/blob/master/DaSSH3%20banner.png)
+![DASSH3](https://github.com/nmdp-bioinformatics/dash/blob/master/images/DaSSH3%20banner.png)
 
 
 # DaSSH3 Virtual Data Standards Symposium and Hackathon for HLA 

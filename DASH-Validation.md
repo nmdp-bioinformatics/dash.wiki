@@ -1,4 +1,4 @@
-![DaSH Validation](https://github.com/nmdp-bioinformatics/dash/blob/master/DashValidation.png)
+![DaSH Validation](https://github.com/nmdp-bioinformatics/dash/blob/master/images/DashValidation.png)
 
 ## Data Standards Hackathon
 
