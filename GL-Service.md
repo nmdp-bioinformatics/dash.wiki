@@ -1,6 +1,6 @@
 ## Genotype List (GL) Service
 * Available services
-  * [gl.immunogenomics.org](https://gl.immunogenomics.org)
+  * [gl.immunogenomics.org](https://gl.immunogenomics.org) **deprecated**
   * gl.nmdp.org
     * [https://gl.nmdp.org/imgt-hla/3.17.0](https://gl.nmdp.org/imgt-hla/3.17.0/)
     * [https://gl.nmdp.org/imgt-hla/3.17.0/explorer/](https://gl.nmdp.org/imgt-hla/3.17.0/explorer)
