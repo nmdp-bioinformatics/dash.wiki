@@ -1,21 +1,13 @@
 <!-- ![Data Standards Hackathon - DaSH]
  -->
 
-# DaSH 20
-![DaSH20 sm banner](https://github.com/nmdp-bioinformatics/dash/blob/master/images/DaSH20.png)
-
-DaSH 20, 5-6 November 2026, just after the 3rd annual SIP symposium. The
-DaSH event is hosted by Elsevier, and will take place in Amsterdam.
-
-
 # DaSH 21
-![DaSH21 sm banner](https://github.com/nmdp-bioinformatics/dash/blob/master/images/DaSH21.png)
+![DaSH21 sm banner](https://github.com/nmdp-bioinformatics/dash/blob/master/images/DaSH21 banner.png)
 
-DaSH 21, 23-24 May 2027, just before the 40th annual EFI conference, and is
-hosted by DKMS in Köln.
+DaSH 21, 23-25 May 2027, just before the 40th annual EFI conference, and is
+hosted by DKMS in Essen.
 
-
-See Slack (dashhackathon.slack.com) for details; #dash20, #dash21.
+See Slack (dashhackathon.slack.com) for details; #dash21.
 Likely topics will include data standards for HLA Haplotype Frequencies, HLA
 Antibody Profiles, but (as ever) please suggest important and current topics.
 
@@ -26,7 +18,7 @@ The topics of this hackathon are based around patient antibody standards
 * HFX – HFX (Haplotype Frequency eXchange) Format Specification https://github.com/immunomath/hfx
 * Other topics from the community
 
-See the [DaSH Slack](dashhackathon.slack.com) for details; #haml, #hfx, #dash19.
+See the [DaSH Slack](dashhackathon.slack.com) for details; #haml, #hfx, #dash21.
 
 
 If you wish to attend, please send an email to [mwright@nmdp.org](mailto:mwright@nmdp.org).
