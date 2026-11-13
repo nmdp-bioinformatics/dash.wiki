@@ -19,7 +19,7 @@ for guided discussions, as well as the opportunity for collaborative coding.
 
 ## Agenda and presentations
 
-[DASSH3 Agenda](https://github.com/nmdp-bioinformatics/dash/blob/master/Symposium%20%26%20Hackathon%20Registration%20details.pdf)
+[DASSH3 Agenda](https://github.com/nmdp-bioinformatics/dash/blob/master/images/Symposium%20%26%20Hackathon%20Registration%20details.pdf)
 
 For videos and slides from the presentations please go to [this web page](https://bethematch.org/dassh/)
 

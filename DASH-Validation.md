@@ -14,4 +14,4 @@ We will start working on Wednesday 9:00am, and finish at 3:00pm on Friday.
 ### Further details:
 Please contact Michael Wright, mwright@nmdp.org or Martin Maiers mmaiers@nmdp.org.
 
-### [Agenda](https://github.com/nmdp-bioinformatics/dash/blob/master/DaSH%20Validation%20agenda.pdf)
+### [Agenda](https://github.com/nmdp-bioinformatics/dash/blob/master/images/DaSH%20Validation%20agenda.pdf)
