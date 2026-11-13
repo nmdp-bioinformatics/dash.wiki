@@ -4,7 +4,7 @@
 # DaSH 21
 ![DaSH21 sm banner](https://github.com/nmdp-bioinformatics/dash/blob/master/images/DaSH21%20banner.png)
 
-DaSH 21, 23-25 May 2027, just before the 40th annual EFI conference, and is
+DaSH 21 will be held 23-25 May 2027, just before the 40th annual EFI conference, and is
 hosted by DKMS in Essen.
 
 See Slack (dashhackathon.slack.com) for details; #dash21.
