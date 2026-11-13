@@ -3,7 +3,7 @@
 
 
 # DaSH 21
-![DaSH21 sm banner](https://github.com/nmdp-bioinformatics/dash/blob/master/images/DaSH21.png)
+![DaSH21 sm banner](https://github.com/nmdp-bioinformatics/dash/blob/master/images/DaSH21%20banner.png)
 
 DaSH 21, 23-24 May 2027, just before the 40th annual EFI conference, and is
 hosted by DKMS in Köln.
